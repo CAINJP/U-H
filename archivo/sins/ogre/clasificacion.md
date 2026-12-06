@@ -1,0 +1,15 @@
+# SIN CLASSIFICATION // OGRE
+
+**MATERIAL OFICIAL**
+
+**Emoción primaria:** Desesperación
+
+Nace de la vergüenza, el fracaso percibido y el desprecio hacia uno mismo; suele adoptar una apariencia enorme y deformada.
+
+## Casos documentados
+- [The Minotaur](minotaur.md)
+- [Bucephalus](bucephalus.md)
+- [Blue Ogre](blue_ogre.md)
+
+---
+**Fuente:** [CAIN — Core Rulebook 1.4.5](https://tombloom.itch.io/cain) · página(s) 110 del PDF (numeración del visor, no necesariamente la impresa). Resumen de consulta, no reproduce la ficha íntegra.

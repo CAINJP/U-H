@@ -1,0 +1,25 @@
+# The Harpocrates Dossier 3.1
+
+**21 fichas**, verificadas contra el PDF. Las variantes especiales no son elecciones iniciales ordinarias.
+
+- [Pararomantic](pararomantic.md)
+- [Needle](needle.md)
+- [Mentor](mentor.md)
+- [Maw](maw.md)
+- [Persecutor](persecutor.md)
+- [Wronged](wronged.md)
+- [Scum](scum.md)
+- [Mortician](mortician.md)
+- [Ordained](ordained.md)
+- [Phantom](phantom.md)
+- [Zealot](zealot.md)
+- [Drudge](drudge.md)
+- [Pixie](pixie.md)
+- [Idealist](idealist.md)
+- [Victim](victim.md)
+- [Queenbee](queenbee.md)
+- [Harbinger](harbinger.md)
+- [Shrew](shrew.md)
+- [Ophelia](ophelia.md)
+- [Gumshoe](gumshoe.md)
+- [Puritan](puritan.md)
