@@ -1,0 +1,7 @@
+INVESTIGACIÓN 001
+
+00:01 — El contador de fotogramas se detiene.
+00:03 — Se registra un cambio de luminosidad.
+00:06 — La señal vuelve a su estado inicial.
+
+Observaciones ficticias para la demostración multimedia.

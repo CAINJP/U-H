@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": "archivo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/documentacion",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/documentacion/archivo_central.md",
+      "type": "file",
+      "size": 466
+    },
+    {
+      "path": "archivo/documentacion/informe.pdf",
+      "type": "file",
+      "size": 2057
+    },
+    {
+      "path": "archivo/evidencias",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/evidencias/LEEME.txt",
+      "type": "file",
+      "size": 187
+    },
+    {
+      "path": "archivo/evidencias/camera_test.jpg",
+      "type": "file",
+      "size": 39477
+    },
+    {
+      "path": "archivo/evidencias/camera_test.webp",
+      "type": "file",
+      "size": 28640
+    },
+    {
+      "path": "archivo/evidencias/registro.csv",
+      "type": "file",
+      "size": 113
+    },
+    {
+      "path": "archivo/evidencias/signal.gif",
+      "type": "file",
+      "size": 647516
+    },
+    {
+      "path": "archivo/evidencias/signal.ogg",
+      "type": "file",
+      "size": 62807
+    },
+    {
+      "path": "archivo/evidencias/signal.wav",
+      "type": "file",
+      "size": 617444
+    },
+    {
+      "path": "archivo/evidencias/signal.webm",
+      "type": "file",
+      "size": 122681
+    },
+    {
+      "path": "archivo/evidencias/transparent_mark.png",
+      "type": "file",
+      "size": 3586
+    },
+    {
+      "path": "archivo/exorcistas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/EX-0041",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/EX-0041/data.json",
+      "type": "file",
+      "size": 113
+    },
+    {
+      "path": "archivo/exorcistas/EX-0041/portrait.png",
+      "type": "file",
+      "size": 3341
+    },
+    {
+      "path": "archivo/exorcistas/EX-0041/profile.md",
+      "type": "file",
+      "size": 388
+    },
+    {
+      "path": "archivo/exorcistas/EX-0097",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/EX-0097/profile.txt",
+      "type": "file",
+      "size": 130
+    },
+    {
+      "path": "archivo/investigaciones",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/investigaciones/observaciones.txt",
+      "type": "file",
+      "size": 223
+    },
+    {
+      "path": "archivo/operaciones",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/operaciones/operation_001.md",
+      "type": "file",
+      "size": 397
+    },
+    {
+      "path": "archivo/protocolos",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/protocolos/protocol_01.md",
+      "type": "file",
+      "size": 278
+    },
+    {
+      "path": "archivo/sins",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/minotaur",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/minotaur/evidence01.png",
+      "type": "file",
+      "size": 251176
+    },
+    {
+      "path": "archivo/sins/minotaur/expediente.md",
+      "type": "file",
+      "size": 600
+    },
+    {
+      "path": "archivo/sins/minotaur/incident01.mp4",
+      "type": "file",
+      "size": 408661
+    },
+    {
+      "path": "archivo/sins/minotaur/origen.txt",
+      "type": "file",
+      "size": 308
+    },
+    {
+      "path": "archivo/sins/minotaur/recording01.mp3",
+      "type": "file",
+      "size": 84680
+    },
+    {
+      "path": "archivo/sins/unidentified",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/unidentified/registro.txt",
+      "type": "file",
+      "size": 200
+    }
+  ]
+}

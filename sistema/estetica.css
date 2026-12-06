@@ -1,0 +1,46 @@
+/* CAIN 1.1 — optional visual layer; the original layout remains in style.css. */
+body{background:radial-gradient(ellipse at 50% 32%,#14271a 0%,#080e09 48%,#030604 100%);}
+body::after{z-index:20;background:repeating-linear-gradient(0deg,transparent 0 2px,#0005 2px 3px,transparent 3px 4px);opacity:.37;}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:19;background:radial-gradient(ellipse at center,transparent 52%,#0004 86%,#0008 100%),linear-gradient(180deg,transparent 0%,#a7f5a00a 45%,#a7f5a01b 50%,transparent 55%);background-size:100% 100%,100% 230%;animation:crt-sweep 17s linear infinite;}
+body.crt-off::before,body.crt-off::after{display:none;}
+.terminal{position:relative;background:radial-gradient(ellipse at 50% 10%,#10201645,transparent 68%),var(--bg);box-shadow:0 0 0 3px #030604,0 0 0 4px #213529,0 0 44px #284e3029,inset 0 0 28px #0005;}
+header h1{text-shadow:0 0 10px #9acfa24a;}
+.header-controls{display:flex;align-items:flex-end;flex-direction:column;gap:4px;flex-shrink:0;}
+.fx-controls{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;}
+.fx-controls button{font-size:10px;padding:3px 5px;color:var(--muted);border:1px solid #284330;}
+.fx-controls button[aria-pressed=false]{opacity:.65;}
+.login-inner{position:relative;width:min(510px,100%);background:linear-gradient(180deg,#14251a6b,#09120c66);box-shadow:inset 0 0 25px #0005,0 0 24px #152b1a66;}
+.login-inner::before,.login-inner::after{content:"";position:absolute;width:15px;height:15px;pointer-events:none;border-color:var(--bright);border-style:solid;}
+.login-inner::before{top:-1px;left:-1px;border-width:2px 0 0 2px}.login-inner::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
+#boot{margin:0 0 22px;font-size:12px;}
+.cain-emblem{display:grid;place-items:center;gap:6px;padding:10px 0 22px;text-align:center;}
+.cain-mark{position:relative;display:inline-block;font-size:clamp(35px,8vw,60px);font-weight:bold;letter-spacing:.22em;padding:8px 8px 8px .22em;line-height:1;color:var(--bright);text-shadow:0 0 18px #98ee9e65;}
+.cain-mark::before,.cain-mark::after{content:"";position:absolute;width:15%;height:28%;border:1px solid var(--muted);}
+.cain-mark::before{left:0;top:0;border-right:0;border-bottom:0}.cain-mark::after{right:0;bottom:0;border-top:0;border-left:0}
+.cain-emblem small{font-size:10px;color:var(--muted);letter-spacing:.14em;}
+#startup{padding-bottom:10px;}
+.boot-label{display:flex;justify-content:space-between;font-size:11px;gap:8px;align-items:baseline;color:var(--muted);margin:0 0 8px;}
+#boot-progress{appearance:none;width:100%;height:15px;border:1px solid var(--line);border-radius:0;background:#050b07;padding:2px;display:block;}
+#boot-progress::-webkit-progress-bar{background:#050b07;}#boot-progress::-webkit-progress-value{background:repeating-linear-gradient(90deg,#97dca4 0 8px,#17351f 8px 10px);transition:width .25s ease;box-shadow:0 0 8px #83d98b60;}
+#boot-progress::-moz-progress-bar{background:repeating-linear-gradient(90deg,#97dca4 0 8px,#17351f 8px 10px);}
+#startup.failed{color:var(--alert)}#startup.failed .boot-label{color:var(--alert)}
+#welcome{text-align:center;padding:10px 0 20px;}
+#welcome .cain-mark{animation:mark-reveal .72s steps(10,end) both,mark-glow 1.4s ease-out both;}
+#welcome-id{font-size:clamp(16px,4vw,23px);color:var(--bright);letter-spacing:.04em;margin:12px 0;animation:message-reveal .4s .5s both;}
+#welcome small{color:var(--muted);font-size:11px;}
+#login-form:not([hidden]){animation:message-reveal .22s ease-out;}
+nav button,.file-row,footer button,.viewer-head button{transition:background-color .12s,border-color .12s,color .12s;}
+.nav-symbol,.file-type{display:inline-block;font-weight:bold;letter-spacing:.02em;transition:color .12s,text-shadow .12s,transform .12s;}
+.nav-symbol{min-width:4ch;color:var(--muted);}
+nav button:hover .nav-symbol,nav button:focus-visible .nav-symbol,nav button.active .nav-symbol,.file-row:hover .file-type,.file-row:focus-visible .file-type{color:var(--bright);text-shadow:0 0 7px #b1f5b477;transform:translateX(2px);}
+nav button.active .nav-symbol{animation:icon-pulse 3.8s ease-in-out infinite;}
+button:active:not(:disabled){filter:brightness(1.25);}
+#status:not(.error){text-shadow:0 0 7px #83d98b60;}
+#log>div:last-child{animation:message-reveal .18s ease-out;}
+@keyframes crt-sweep{from{background-position:0 0,0 130%}to{background-position:0 0,0 -130%}}
+@keyframes mark-reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes mark-glow{0%{opacity:.5;text-shadow:0 0 2px #a5e9a2}100%{opacity:1;text-shadow:0 0 18px #98ee9e65}}
+@keyframes message-reveal{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@keyframes icon-pulse{0%,100%{opacity:1}50%{opacity:.65}}
+@media(max-width:650px){.header-controls{gap:2px}.fx-controls button{padding:3px;font-size:9px}.login-inner{padding:16px}.boot-label{font-size:10px}.cain-emblem{padding:8px 0 15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}body::before{background:radial-gradient(ellipse at center,transparent 52%,#0004 86%,#0008 100%);}}
