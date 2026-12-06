@@ -1,4 +1,0 @@
-ARCHIVO DE EVIDENCIAS
-
-Esta carpeta contiene ejemplos de imagen con transparencia, fotografía sintética y animación GIF.
-El audio y el vídeo se encuentran en /archivo/sins/minotaur/.

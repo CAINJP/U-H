@@ -1,6 +1,0 @@
-CAIN // REGISTRO EX-0097
-ALIAS: HALCYON
-ESTADO: ACTIVO
-DESTINO: SIN ASIGNAR
-
-Registro ficticio. Reemplazar por el personaje real.
