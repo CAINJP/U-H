@@ -1,0 +1,25 @@
+# CAIN · 1.5.1 — Registro editable
+
+Base: ZIP CAIN Central Archive v1.5.0 aportado por el usuario. Parche de código únicamente: no borra, sustituye ni añade documentos, imágenes, PDF, índices, configuración del despliegue o .gitignore. Si tienes modificaciones posteriores en los JS/CSS, conserva una copia y revisa las diferencias antes de sobrescribir.
+
+## Instalación
+Extrae este parche sobre la carpeta de la web (la que contiene index.html), aceptando sustituir los archivos de código indicados. Para abrir localmente mediante doble clic, ejecuta `python tools/portatil.py` desde esa carpeta para actualizar el bundle portátil con TU contenido actual. En GitHub Pages los módulos se cargan directamente; el indexador original también regenera la versión portátil durante el build. No vuelvas a instalar un workflow anterior ni cambies .gitignore: conserva tu solución actual de publicación y publica solamente recursos autorizados.
+
+## Uso
+- PERSONAL FILE > EDITAR MI FICHA: nombre, callsign, descripción, retrato. El ID permanece fijo; los documentos de vínculos y afinidad existentes se mantienen.
+- MANAGE: crear exorcista, SIN (lore, clasificación e imagen), documento (texto Markdown, imagen y PDF de hasta 2 MB; importación TXT/MD hasta 100.000 caracteres). Los nuevos registros se incorporan al índice en memoria y aparecen en los directorios. Los niveles de acceso son simulados.
+- Abre cualquier documento Markdown/TXT y pulsa EDITAR DOCUMENTO. Puedes editar texto y agregar una imagen; el original se conserva. Si está restringido, usa `edit /ruta/al/archivo.md` como Admin. Editar un PDF, audio o vídeo original directamente no está implementado. Los nuevos registros se editan mediante EDITAR REGISTRO. El destino de un documento nuevo queda fijo al editarlo.
+- Comandos `manage`, `editprofile`, `edit [ruta]`, `sync`. Las tablas del visor usan columnas compactas para costes y espacio para efectos; se muestra Scrip en lugar de S en cantidades y cabeceras de tablas. No cambia el texto original de los manuales ni sus facsímiles.
+- Exportar/importar copia JSON en MANAGE. El guardado local usa IndexedDB por navegador y origen. No sincroniza otros dispositivos; los IDs locales son ficticios, no son cuentas autenticadas. En modo local cualquier sesión tiene permisos de gestión. No borres datos del navegador sin exportar primero.
+
+## Archivo compartido (opcional, necesario para ver cambios entre jugadores)
+GitHub Pages es estático y no guarda datos de usuarios. El parche incluye un conector REST a Supabase; requiere un proyecto que tú administres. No se ha configurado ni verificado contra una instancia real.
+1. Crea un proyecto Supabase. En SQL Editor ejecuta tools/archivo_compartido.sql. El esquema da lectura pública a los registros, y restringe las escrituras mediante RLS; nunca almacenes información privada real.
+2. En Authentication > Users crea las cuentas de los jugadores y la tuya. Ejecuta la última instrucción comentada del SQL con tu email real para asignar el rol de Admin únicamente a tu cuenta. Inicia sesión después de asignar el rol.
+3. En la web, pulsa ARCHIVO COMPARTIDO en la pantalla de login o MANAGE > Configurar sincronización compartida. Introduce Project URL y la clave pública publishable/anon (NUNCA service_role ni una clave secreta). Cada dispositivo debe configurar la misma URL y clave pública. No es necesario añadirlas al repositorio.
+4. Entra con X971 o X481 como hasta ahora. En MANAGE, autentícate con email y contraseña de tu cuenta Admin. Asigna cada ID a la cuenta de su jugador mediante ASIGNAR PROPIETARIO. Para crear un nuevo exorcista, primero crea la cuenta del jugador en Authentication > Users, luego crea su registro desde MANAGE. Solo el Admin puede crear o editar documentos y SIN compartidos; las cuentas de jugadores solo pueden guardar sus perfiles asignados. El ID ficticio no autentica por sí mismo.
+5. Los jugadores configuran la conexión, entran con su ID y autentican su cuenta en MANAGE. Usan PERSONAL FILE para editar su perfil. Los cambios se guardan en la base de datos. Para ver los cambios realizados por otros, usa `sync` o RELOAD. No hay sincronización automática en tiempo real; los medidores de afinidad anteriores siguen locales. La sesión de escritura se pierde al recargar la web o salir y hay que autenticarse otra vez. Los registros locales y remotos son independientes, no se migran automáticamente.
+6. Los registros compartidos son públicos en lectura, incluidas las restricciones ficticias. Para información verdaderamente reservada se necesitaría un esquema privado adicional. El SQL no configura ni modifica el alojamiento GitHub.
+
+## Verificación
+Código JavaScript comprobado sintácticamente con Node. Se regeneró el bundle portátil de la versión de referencia. El navegador del entorno rechazó la navegación con ERR_BLOCKED_BY_ADMINISTRATOR; no se ha podido completar la prueba interactiva ni confirmar el despliegue real. El SQL y el modo Supabase requieren una prueba en tu propio proyecto antes de usarlo con jugadores.

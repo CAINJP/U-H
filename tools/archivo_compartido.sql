@@ -1,0 +1,24 @@
+begin;
+create table if not exists public.cain_records (kind text not null check(kind in ('profile','doc','sin','edit')), id text not null check(length(id) between 1 and 500), payload jsonb not null check(jsonb_typeof(payload)='object' and octet_length(payload::text)<5000000), primary key(kind,id), check ((kind='profile' and id ~ '^X[0-9]{1,10}$') or (kind in ('doc','sin') and id ~ '^[a-z0-9-]{1,100}$') or (kind='edit' and id ~ '^archivo/.+\.(md|txt)$' and id !~ '(^|/)\.\.?(/|$)')));
+create table if not exists public.cain_owners (exorcist_id text primary key check(exorcist_id ~ '^X[0-9]{1,10}$'), user_id uuid not null references auth.users(id) on delete cascade);
+alter table public.cain_records enable row level security;
+alter table public.cain_owners enable row level security;
+revoke all on public.cain_records from anon, authenticated;
+revoke all on public.cain_owners from anon, authenticated;
+grant select on public.cain_records to anon,authenticated;
+grant insert,update on public.cain_records to authenticated;
+create or replace function public.cain_can_write(p_kind text,p_id text) returns boolean language sql stable security definer set search_path='' as $$ select coalesce((auth.jwt()->'app_metadata'->>'cain_admin')='true',false) or (p_kind='profile' and exists(select 1 from public.cain_owners o where o.exorcist_id=p_id and o.user_id=auth.uid())); $$;
+revoke all on function public.cain_can_write(text,text) from public;
+grant execute on function public.cain_can_write(text,text) to authenticated;
+drop policy if exists cain_read on public.cain_records;
+create policy cain_read on public.cain_records for select to anon,authenticated using(true);
+drop policy if exists cain_insert on public.cain_records;
+create policy cain_insert on public.cain_records for insert to authenticated with check(public.cain_can_write(kind,id));
+drop policy if exists cain_update on public.cain_records;
+create policy cain_update on public.cain_records for update to authenticated using(public.cain_can_write(kind,id)) with check(public.cain_can_write(kind,id));
+create or replace function public.cain_assign_owner(p_id text,p_email text) returns void language plpgsql security definer set search_path='' as $$ declare uid uuid; begin if coalesce(auth.jwt()->'app_metadata'->>'cain_admin','false')<>'true' then raise exception 'Admin required'; end if; if p_id !~ '^X[0-9]{1,10}$' then raise exception 'Invalid exorcist ID'; end if; select id into uid from auth.users where lower(email)=lower(p_email); if uid is null then raise exception 'Create player account in Authentication > Users first'; end if; insert into public.cain_owners(exorcist_id,user_id) values(p_id,uid) on conflict(exorcist_id) do update set user_id=excluded.user_id; end; $$;
+revoke all on function public.cain_assign_owner(text,text) from public;
+grant execute on function public.cain_assign_owner(text,text) to authenticated;
+commit;
+-- After creating your Admin account, run separately with your email:
+-- update auth.users set raw_app_meta_data=coalesce(raw_app_meta_data,'{}'::jsonb)||'{"cain_admin":true}'::jsonb where email='YOUR_ADMIN_EMAIL';

@@ -60,7 +60,7 @@ export function decorate(content,record,id,path){
  if(!record)return
  const h=content.querySelector('h2')
  if(record.virtue){
-  const v=record.virtue, [p,side]=v.tracker;h.after(tracker(v,id))
+  const v=record.virtue, [p,side]=v.tracker;if(h)h.after(tracker(v,id));else content.prepend(tracker(v,id))
   content.append(sheet('track'+((p-68)*2+side),'CARDINAL VIRTUOSO · '+v.name))
  }
  if(!record.pages?.length)return
