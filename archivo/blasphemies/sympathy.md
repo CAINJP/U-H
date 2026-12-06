@@ -19,3 +19,11 @@ Las personas dejan impresiones en todo lo que tocan. Sympathy permite percibir, 
 - **Alliance** — Durante una escena, un objeto de hasta CAT en alcance corto puede “actuar” para preparar a un aliado: tira 1d6, o PSYCHE si tienes resonancia con ese objeto. Puede generar consecuencias como una acción normal. El objeto no se anima; la fortuna se dobla alrededor de él. El aliado debe poder interactuar con él o usarlo para beneficiarse.
 
 ![Ilustración del manual aportado](../arte/manuales_08_glory.webp)
+
+## Quirks · Games for Freaks IV
+Sustituye **Resonance** por una de las variantes siguientes.
+
+### Locus
+Elige un objeto de la lista de resonancias. Resuenas con él automáticamente. Las actividades con los demás objetos de la lista son difíciles, igual que actuar mientras los tocas, los llevas puestos o los tienes al alcance de la mano. Puedes cambiar el objeto al comenzar cada caza o al descansar.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

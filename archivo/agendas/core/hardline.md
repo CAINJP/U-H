@@ -23,3 +23,5 @@ Solo puedes tener una Affliction a la vez; cuando obtengas otra, eliges cuál co
 
 ### By the Book
 Una vez por Hunt, al presenciar o encontrar pruebas del Domain de un Sin, puedes exigir al Admin que te revele el texto exacto de sus reglas.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

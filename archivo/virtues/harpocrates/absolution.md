@@ -57,3 +57,5 @@ El estrés de Guillotine puede causar lesiones, pero nunca matarte. Cada lesión
 - **Rank I:** obtienes Guillotine; una vez por misión.
 - **Rank II:** sufres 2 estrés no letal para obtener +2D al conectar, empatizar o acercarte a alguien.
 - **Rank III:** puedes usar Guillotine varias veces por misión; por cada uso después del primero sacrificas una extremidad. Si ya no te quedan extremidades, tu cuerpo desaparece al resolverse el poder y debes crear otro exorcista.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

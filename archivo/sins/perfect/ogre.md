@@ -9,23 +9,13 @@ Variante Perfect de la clasificación OGRE. Los Perfect Sins son manifestaciones
 ## Origen de la variante
 Los Perfect Sins se forman por dos vías. La más común empieza cuando un anfitrión mantiene a raya una manifestación parcial durante meses o años. Puede seguir con su vida y CAIN apenas detecta anomalías. Quienes lo conocen quizá solo adviertan que parece enfermo o ausente. El Sin se endurece en silencio hasta quebrar su voluntad. Cuando emerge, sus apetitos se han vuelto extremos. La segunda vía comienza cuando escapa el Imago de un antiguo exorcista y tiene tiempo para evolucionar. CAIN clasifica estos sucesos como emergencias de grado especial, a menudo llamadas Calamities.
 
-## Linaje · OGRE
-Enormous, misshapen, and hideously powerful, ogres are a common sin type that is nonetheless quite dangerous compared to others.
+## Origen de Ogre · Desesperación
+El Ogre arraiga cuando alguien con sensibilidad psíquica acaba convencido de que todo cuanto hace termina en fracaso. La vergüenza, el odio hacia uno mismo y hasta el deseo de seguir sufriendo alimentan la manifestación. Los expedientes registran duelos devastadores y vidas desgastadas por pequeñas derrotas diarias, desde el acoso y las deudas hasta las horas perdidas en el tráfico y el trabajo.
 
-Ogres are born out of people’s sense of inadequacy and failure, shame, and self-hatred, or just a deep desire for misery. When someone psychically sensitive falls into a deep hole of loathing and hopelessness, an ogre begins to form in their psyche and take root.
+## Aspecto y manifestación
+El cuerpo enorme, pesado y deforme reproduce la imagen que el anfitrión tiene de sí mismo. En una fusión, quienes lo conocían aún pueden reconocerlo bajo los rasgos que más detestaba, ahora exagerados. Hasta quienes no ven al Ogre sienten cómo se enfría la habitación y les abandonan las fuerzas. Escarcha, niebla, barro y mal tiempo acompañan su paso. Sus heridas se cierran con extraordinaria rapidez.
 
-Ogres commonly manifest in:
+## Conducta y relación con el anfitrión
+Pese a su fuerza, suele rehuir a los demás. Se desprecia y desea que lo dejen en paz. Rara vez aparece después de la muerte de su anfitrión. La dependencia entre ambos puede ser tan intensa que el mismo Ogre que lo atormenta pasa horas consolándolo. Quienes permanecen cerca acaban hundidos en la apatía o repitiendo conductas que los perjudican.
 
-- people ground down to a pulp by life - bullying, traffic, debt, overwork, etc
-
-- people who suffer from a deep, existential self loathing
-
-- people dealing with extreme grief
-
-**Emoción primaria** · Despair
-
-## Aspecto y psicofisiología
- Ogres are almost always extremely large, strong, and bulky and manifest a typical malformed, monstrous appearance, often due to the low self worth of their hosts. When fused with a host, the host may appear to be a worse, ‘uglier’ version, as they judge themselves. An ogre’s mere presence sucks the energy and life out of a room, even if mundane humans cannot see it, lowering the temperature. They are associated with frost, mist, mud, and ill weather. When pressed in a fight they are enormously strong and durable, able to rapidly regenerate from their wounds, tear a human in half, and ignore even extreme punishment.
-
-## Conducta
- Ogres are unusual in that they are extremely anti-social, self deprecating, and conflict averse for sins, and usually just want to be left alone. It is extremely rare for ogres to manifest post mortem and they are typically very emotionally attached to their hosts. They are often co-dependent and may spend their time tormenting or comforting their host, sometimes both, preferring to push them and those around them into self destructive behavior or a deep laconic haze.
+[Consultar la familia Ogre](/archivo/sins/ogre/clasificacion.md)

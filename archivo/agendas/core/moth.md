@@ -23,3 +23,5 @@ Si terminas una misión con 7 o más Sin, ganas 1 XP. También ganas 1 XP si suf
 
 ### Unveil
 Pregunta al Admin “¿A qué teme esta persona?” sobre un personaje presente. Obtienes +1D al actuar según la respuesta durante el resto de la escena. Después pierdes esta habilidad hasta que descanses.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

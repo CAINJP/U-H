@@ -4,9 +4,7 @@
 
 **ID:** 113
 
-Presencia asociada a carreteras y accidentes de tráfico.
+## Observaciones de campo
+También llamado Road Wraith. Frecuenta tramos con muchos accidentes. Sigue a vehículos durante kilómetros, sobre todo si viaja una sola persona de madrugada. Se le atribuyen desapariciones de conductores.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Also known as the ‘Road wraith”. Appears in areas with high occurences of car accidents and road related injuries. Often responsible for motorist disappearances and uses its high sprinting speed to follow cars for miles, usually those driving alone at night in the early morning.
+[Volver al registro](00_registro.md)

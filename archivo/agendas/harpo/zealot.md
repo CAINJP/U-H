@@ -12,3 +12,5 @@
 - **Iron Veins:** una vez por escena reduce el estrés de una fuente mundana en una cantidad igual a tus lesiones actuales.
 - **When Heaven Burns:** −1D a ataques mundanos para dañar seres sobrenaturales. Puedes sufrir 1 estrés para obtener +1D al usar poderes psíquicos para violencia o daño.
 - **Not Your Savior:** una vez por descanso, ignorar una súplica de ayuda o negarte a ayudar a un civil elimina 1 Sin.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

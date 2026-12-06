@@ -4,9 +4,7 @@
 
 **ID:** 27
 
-Lugar o fenómeno onírico cuya naturaleza continúa en discusión.
+## Observaciones de campo
+El 89 % de los exorcistas sueña al menos una vez entre CAT 2 y CAT 4 con esta sede de CAIN. Sus recuerdos se disipan poco después de despertar de la fase REM. Los testimonios recuperados describen las instalaciones habituales de personal y exorcistas con una diferencia inquietante. El edificio está vivo. Se desconoce si un Drifter provoca el sueño o si la mente de los durmientes viaja a una sede sin registrar.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Site 72 is a shared recurring dream that 89% of exorcists experience at least once during their careers between CAT 2-4. Like most dreams, all memories of this site tend to fade a few moments after exiting REM sleep cycles and awakening. Site 72 is described as a CAIN HQ that resembles an average site in which Exorcists and Staff are stored, but captured memories report that any individual dreaming about Site 72 describes the location as “alive”. Whether or not Site 72 is a drifter entity that causes these dreams in exorcists or an unmarked site they are mentally transferred to in some way is still unconfirmed.
+[Volver al registro](00_registro.md)

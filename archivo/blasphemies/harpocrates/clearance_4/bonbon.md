@@ -30,3 +30,5 @@ Una vez por escena concede a tu cuerpo o al de un exorcista aliado +1 CAT físic
 
 ## Overdose
 Las acciones de concentración son Hard salvo con preparación o trabajo en equipo. Se puede pagar 1d3 de estrés para ignorarlo en una tirada. Cada nueva marca del Hook en esta condición causa 1d3 de estrés. Termina al descansar.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

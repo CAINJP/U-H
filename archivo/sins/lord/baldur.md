@@ -7,23 +7,12 @@ L545 consiguió vincular al Lord de forma III que había manifestado. Tenía asp
 
 [Clasificación y casos relacionados](/archivo/sins/lord/clasificacion.md)
 
-## Perfil de la manifestación · EN
-Lords are righteous and moralistic sins driven by a deep and irrational sense of purpose and moral injury.
+## Origen de Lord · Miedo
+Una muerte, una enfermedad, un accidente o la pérdida repentina de la posición social pueden dividir una vida en un antes y un después. El Lord surge del deseo de regresar al antes. Construye un reino cerrado que reproduce el lugar o el momento perdido y adapta la realidad a los deseos de su anfitrión. El miedo a que algo vuelva a cambiar termina por llenar de sospechas y castigos la vida de sus habitantes.
 
-Lords are born out of a profound sense of loss. This often occurs when someone’s life is irreversibly altered by tragedy or misfortune - such as illness, death, or accident. The Lord is the manifested desire to rewind time and return to the world as it was before the tragedy. They construct a kingdom, an elaborate prison dimension, where reality inside alters to their host’s whims, often returning them to a time or place before the tragedy occurred, but eventually driving them to greater acts of paranoia and cruelty to those trapped inside in an effort to never allow their life to change again.
+## Aspecto y manifestación
+Se presenta como la figura protectora que el anfitrión espera encontrar. Puede vestir el uniforme de una autoridad terrenal o aparecer como un ángel o una divinidad. Su porte imponente y su pesada armadura expresan la promesa de que nadie volverá a alterar el orden de ese mundo.
 
-Lords commonly manifest in:
+## Conducta y relación con el anfitrión
+Habla con educación y necesita justificar cada decisión. Considera el reino un regalo para sus habitantes y formula sus normas como leyes o mandamientos según las creencias del anfitrión. Lo reconoce como soberano legítimo. Si este se resiste a gobernar, el Lord acepta cortésmente la regencia y trata a los intrusos como una molestia.
 
-- people who have lost loved ones to illness or accident
-
-- people whose fortunes and stations in life have drastically changed
-
-- people who have themselves been impacted and permanently altered by illness, injury, or accident
-
-**Emoción primaria** · Fear
-
-## Aspecto y psicofisiología
- Lords are powerful, imposing figures that present an archetypical ‘guardian’ figure to their hosts, sometimes manifesting as an authority figure like a soldier or policeman, and sometimes as something more divine, like a god or an angel. They have extremely tough armor and are excellent combatants, able to fight off any perceived threats to the new order they impose with ease.
-
-## Conducta
- Lords are righteous and moralistic to the extreme. Unlike other sins, justifying their own behavior is important to them. To the Lord, their kingdom is a better and more just version of reality, and their construction of it is a gift to its new inhabitants. They may couch their behavior and the rules of the new kingdom in the language of religion or law, as seen fit by their hosts. They are usually measured, polite and refined in their manner and speech and regard their hosts as the rightful liege and master of the new kingdom, and any intruders as a nuisance. In the case of an unwilling host, they often ‘graciously’ accept the role of regent and govern in their hosts’ place.

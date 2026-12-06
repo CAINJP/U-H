@@ -4,9 +4,7 @@
 
 **ID:** 333
 
-Figura alada asociada a la observación de números repetidos.
+## Observaciones de campo
+Ser alado y etéreo que a veces aparece al observar cifras repetidas en relojes, matrículas o habitaciones, por ejemplo 11:11 o 5:55. No altera la memoria. Tanto las autoridades civiles como CAIN suelen descartar las declaraciones por su parecido con episodios de delirio religioso.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-A vaguely ethereal winged being that seldom appears when a sentient being observes an angel number, usually when checking the time (11:11, 5:55, etc), but may manifest through observation of room numbers, license plates, etc. Possesses no inherent memory altering effects, but sighting and subsequent reports highly resemble religious psychosis symptoms, and are subsequently ignored by both mundane and CAIN authorities.
+[Volver al registro](00_registro.md)

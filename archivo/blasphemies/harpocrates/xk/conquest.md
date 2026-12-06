@@ -26,3 +26,5 @@ Una orden audible afecta a un grupo CAT de humanos o a un ser sobrenatural. Elig
 
 ## Territory
 Durante la escena designas como propio un territorio CAT+1 centrado en ti. Los seres sobrenaturales reconocen la pertenencia. Los humanos se muestran deferentes y pueden asumir que eres el propietario salvo que sepan lo contrario.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

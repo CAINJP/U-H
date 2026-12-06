@@ -32,4 +32,4 @@ Al terminar la misión conserva objetos pequeños por valor de Covert + ½ CAT, 
 ## Campañas breves
 Se puede combinar un segundo encuentro o reflexión, un tercer regalo y una pausa acordada por la mesa que permita avanzar los vínculos que alcancen el mínimo y renovar los límites entre misiones.
 
-[Preferencias y medidores](/archivo/mecanicas/harpo/affinity_trackers/00_guia.md) · [Objetos](/archivo/equipment/cardinal_virtuoso.md) · [Logros](/archivo/mecanicas/harpo/special_achievements/00_guia.md)
+[Preferencias y medidores](/archivo/virtues/01_afinidad.md) · [Objetos](/archivo/equipment/cardinal_virtuoso.md) · [Logros](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

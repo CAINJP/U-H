@@ -46,3 +46,5 @@ Mientras Law está activo, elige un efecto: concede hasta 3 Advantage Dice en to
 - **Rank III:** al usar Law, puede escoger dos efectos en vez de uno.
 
 **Perfil:** exorcista de pocas palabras, con libertad operativa excepcional y un historial de ejecución casi impecable. Su obediencia absoluta a la cadena de mando hace que CAIN la considere un arma de ejecución.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

@@ -49,3 +49,5 @@ En Bond Rank III, Faith puede convertir Null en esta versión permanente e irrev
 - **Rank III:** puede convertir Null en Immaculate Defiance of Heaven; la decisión no se puede revertir.
 
 **Perfil:** nacida en Europa oriental en 1672, Faith no manifiesta Grace ni Sin. No envejece con normalidad y es inmune a los fenómenos psíquicos; CAIN cree que su blasphemy absorbe las demás. Se despliega especialmente para capturar binders renegados.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

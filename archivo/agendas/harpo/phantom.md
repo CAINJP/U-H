@@ -9,3 +9,5 @@ Agenda especial para un exorcista retirado o cuyo cuerpo no fue recuperado. Su p
 
 ## Habilidad: Lingering Scent of Death
 No puedes sufrir muerte instantánea. Si mueres y no desafías tu destino, quedas inconsciente hasta que acabe la escena. No recibes Scrip por misiones y solo obtienes XP al cumplir esta agenda. Al final de una sesión respondes “¿descubriste quién eres realmente?”; si la respuesta es sí, puedes cambiar gratis a otra agenda y pierdes esta habilidad.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

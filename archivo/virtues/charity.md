@@ -49,3 +49,5 @@ A cambio, cuando uno gana una Affliction o Hook, ambos lo reciben; cuando uno ga
 - **Rank III:** sus poderes que normalmente tienen como objetivo “self” también pueden afectar a cualquier exorcista con quien esté Entwined.
 
 **Perfil:** una misma persona —o dos personas con idéntica apariencia y personalidad— repartida entre dos cuerpos. CAIN ha mantenido varias generaciones de Charity desde al menos 1850; cuando uno de sus cuerpos muere, selecciona un reemplazo.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

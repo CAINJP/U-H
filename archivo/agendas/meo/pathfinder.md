@@ -14,3 +14,5 @@
 - **Local Customs:** te integras mejor entre civiles locales; confían antes en ti y las autoridades te señalan menos.
 - **Well-Traveled:** puedes hablar y leer cualquier idioma humano normal con comprensión rudimentaria.
 - **Internal Compass:** una vez por Hunt pregunta a Admin, basándose en las pistas existentes, dónde ir después. Debe dar lugar o dirección, no todos los detalles.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

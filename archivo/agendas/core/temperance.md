@@ -23,3 +23,5 @@ Una vez por Hunt y fuera de un conflicto, tira y aplica un dado de descanso a ti
 
 ### Gentleness
 Durante una escena sufres 1 Stress menos cada vez que recibes Stress. Se termina si realizas una acción dañina o de fuerza; después no puedes volver a usarla hasta descansar.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

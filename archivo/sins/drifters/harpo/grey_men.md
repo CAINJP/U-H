@@ -4,9 +4,7 @@
 
 **ID:** 12
 
-Pequeñas figuras relacionadas con el imaginario colectivo extraterrestre.
+## Observaciones de campo
+Miden de 30 a 90 cm. La idea colectiva de lo extraterrestre les dio forma. Las creencias de quienes los observan se vuelven reales, incluida la sospecha de que sean peligrosos. También reaccionan si sufren daño. Al morir se disuelven en bruma psíquica. Las imágenes siempre salen borrosas y el recuerdo desaparece en dos o tres días.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-1-3 ft tall. Formed from the psychic gestalt of humanity’s ideas around “aliens”. When they appear in an area, assumptions or beliefs about them manifest into reality. Only aggressive when harmed or if suspected to be dangerous. Upon death they dissipate into a psychic mist. They fade from the memory within 2-3 days and images taken of them always appear blurry.
+[Volver al registro](00_registro.md)

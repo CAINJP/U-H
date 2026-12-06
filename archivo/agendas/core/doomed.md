@@ -25,3 +25,5 @@ Gana 1d3 Sin para conceder a un aliado, durante una escena, los beneficios de un
 
 ### Metamorphosis
 Entre misiones o mientras descansas, gana 1 Sin para volver a tirar la habilidad de uno de tus Sin Marks. Si sale una habilidad que ya tienes, elige una de las dos.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

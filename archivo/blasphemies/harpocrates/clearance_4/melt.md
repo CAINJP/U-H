@@ -28,3 +28,5 @@ Una vez por escena cubre tu cuerpo con una membrana psíquica resbaladiza. Cuest
 
 ## Toxin
 Elige el efecto sobrenatural de contacto de la ficha. Los objetivos mundanos lo padecen de inmediato y los seres psíquicos requieren una tirada de PSYCHE.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

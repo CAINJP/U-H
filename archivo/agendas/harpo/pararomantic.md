@@ -12,3 +12,5 @@
 - **Twisted Psyche:** una vez por descanso, después de encontrar un Sin o drifter, puedes usar contra humanos mundanos un poder que normalmente solo afecta objetos.
 - **Oddity:** seres sobrenaturales que puedan percibirte nunca te eligen como objetivo en la primera ronda de conflicto.
 - **Inverted Clarity:** con al menos dos lesiones y en la misma escena que el Sin, pregunta a Admin una respuesta a una Trauma Question. Solo puede relacionar pistas que ya conoces.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

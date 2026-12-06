@@ -27,3 +27,5 @@ Haz progresar una marca propia o de un exorcista. Su siguiente activación gana 
 
 ## Blossom
 Fuerza el crecimiento de materia orgánica en un área CAT a tu alrededor. La vegetación puede transformar el lugar y las criaturas mundanas elegidas sufren cambios físicos acelerados. Usa PSYCHE para aplicaciones creativas.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

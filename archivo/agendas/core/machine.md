@@ -23,3 +23,5 @@ Durante una escena obtienes +1D en todas las acciones de investigar, analizar o 
 
 ### Neat Little Universe
 Dos veces por Hunt, fuera de un conflicto, ajusta en +1 o −1 cualquier talisman de tu hoja o de la de un aliado.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

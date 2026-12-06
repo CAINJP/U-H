@@ -26,3 +26,5 @@ Hasta CAT seres vivos pierden la capacidad de sentir placer o satisfacción, que
 
 ## Amicide
 Provoca hambre sobrenatural en un grupo de hasta CAT+1. Los afectados se vuelven unos contra otros. La siguiente acción que aproveche la distracción obtiene +1D.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

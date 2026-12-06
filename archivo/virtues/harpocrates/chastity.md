@@ -49,3 +49,5 @@ La armadura soporta estrés igual a 4 + ½ CAT antes de romperse. Los efectos qu
 - **Rank I:** obtienes Iron Maiden.
 - **Rank II:** +1 personalización gratis al inicio de cada misión.
 - **Rank III:** al responder “sí” a las tres preguntas de llegada, determinas con precisión dónde aparece; si usas la llegada para atacar, inflige marcas iguales a tu CAT.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

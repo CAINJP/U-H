@@ -4,9 +4,7 @@
 
 **ID:** 282
 
-Localizado a menudo en edificios abandonados antes frecuentados por niños.
+## Observaciones de campo
+Aparece sobre todo en lugares abandonados donde antes se reunían muchos niños. Se han documentado avistamientos en hogares, escuelas y guarderías.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Found most often in abandoned places that had a lot of children - homes, schools, childcare centers.
+[Volver al registro](00_registro.md)

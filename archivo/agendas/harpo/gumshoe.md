@@ -12,3 +12,5 @@
 - **The Long Goodbye:** una vez, al sufrir muerte instantánea y antes de cumplir tu pasiva, puedes aplazar la muerte y eliminar una lesión. Al acabar la misión sufres muerte instantánea inevitable.
 - **Asphalt Jungle:** la primera vez que conoces a alguien mencionado antes por un NPC, obtienes +1D en tu primera acción para establecer contacto o interrogarlo.
 - **Maltese Falcon:** las acciones para hacerte pasar por investigador privado nunca son Hard.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

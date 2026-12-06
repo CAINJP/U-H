@@ -29,3 +29,5 @@ Redirige hacia ti una Threat o acción dañina visible dentro de CAT que iba a a
 
 ## Fizzle
 Durante una escena, tú y los humanos en un área CAT móvil quedáis sujetos a una racha de fracasos. No podéis ganar juegos de azar ni superar la mediocridad. Por cada Pathos gastado con Burden puedes hacer fracasar una acción humana importante. Agotar Pathos de esta forma vuelve difíciles tus tiradas el resto de la escena.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

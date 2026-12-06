@@ -63,3 +63,12 @@ button:active:not(:disabled){filter:brightness(1.25);}
 /* 1.4.0 — supplied CAIN insignia */
 .header-emblem,.boot-emblem{object-fit:contain;filter:drop-shadow(0 0 5px #9acfa266)}
 .boot-emblem{width:96px;height:110px}.header-emblem{width:42px;height:48px}@media(max-width:650px){.boot-emblem{width:65px;height:76px}.header-emblem{width:30px;height:36px}}
+
+/* La estela se dibuja detrás del puntero nativo. */
+.phosphor{position:fixed;top:0;left:0;z-index:30;width:13px;height:19px;pointer-events:none;opacity:0;background:var(--bright);clip-path:polygon(0 0,0 87%,30% 67%,54% 100%,70% 92%,47% 60%,92% 60%);will-change:transform,opacity}
+@media(prefers-reduced-motion:reduce){.phosphor{display:none}}
+@media(max-width:650px){.header-controls{flex-shrink:1}.fx-controls{gap:2px;max-width:158px}.fx-controls button{white-space:nowrap}}
+#view .article-index{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0 14px}
+#view .article-index select{max-width:100%;min-width:0;flex:1 1 14em;background:var(--bg);color:var(--text);font:inherit;border:1px solid var(--line);padding:6px}
+#view .article-index button{border:1px solid var(--line);font-size:.86em;padding:6px}
+#view :is(h3,h4){scroll-margin-top:10px}

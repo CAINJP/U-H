@@ -27,3 +27,17 @@ Invierte un campo sobre un bloque de materia no viva cuyo tamaño escala con tu 
 ## Fortress — Summon, Short, hasta descansar
 
 Una vez por escena crea una barrera plana de fuerza iridiscente de tamaño hasta CAT. Puede cruzar materia no viva, pero no puede doblarse. Es sólida e impide atravesar materia o energía viva e inerte. Tiene un talismán de durabilidad de 2+CAT segmentos que puede recibir daño; desaparece al destruirse, al volver a usar Fortress o al descansar.
+
+## Quirks · Games for Freaks IV
+Sustituye **Iron Soul** por una de las variantes siguientes.
+
+### Steel Soul
+Recibes Severance gratis incluso por encima del límite de cinco poderes. Funciona con +1 CAT y exige portar un filo en una o ambas manos. A alcance corto puedes proyectar una fuerza cortante menor con PSYCHE sin gastar Burst. Basta para cortar una cuerda, pero no para causar daño importante.
+
+### Silver Soul
+Al cerrar una escena de conflicto borra 1 estrés si has seguido algún objetivo de tu Agenda. Si no seguiste ninguno, recibe 2 de estrés no letal.
+
+### Lead Soul
+Tu peso se triplica. Para moverte contra tu voluntad hace falta una fuerza al menos dos CAT superior. Tus golpes sin equipo cuentan como equipo de servicio mejorable. Caídas e impactos de vehículos u objetos causan como máximo 1 estrés. Moverte deprisa es difícil por defecto.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

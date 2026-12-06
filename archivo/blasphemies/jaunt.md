@@ -29,3 +29,17 @@ Al tocar los ojos de cadáveres, fuerzas una apariencia de vida en un grupo de h
 ### Passenger — Curse, Extreme, una escena
 
 Elige un grupo voluntario de humanos o exorcistas de tamaño no superior a la mitad de tu CAT, dentro de alcance extremo y capaz de verte u oírte (también telepáticamente). Sus presencias psíquicas entran en tu cuerpo: sus cuerpos quedan flácidos, indefensos e insensibles, mientras comparten contigo el control y los sentidos. Puedes cederles el control para que hagan tiradas con sus propias habilidades usando tu cuerpo y equipo, y puedes prepararlos o ayudarlos normalmente. No pueden usar poderes psíquicos mientras te ocupan; tú recibes el daño y las consecuencias de sus acciones.
+
+## Quirks · Games for Freaks IV
+Sustituye **Ghostwire** por una de las variantes siguientes.
+
+### Corpus
+Una vez por escena toca un cadáver para conocer el tiempo exacto desde su muerte y ver sus últimos momentos. Gana 1D al aprovecharlo en la siguiente acción de la escena. Possession funciona gratis en cadáveres y Desecrate también sirve en humanos vivos inconscientes.
+
+### Hollow
+Usa Geist sin Burst una vez entre descansos. Con un único Passenger ambos podéis usar poderes a través de tu cuerpo. El pasajero paga sus recursos y tú recibes los efectos y consecuencias. Sus poderes cesan en cuanto se marcha.
+
+### Silver Sight
+Eres ciego y obtienes Threads gratis, permanente y compatible con otros poderes. Las tareas visuales son difíciles excepto contra seres vivos o si cuentas con trabajo en equipo o preparación. En un área ½ CAT detectas aproximadamente la sensibilidad psíquica de los presentes, así como cercanía y potencia de seres sobrenaturales.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

@@ -13,3 +13,11 @@ WIRE trata las redes telefónicas y eléctricas como venas psíquicas. El uso pu
 - **Disk** — Gasta un Psyche Burst y toca a humano/exorcista voluntario adyacente o un objeto, vehículo/estructura de tamaño CAT (con lo que contiene) para guardarlo en un CD. Capacidad: CAT+1 discos; se reinician entre misiones. Una persona queda en estasis, sin percepción ni daño, aunque sus hooks/afflictions pueden llenarse y aplicarse al liberarla. Al tocar el CD o si se rompe, reaparece a alcance corto aunque no haya espacio. Tira PSYCHE para efectos.
 - **Surge** — Te conviertes con hasta un grupo CAT de humanos/exorcistas cercanos en carga eléctrica psíquica y viajas por una línea telefónica o red informática hasta CAT+2. Debes ver el destino, conocer un número telefónico o la dirección de red; sin esos datos, Admin decide dónde apareces.
 - **Call** — Llama a cualquier humano, Sin o exorcista. Solo gastas el Psyche Burst si responden. Si no tienen teléfono, se manifiesta uno con un número nuevo; se desintegra al descansar.
+
+## Quirks · Games for Freaks IV
+Sustituye **Main Artery** por una de las variantes siguientes.
+
+### Worm
+Genera lecturas ligeras sin KP. Se disuelven tras unos minutos sin contacto. Los libros sustituyen a teléfonos y ordenadores. Terminal y Deck producen libros adecuados, incluso a partir de cuerpos. Surge exige conocer el libro de destino. Disk convierte al objetivo en libro. Si el destinatario responde a Call aparecen dos diarios que reproducen al instante lo escrito en el otro a cualquier distancia.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

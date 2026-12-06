@@ -9,3 +9,5 @@ Agenda concedida por Admin cuando el exorcista ha presenciado un futuro terrible
 
 ## Habilidad: Albatross
 Una vez por misión, al hacer una acción donde la vida o seguridad de alguien esté en juego, tira dos veces la reserva y escoge qué resultado conservar. Si esa acción ayuda a cumplir Change the Future, elimina 1 marca del talismán XK.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

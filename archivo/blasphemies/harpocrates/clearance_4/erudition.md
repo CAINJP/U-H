@@ -20,3 +20,5 @@ Una vez por escena entra a largo alcance en la mente de alguien vivo cuyo nombre
 
 ## Codex
 Una vez por descanso registra un poder que no poseas cuando lo veas en uso. Puedes retener ½ CAT + 2 poderes y anotar quién lo usó, dónde y cuándo. Una vez por descanso puedes citar lo que recuerdes y usar uno con tu CAT y el coste habitual en Bursts. Después lo borras y ganas 1d3 Sin.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

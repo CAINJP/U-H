@@ -4,9 +4,7 @@
 
 **ID:** 282
 
-Entidad anómala con registro propio; el identificador aparece duplicado en el original.
+## Observaciones de campo
+Flota en grupos sobre lugares con muchas víctimas, especialmente tras incidentes psíquicos. Se les llama los buitres del mar psíquico. Entre el 60 y el 85 % de quienes los observan de cerca dicen reconocer su propio cuerpo destrozado suspendido frente a ellos.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Free-floating entity that appears in numbers whenever there is a mass casualty event, especially those psychically caused. The vultures of the psychic sea. When viewed up close at least 60-85% of observers report seeing a badly mutilated and mangled version of their own body floating in front of them, as if they were torn apart by great forces.
+[Volver al registro](00_registro.md)

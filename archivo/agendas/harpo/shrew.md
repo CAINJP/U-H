@@ -12,3 +12,5 @@
 - **Blunt:** una vez por descanso, cuando hablas con sinceridad de forma hiriente, eliminas 1 Sin.
 - **Cornered Animal:** +1D para atacar o arremeter contra alguien cuando eres el único personaje jugador en la escena.
 - **Unsatisfied:** si una tirada obtiene un solo éxito, puedes sufrir 2 estrés para volver a tirar la reserva; el nuevo resultado es definitivo.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

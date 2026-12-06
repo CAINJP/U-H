@@ -23,3 +23,5 @@ Invierte la curación. Un humano mundano muere. Contra un ser sobrenatural tira 
 Une las sensaciones de dos objetivos tocados anteriormente, incluido tú. Si uno se resiste tira PSYCHE y gasta el Burst solo al tener éxito. Comparten la sensación del dolor, sin duplicar el daño. Pueden localizar heridas mutuas y tambalearse por sensaciones inesperadas. La siguiente acción que lo aproveche gana +1D.
 ## Necrosis
 Al llenarse el Hook, tira Fate. Un 1 causa 5 de estrés, 2–3 causan 4 y 4+ causan 4 no letales. Tira 2d6 y toma el menor para localizar una cicatriz permanente, en orden de 1 a 6, cuello, codos, muñecas, rodillas, tobillos o columna. Un doble 1 provoca muerte instantánea.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

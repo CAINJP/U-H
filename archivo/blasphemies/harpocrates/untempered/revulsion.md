@@ -29,3 +29,5 @@ Abruma dos sentidos a elección (vista, oído, olfato o gusto) de un objetivo a 
 
 ## Spew
 Obliga a alguien que te perciba a expulsar aquello que no puede soportar. Elige ½ CAT opciones entre el contenido del estómago, un recuerdo culpable o secreto, y su peor miedo o aquello que más le repugna. Los contenidos mentales salen en forma de confesión. La próxima acción que aproveche cada respuesta obtiene +1D.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

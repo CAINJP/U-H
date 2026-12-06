@@ -21,3 +21,11 @@ Gana 1d3 Sin para conceder un escudo que absorbe 2 de estrés externo. Si el rec
 ## Coil · instantáneo, corto
 Una extremidad se despliega para dañar o atraer al objetivo. Tira PSYCHE. Añade 1D si te quedan tres casillas de Sin o menos y 2 CAT si sufriste Overflow en esta misión.
 [Expediente de la anomalía](/archivo/sins/mother.md)
+
+## Quirks · Games for Freaks IV
+Sustituye **Mother’s Embrace** por una de las variantes siguientes.
+
+### Mother’s Love
+La infección es menos perceptible y conservas aspecto humano. Dos veces por caza, al activar un poder de Mother, pregunta a Admin qué susurra. Si obedeces, no gastas Burst, sumas 1D a sus tiradas PSYCHE y 1 CAT y cada coste de Sin del poder pasa a 1 mientras dure. La acción se vuelve arriesgada y el dado de riesgo muestra automáticamente un 1.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

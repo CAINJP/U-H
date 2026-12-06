@@ -23,3 +23,5 @@ Gasta 1 KP para obtener +1D en una tirada de reparar, fabricar, romper o modific
 
 ### Weak Spot
 Cuando un aliado realiza una acción violenta o de fuerza, puedes concederle +1D; si tiene éxito, también inflige +1 slash a un talismán. Solo puede beneficiar una tirada y se recupera al descansar.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

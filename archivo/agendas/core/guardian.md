@@ -23,3 +23,5 @@ Al descansar, los aliados que gasten dados de descanso pueden sustituir el resul
 
 ### Painkiller
 Tu primera Injury no reduce tu Stress máximo.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

@@ -7,21 +7,12 @@ Tras dieciséis años como supervisor de una central nuclear, S73 perdió su emp
 
 [Clasificación y casos relacionados](/archivo/sins/spider/clasificacion.md)
 
-## Perfil de la manifestación · EN
-Manipulative and obsessive, spiders are cunning sins that aim to have absolute influence over everything around themselves.
+## Origen de Spider · Impotencia
+Cuando alguien pierde el control de sí mismo y de lo que más le importa, una Spider puede surgir para decidirlo todo en su lugar. Son frecuentes las relaciones abusivas, obstáculos insalvables y cargos de responsabilidad vaciados de autoridad por la burocracia o las convenciones sociales. Su seda empieza sometiendo personas, alcanza el entorno y acaba modificando la realidad física local.
 
-Spiders are born from a deep sense of hopelessness, often among those who have been manipulated by others. They are driven by a need to have complete control in places where their host did not. By using a phenomenon known as "silk," spiders gradually weave a web of influence that extends beyond people, gradually ensnaring the environment itself, and eventually manipulating the very fabric of physical reality within a given locale. When a psychically sensitive person loses their grasp on both themselves and what is most important to them, a spider begins to crawl out from part of their mind.
+## Aspecto y manifestación
+Su silueta delgada y torcida despliega miembros prensiles que tejen sin descanso. La fusión envuelve al anfitrión en seda y le da brazos alargados. Su figura estilizada caricaturiza lo que los demás esperaban de él. La seda lo protege y llena el espacio de una opresión que hasta las personas corrientes perciben.
 
-Spiders commonly manifest in:
+## Conducta y relación con el anfitrión
+Alterna la euforia con el abatimiento. Cuantos más hilos emplea para dirigir cada gesto, menos puede moverse nadie. La parálisis resultante agrava su frustración y precipita el Sin Event. Prefiere que el propio entorno detenga a quien intervenga. Protege al anfitrión tras caminos enrevesados y puede obstaculizar la búsqueda sin abandonar el Palace.
 
-- people encountering unpassable roadblocks in life due to forces outside of their control.
-
-- teachers, politicians, or leaders that have been rendered useless by bureaucracy or societal convention. - people being manipulated in abusive relationships or families.
-
-**Emoción primaria** · Powerlessness
-
-## Aspecto y psicofisiología
- Spiders manifest as thin warped figures, oftentimes with many limbs or prehensile appendages which are always manipulating silk. When fused with a host, they may appear as a swaddled and sleeker version of themselves with multiple elongated arms, morphed into a perversion of what they are “expected” to be. Wrapped in silk, they are able to resist most forms of damage from a threat that rushes in without a plan to overcome it. As the spider fills a room with silk, its suffocating presence can be felt even by humans. When forced to fight, they are extremely fast and clever, utilizing its environment to full potential to quickly shut down dangerous threats.
-
-## Conducta
- Spiders are often neurotic in nature, switching between manic highs and depressive lows while they weave their web. Their silk allows them to control people’s actions and behaviors, but also slowly grinds activity to a halt when used in excess, often antithetical to the spider’s goal. This paradoxical situation leads to further emotional buildup, and inevitable sin-events. Spiders prefer not to kill or commit acts of violence directly, but will not hesitate to do so when encountering an exorcist in the way of its plan. They are extremely protective of their hosts, often creating complicated winding paths to find them, but can hinder the exorcists without ever having to leave their palace.

@@ -4,9 +4,7 @@
 
 **ID:** 00
 
-Fenómeno anómalo bajo observación de Mnemosyne.
+## Observaciones de campo
+Ningún medio permite percibirlo. Las imágenes y escritos que intentan documentarlo se borran o arden. Busca exclusivamente a exorcistas que han olvidado el rostro de su madre y arrasa cuanto se interpone. El informe cambia de voz al final. «Te quiere. Te echa de menos. Espera que por fin vuelvas a casa. Te he dejado las luces encendidas».
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Imperceptible through any means. Any recorded information about one from images to writing inevitably destroys itself, either fading away or physically combusting. A mysterious entity that only targets exorcists that have forgotten the face of their mother. Extremely violent and will eviscerate living beings to get to them. Loves you and misses you. Waiting for you to finally come home. I’ve left the lights on for you.
+[Volver al registro](00_registro.md)

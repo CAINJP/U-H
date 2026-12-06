@@ -46,3 +46,5 @@ Gasta todos tus Psyche Bursts restantes para imponer durante una escena un juego
 - **Rank III:** puede usar Shake una vez adicional por misión, pero el Admin elige el juego.
 
 **Perfil:** Prudence es la cara pública de CAIN ante gobiernos humanos. Es una negociadora carismática y una combatiente formidable, con varias identidades y dominio de múltiples idiomas.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

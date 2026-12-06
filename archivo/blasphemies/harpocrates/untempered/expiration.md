@@ -31,3 +31,5 @@ Al tocar a un vivo o cadáver, haz que emita gases peligrosos en un área CAT. P
 ## Dead Air — riesgo de aparición
 
 Tras usar un poder de Expiration que no sea Repose, marca una casilla de un talismán de 6 y haz Fate Roll. Si el resultado es igual o inferior a las casillas marcadas, entra el drifter Dead Air y se borran las marcas.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

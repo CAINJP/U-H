@@ -29,3 +29,5 @@ Una vez por caza, crea un sumidero CAT de área centrado en ti. Drifters, traces
 
 ## Lighthouse
 Una vez por escena emites una señal visible solo para quienes poseen Grace, a distancia CAT+1. Atrae un Drifter en segundos o minutos. Al principio puede quedar fascinado y distraído. La siguiente acción que aproveche la señal recibe +1D.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

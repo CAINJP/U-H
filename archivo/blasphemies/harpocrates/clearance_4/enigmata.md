@@ -31,3 +31,5 @@ Implanta recuerdos falsos en un humano mundano. Tira 1d3 para la variante. Cuand
 
 ## Mnemos
 Durante 33 segundos tú y los demás en área CAT olvidáis cómo respirar, moveros, luchar o usar tecnología según el dado. Con 5–6 se pierde el recuerdo de lo sucedido en ese intervalo. Ebbinghaus permite escoger el efecto marcando Descent o pagando 2d3 Sin en Descent.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

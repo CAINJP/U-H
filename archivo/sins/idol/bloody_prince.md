@@ -7,23 +7,12 @@ I887 había sido integrante de un popular grupo de idols. Su agencia la apartó 
 
 [Clasificación y casos relacionados](/archivo/sins/idol/clasificacion.md)
 
-## Perfil de la manifestación · EN
-Serene and charming, idols radiate an otherworldly beauty and poise. Unlike other sins, they possess the unique ability to appear visible to the graceless, and often take humanlike form.
+## Origen de Idol · Deseo
+La necesidad de sentirse querido puede dar lugar a un Idol. Aparece entre intérpretes que nunca encontraron público, personas para quienes ningún éxito ha resultado suficiente y quienes han crecido sin afecto o han sufrido abandono. Al principio parece dispuesto a remediar la soledad. Poco a poco enseña a su anfitrión a medir el cariño por la atención y la obediencia que consigue.
 
-Idols are born out of the basic human desire to be wanted and loved. In this way, they are sometimes regarded as the most generally benign in their intentions. However, much like other sins, their manifestation draws on the dark side of the human psyche and usually pulls their hosts into greater acts of vanity and control.
+## Aspecto y manifestación
+Puede hacerse visible incluso para quienes carecen de Grace. Suele adoptar una forma humana de belleza desconcertante. A veces tiene el rostro de la pareja soñada, de un progenitor o de ese amigo que siempre faltó. Al fusionarse realza lo que el anfitrión admira de sí mismo y borra lo que rechaza. Cuando desea exhibir su poder o se siente acorralado, abandona esa apariencia por otra aterradora.
 
-Idols commonly manifest in:
+## Conducta y relación con el anfitrión
+Su humor, su voz y su porte atraen a una multitud que con frecuencia se convierte en un culto. A quienes carecen de Grace les cuesta distinguir una sugerencia del Idol de un deseo propio y les resulta casi imposible desobedecer. El Idol tolera mal que alguien más sea el centro de atención. El afecto que prometía puede desembocar en un control absoluto y cruel.
 
-- failed actors, singers, or performers
-
-- people who suffer an extreme lack of fulfillment
-
-- people who have been abandoned or have lacked any human connection or love
-
-**Emoción primaria** · Desire
-
-## Aspecto y psicofisiología
- Idols commonly appear as humanlike in form. They may appear as someone desired by their host: their host’s ideal romantic partner, a parental figure, or a best friend. When fused with their hosts, they may enhance their hosts into ‘ideal’, more perfect versions of themselves, usually enhancing features a host deems desirable, and eliminating those seen as undesirable. They have a godly, otherworldly beauty to them that can be stunning to humans, especially the graceless. When forced into a corner, or when they want to display their power, idols are capable of taking other, more terrible forms.
-
-## Conducta
- Idols radiate charisma, and unique among sins, draw other people to them, usually coalescing into a massive cult. Their voices and appearances are hypnotizing to the graceless and they are able to issue commands or suggestions that humans find nearly impossible to ignore. They can be charming, funny, and find it intolerable when they are not the center of attention. At their worst, they represent the worst aspects of love and desirability - absolute, almost sadistic control and selfishness.

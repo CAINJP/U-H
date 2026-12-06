@@ -97,3 +97,16 @@ El acceso se descubre a través del programa de MNEMOSYNE.
 - **Fancy Undergarments · 3 Scrip.** Prendas interiores para el tiempo libre.
 - **Make Up Options · 2 Scrip.** Estuche de maquillaje utilizable antes de salir de misión.
 - **Handbag · 4 Scrip.** Bolso de gama alta para objetos pequeños. Puede llevarse en misión.
+
+## Servicios funerarios · Harpocrates
+CAIN cubre la cremación de los cuerpos recuperados. Para acceder a las opciones ampliadas hace falta contar con el favor de la administración de instalaciones.
+|Servicio|Scrip|Condiciones|
+|---|---|---|
+|Cremación|0|Procedimiento ordinario sin ceremonia.|
+|Flores|1|Ramo conmemorativo.|
+|Presenciar la cremación|1|Acceso durante diez minutos.|
+|Entierro|2|Parcela externa. Puede comprarse anticipadamente.|
+|Testamento notarial|3|Designa a un albacea de CAIN y reparte objetos, ampliaciones y derechos comprados. Los efectos no se acumulan.|
+|Viaje y pase de una hora|5|Consumible. Desplazamiento pagado a un lugar autorizado para dispersar las cenizas. Estancia máxima de una hora.|
+
+[Últimas palabras](/archivo/mecanicas/harpo/death_curses/00_guia.md) · [Regalos y pases](cardinal_virtuoso.md)

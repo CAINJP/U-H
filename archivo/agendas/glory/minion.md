@@ -16,3 +16,5 @@ Agenda registrada vinculada a Loyalty Tokens de Pillars. Elige un Pillar al que 
 - **Crawl Another Day:** al recibir una lesión, puedes desaparecer hasta que cambie la escena y obtener +1D en Covert durante la escena siguiente.
 - **Nepotism:** cada vez que tu Virtue Bond sube por encima del rango 0, recibes un Loyalty Token de un Pillar elegido; no aplica a Bonds con Fortitude.
 - **Snitch:** cuando el Heat Talisman de un benefactor se llena, puedes añadir una marca más. Si se excede, cancelas hasta la Hunt siguiente los efectos negativos de resultados de Loyalty Check inferiores a 6.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

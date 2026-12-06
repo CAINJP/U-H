@@ -76,8 +76,21 @@ export function decorate(content,record,id,path){
  }
  pages.forEach((key,i)=>nav.append(button(key.replace('gff4-','Quirks · ').toUpperCase(),()=>select(i))))
  select(0);content.append(section)
- if(path.includes('/mecanicas/')&&content.textContent.length<650){
- const sel=holder.querySelector('details');if(sel)sel.open=true
+ if(h){
+   const jumps=el('div','','article-index');
+   jumps.setAttribute('aria-label','Secciones de la ficha');
+   const headings=Array.from(content.querySelectorAll('h3,h4')).filter(x=>!x.closest('.readings'));
+   if(headings.length>=3){
+     const select=el('select');select.setAttribute('aria-label','Ir a una sección');
+     select.append(el('option','Ir a una sección…'));
+     for(const heading of headings)select.append(el('option',heading.textContent));
+     select.onchange=()=>{
+       const dest=headings[select.selectedIndex-1];if(!dest)return;
+       select.selectedIndex=0;dest.tabIndex=-1;dest.focus({preventScroll:true});dest.scrollIntoView({block:'start'});
+     };
+     jumps.append(select);
+   }
+   jumps.append(button('Original en inglés ↓',()=>section.scrollIntoView({block:'start'})));
+   h.after(jumps);
  }
- if(h){const b=button('Ver '+title.toLowerCase()+' ↓',()=>section.scrollIntoView({block:'start'}));b.className='jump';h.after(b)}
 }

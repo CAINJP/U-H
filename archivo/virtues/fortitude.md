@@ -48,3 +48,5 @@ Gasta todos tus Psyche Bursts restantes (mínimo 1). Durante el resto de la esce
 - **Rank III:** puede usar Strength con seguridad una segunda vez por misión.
 
 **Perfil:** arma de eliminación de nivel calamidad. Sus capacidades físicas y su impulso destructivo son tan extremos que CAIN la mantiene congelada y desarrolla armamento especialmente templado para ella.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

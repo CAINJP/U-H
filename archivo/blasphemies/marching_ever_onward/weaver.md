@@ -27,3 +27,5 @@ Concentras las líneas en una punta y tiras PSYCHE para empalar al objetivo con 
 ## Dye — Transmute, Adjacent, hasta descansar
 
 Manipulas la polaridad de las líneas en un área de hasta CAT y escoges un efecto: la vegetación crece y puedes orientar algo su crecimiento; brota agua del suelo incluso a través de material impermeable; el terreno emite luz como un reflector; o los animales se vuelven amistosos y te defienden mientras permanezcas allí.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

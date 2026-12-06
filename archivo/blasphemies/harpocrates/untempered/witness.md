@@ -29,3 +29,5 @@ Una vez por escena establece comunicación directa a corto alcance con un humano
 
 ## Cognito
 Al llenarse el Hook, las tareas mentales complejas y el uso de poderes psíquicos son Hard durante la escena. Al terminar recibes una lesión salvo que apliques la alternativa de transferencia de la ficha.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

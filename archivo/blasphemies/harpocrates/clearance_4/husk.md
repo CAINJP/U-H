@@ -30,3 +30,5 @@ Una vez por caza, al sufrir al menos 3 de estrés de golpe o pagando 2, muda de 
 
 ## Dread
 Mientras mantengas contacto visual con el objetivo, ambos perdéis la capacidad de percibir a otros seres vivos y comunicaros con ellos. La próxima tirada que lo aproveche gana 1D. Acaba si recibes una Injury.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

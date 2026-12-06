@@ -16,3 +16,5 @@ Al escoger esta agenda, eliges una de sus habilidades o elige otro personaje par
 - **Pincushion:** exorcistas a alcance corto pueden recibir por ti lesiones o afflictions; ganan 1 XP, como máximo una vez por misión.
 - **Tagalong:** en teamwork, quien lidera recibe +1D, pero también 2 estrés no letal.
 - **Daydream:** al inicio de conflicto puedes eliminar todo tu estrés; si lo haces, como máximo tiras 1D en acciones durante el resto de la escena.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

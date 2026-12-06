@@ -12,3 +12,5 @@
 - **Thankless Job:** al final de sesión puedes gastar Pathos no usado para eliminar 1 estrés por Pathos (máximo 3). Si gastas alguno, ganas 1 Sin.
 - **Clock Out:** al acabar una escena de conflicto puedes gastar cualquier número de Psyche Bursts y eliminar 1d3 Sin por Burst.
 - **Indifference:** tanto si se perdona como si se ejecuta al Sin, una misión exitosa te da 4 Scrip en vez de la cantidad estándar.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

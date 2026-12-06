@@ -18,3 +18,5 @@
 - **Spotless:** una vez por misión, puedes destruir una ampliación estética de kit que poseas y cueste 3 o más Scrip para evitar una Injury.
 
 Puedes gastar Scrip como Kit Points.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

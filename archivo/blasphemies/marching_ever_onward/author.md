@@ -42,3 +42,5 @@ La pasiva también funciona con palabras escritas digitalmente, y puedes crear P
 
 - **Touch:** lanza a la víctima a distancia CAT.
 - **Read:** empuja con fuerza ligera todo lo que haya dentro de CAT de área.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

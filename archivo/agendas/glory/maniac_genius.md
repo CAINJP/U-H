@@ -16,3 +16,5 @@ Agenda registrada que requiere vínculos con exorcistas que tengan Decay Talisma
 - **You Dare Turn Against Me?!:** cuando se rompe un Bond tuyo con otro exorcista, recuperas 1 Psyche Burst.
 - **A Canvas for My Genius:** cada vez que un Bond tuyo progresa, evoluciona una Sin Mark que tenga la otra persona del Bond.
 - **Evil Pills:** al inicio de cada Hunt tira 1d6: 1–3 Qlippoth, 4–5 Adrenal Pill, 6 Black Blood Medicine. Aún debes gastar los KP para sacar la píldora.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

@@ -7,23 +7,12 @@ T777 perdió una suma enorme en el juego y fue desahuciado. En los tres meses po
 
 [Clasificación y casos relacionados](/archivo/sins/toad/clasificacion.md)
 
-## Perfil de la manifestación · EN
-Toads are crafty and avaricious sins with a very unique behavior pattern. They are by far the most intelligent sins, and present puzzling opponents to most exorcists.
+## Origen de Toad · Indulgencia
+El Toad nace de una privación material concreta. La incertidumbre sobre la próxima comida, la vivienda o el trabajo, la explotación laboral y las deudas asfixiantes aparecen con frecuencia en los historiales. Su primer propósito es acumular riqueza para el anfitrión. Una vez cubierta la carencia, ambos pueden descubrir que cada nueva adquisición solo aumenta su apetito.
 
-Toads are born out of deprivation and unfulfilled material needs. Therefore, unlike most other sins, they are extremely goal oriented. Once manifested, their primary need is to acquire as much material wealth as possible for their hosts. They revel in greed, driving their hosts to more spectacular heights of excess.
+## Aspecto y manifestación
+Corpulentos y sorprendentemente rápidos, tienen una destreza manual extraordinaria. Las lenguas prensiles y articulaciones dobles pueden pasar al anfitrión durante la fusión. Atraviesan rendijas diminutas y salvan distancias enormes de un salto. La boca encierra a veces el volumen de varias habitaciones. Su olor recuerda a una mezcla de limpiador de alfombras y colonia cara.
 
-Toads commonly manifest in:
+## Conducta y relación con el anfitrión
+Se cuentan entre los Sins más inteligentes. A menudo se detienen a conversar con los exorcistas por el placer de presumir, bromear o poner a prueba su ingenio. Su encanto oculta una impaciencia feroz. Cuando su anfitrión duda o tarda en satisfacer el siguiente capricho, esa complicidad puede convertirse en crueldad.
 
-- people suffering from major housing, job, or food insecurity
-
-- people who are exploited at work
-
-- people in crushing financial debt
-
-**Emoción primaria** · Indulgence
-
-## Aspecto y psicofisiología
- Toads are bulky but surprisingly fast sins with a great degree of manual dexterity. They often have prehensile tongues or double jointed limbs, and convey these features onto any hosts they are fused with. They are capable of squeezing through tiny spaces and leaping great distances. The gaping mouths of toads have space extending properties and are capable of storing an unreal amount of physical material - many rooms worth in some cases. All toads have a strong, not entirely unpleasant odor about them - something between carpet cleaner and expensive cologne.
-
-## Conducta
- Unlike other sins, who typically want to fight or escape exorcists, toads are fond of catching them in conversation to gloat or verbally spar. Toads are cunning, sharp tongued sins with a fondness for speech and tend to be witty or charming, with a good sense of humor. They seem to enjoy what they do and revel in excess as much as their hosts - although they are typically extremely impatient and may be cruel to slow or unwilling hosts.

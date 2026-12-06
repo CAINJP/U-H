@@ -49,3 +49,5 @@ Cuando estás al borde de la muerte, reduces en 3 el estrés de todas las fuente
 - **Rank I:** obtienes Clarity; una vez por misión.
 - **Rank II:** puedes pedir Scrip prestado a otros exorcistas; una vez por misión, romper tu primera stricture elimina 1 Sin.
 - **Rank III:** obtienes Lucidity of the Broken Mind; solo puedes activarla al borde de la muerte y, una vez activada, persiste como pasiva permanente.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

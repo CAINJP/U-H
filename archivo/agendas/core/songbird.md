@@ -23,3 +23,5 @@ Sufre 2 Stress no letales para obtener +1D en una tirada para mentir o manipular
 
 ### Fascination
 Al inicio de una Hunt, declara tu fascinación por otro personaje del grupo. Cuando saque un 6 en Risk, pierdes 1 Stress; cuando saque un 1, ganas 1 Stress no letal.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

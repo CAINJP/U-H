@@ -16,3 +16,5 @@ Agenda registrada para campañas con Blackcoat Pillars. Elige un Pillar como Lea
 - **Mouthpiece:** trata a tu Leader como benefactor Partisan; sus objetivos producen Loyalty Tokens en lugar de Favours.
 - **Emissary:** puedes tener hasta dos Loyalty Tokens de otro Pillar y convertir en cualquier momento sus Loyalty Tokens o Favours en los de tu Leader.
 - **Ultima Uniform:** tu Dress Uniform sirve como espacio adicional para un poder de Blasphemy; solo tienes acceso mientras el uniforme siga intacto.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

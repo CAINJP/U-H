@@ -14,3 +14,5 @@
 - **Cash Out:** Al usar Divine Agony, puedes sumar tu Pathos al resultado final en vez de obtener tiradas adicionales. El valor final no puede superar 6.
 
 Al morir, puedes repartir libremente tus Scrip entre los compañeros que sobrevivan.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

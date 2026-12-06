@@ -30,3 +30,5 @@ Alteras la tangibilidad de ti y lo que llevas; sigues siendo visible, pero no pu
 ## Daydream — Instant, una vez por descanso
 
 Al parpadear, retira de la realidad objetos visibles de tamaño combinado hasta CAT, o una persona mundana visible. La gente presente no cuestiona de inmediato la desaparición, aunque luego puede notarla. Añade los últimos 66 segundos a tu lista de sueños. Al retirar ese sueño, las cosas vuelven al lugar original; sucede al descansar o al final de la misión.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

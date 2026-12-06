@@ -4,9 +4,7 @@
 
 **ID:** 048
 
-Anomalía con morfología vermiforme.
+## Observaciones de campo
+A distancia pasa por una persona alta. Solo se ha observado en propiedades descuidadas, en especial viviendas. De cerca se distingue una multitud de gusanos que se retuercen y dividen sin cesar.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Could be mistaken for a tall person at a distance. Appearances only observered in neglected properties, especially residential. Entire entity appears to be made up of writhing, splitting worms.
+[Volver al registro](00_registro.md)

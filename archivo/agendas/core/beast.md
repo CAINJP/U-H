@@ -23,3 +23,5 @@ Puedes sufrir 2 Stress no letales para obtener +1D en una tirada violenta o de f
 
 ### Bare Teeth
 Con dos o más Injuries o Afflictions, tus capacidades físicas mundanas dejan de ser Hard contra fuerzas sobrenaturales y cuentan como 1/2 CAT en vez de CAT 0.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

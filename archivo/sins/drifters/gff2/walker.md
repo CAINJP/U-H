@@ -4,9 +4,7 @@
 
 **ID:** 074
 
-Anomalía catalogada en el registro Alpha.
+## Observaciones de campo
+Solo aparece con mal tiempo y se desvanece cuando despeja. Mide de seis a ocho metros. En lugar de cabeza presenta estructuras semejantes a brazos que se agitan sin función aparente. Puede quebrar árboles y postes. Su llamada de trompeta revela su posición pese a que carece de boca y cuerdas vocales visibles.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-6-8m tall. Only appears in inclement weather, and fades away when the weather stops. Head terminates in brachial structures that have no discernable purpose but can often be observed whipping from side to side. Strength capable of snapping trees, light poles, and power poles. Loud trumpeting vocalization often gives away its location. No observable vocal chords or mouth.
+[Volver al registro](00_registro.md)

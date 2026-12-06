@@ -12,3 +12,5 @@
 - **Magpie’s Nest:** +5 KP, pero cuando sacas un objeto del kit Admin decide cuál obtienes.
 - **Pale Garden:** una vez por descanso, si un aliado te cuestiona o confronta por tu cordura durante una escena de descanso, ambos podéis repetir un dado de descanso y conservar el resultado más alto.
 - **Deep End:** cada vez que ganas una Affliction eliminas 1 estrés; elimina 1 adicional si eso te deja con dos o más Afflictions.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

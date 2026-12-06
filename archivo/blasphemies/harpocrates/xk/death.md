@@ -26,3 +26,5 @@ Acelera el tiempo en un área CAT para objetos y seres mundanos. Los materiales 
 
 ## Empathy
 Reacciona a una muerte cercana. Los humanos mundanos dentro de un área CAT reproducen la misma causa de muerte. Un ser sobrenatural con dos segmentos o menos permite una tirada de PSYCHE. Hasta dos Bursts extra dan +1 CAT cada uno.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

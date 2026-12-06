@@ -23,3 +23,5 @@ Elige una blasphemy power que tenga tu rival. Puedes usarla durante esta Hunt, p
 
 ### Pincer Technique
 Cuando trabajas en equipo con tu rival, sufres 1 Stress no letal y puedes volver a tirar un dado; el segundo resultado es definitivo.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

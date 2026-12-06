@@ -23,3 +23,5 @@ Cuando ayudas con éxito a un aliado mediante Set Up, puedes sufrir 2 Stress no 
 
 ### It’s Nothing
 Puedes evitar una Injury diciendo “It’s Nothing”. En vez de borrar todo tu Stress, borra la mitad y gana el Hook “It’s Nothing”. No se pueden borrar sus segmentos; se llena al repetir la frase y por las vías normales de los Hooks. Si se completa, colapsas y sufres Instant Death, que no puedes ignorar. Si terminas la misión con ese Hook, obtienes una cicatriz cosmética permanente.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

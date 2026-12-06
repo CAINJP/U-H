@@ -1,9 +1,11 @@
-# Recreation
-
-Entre dos cacerías, todo el grupo puede elegir una única actividad opcional. Tomad su tarjeta de acceso, comprobad el periodo disponible y responded juntos a las preguntas impresas. La elección es compartida. Cocina, gimnasio, laboratorio, superficie y sala de descanso ofrecen situaciones distintas para explorar vínculos y vida cotidiana.
-
-**MATERIAL OFICIAL**
-
-Actividad grupal entre cacerías. Se elige una tarjeta de acceso a una instalación y se exploran las relaciones y preguntas de la escena.
-
-![Diagrama original de consulta](esquema.png)
+# Recreation · tiempo libre
+Una vez entre cacerías, el grupo puede elegir por consenso una actividad gratuita. Cada exorcista que se separe para hacer otra paga 1 Scrip, aunque otro ya haya pagado esa misma actividad. Si el pase indica mañana o tarde, elegid un solo turno. Recorred la mesa con las preguntas de la tarjeta y representad las escenas que os interesen.
+## Accesos
+- [Cocina y comedor](kitchen_access.md)
+- [Centro deportivo](gym_access.md)
+- [Laboratorio](lab_access.md)
+- [Superficie](surface_access.md)
+- [Sala de descanso](lounge_access.md)
+## Sanciones
+Dar entrada a personas sin autorización, alterar la vigilancia, causar daños, dejar desorden o sacar objetos conlleva perder el siguiente periodo recreativo. La reincidencia o una infracción grave puede costar 1–2 Scrip adicionales o una medida disciplinaria.
+![Plano de las instalaciones](esquema.png)

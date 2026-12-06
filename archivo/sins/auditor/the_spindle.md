@@ -7,23 +7,12 @@ El documento original está censurado. Se distinguen fragmentos sobre bajas, da�
 
 [Clasificación y casos relacionados](/archivo/sins/auditor/clasificacion.md)
 
-## Perfil de la manifestación · EN
-Auditors are cold, dispassionate sins which, despite their professional and austere demeanor, pose incredible metaphysical threats to the world and any Exorcists sent to hunt them down.
+## Origen de Auditor · Arrepentimiento
+El Auditor aparece cuando alguien desea que sus actos se borren incluso de la memoria del mundo. Hay casos de personas fallecidas con sueños pendientes, supervivientes únicos de desastres y figuras públicas caídas en desgracia. Mientras el Lord reconstruye una ilusión del pasado, el Auditor viaja por la historia y altera acontecimientos pasados o futuros para retirar cada motivo de culpa.
 
-Auditors are created from powerful concentrations of regret - when a host’s past actions become too heavy to bear and they wish for themselves, and the world, to forget it ever happened. As opposed to Lords, which merely create the illusion of a land before the time of their host’s loss, Auditors actually alter time, capable of traveling across time and altering past (or future) events directly. In service to their host, they warp through time, gradually erasing anything and everything which sparks feelings of guilt or shame within the host. Doing so has gruesome ramifications for the flow of history - reversing an Auditor’s actions is a difficult and classified process, but ultimately necessary to prevent the total degradation of our own timeline. Worse still, should an Auditor complete its given task, it begins working on erasing the last vestige of its host’s guilt; itself. Should this happen, the resulting paradox would be catastrophic.
+## Aspecto y manifestación
+Parece una estatua o una construcción de geometría extraña. Hasta los ejemplares de aspecto orgánico incorporan piedra, metal o plástico. Sus numerosos ojos parecen observar a la vez distintas direcciones del tiempo.
 
-Auditors commonly manifest in:
+## Conducta y relación con el anfitrión
+Se considera un empleado contratado para cumplir un encargo. Habla con la fría precisión de una máquina y solo suele intervenir contra quien entorpece su trabajo. CAIN mantiene en secreto el difícil procedimiento necesario para revertir sus cambios antes de que la cronología se desintegre. Si completa el encargo, intenta eliminar el último vestigio de la culpa que lo originó, su propia existencia. La paradoja resultante sería catastrófica.
 
-- Individuals who die with unfulfilled dreams
-
-- Sole survivors of natural disasters, fatal accidents, or other similar events
-
-- Politicians or celebrities whose reputations were tarnished by scandal or misdemeanor
-
-**Emoción primaria** · Regret
-
-## Aspecto y psicofisiología
- Auditors are universally harsh and strange in their appearance, often taking forms of statues or constructs rather than resembling biological entities. The most common feature across all Auditors is the large number of eyes, seemingly peering across time in all directions. Even the more organic-looking Auditors are in some part comprised of stone, metal, or plastic - sterile and unfeeling, and at times uncomfortably abstract.
-
-## Conducta
- Auditors are unique from every other Sin in the way that they interact with their host. Rather than having any real emotional or personal attachment, they merely view themselves as “employees” or “contractors” of the host, carrying out a necessary task as is their function. They speak in a manner similar to that of a simple machine; some degree of intelligence, but utterly lacking in affect or emotion. They rarely seek out conflict unless their “work” is hindered, in which case they bring the full force of their temporal manipulation to bear.

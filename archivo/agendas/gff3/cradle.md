@@ -16,3 +16,5 @@ Agenda vinculada a **Mother** y a un personaje ward que puedes escoger o asignar
 - **Fragile:** +2 al estrés máximo, pero solo puedes eliminar estrés al sufrir una lesión.
 - **Sin Eater:** una vez por Hunt, con un gesto afectuoso, transfieres de tu ward a ti cualquier cantidad de estrés y hasta una affliction o hook; puede herirte o matarte.
 - **Offering:** a alcance corto de tu ward, gana 1d3+1 Sin para evitarle una lesión, o 1d6+2 para evitar su muerte instantánea; cada opción una vez por Hunt. Tu ward queda a un punto de estrés de su máximo.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

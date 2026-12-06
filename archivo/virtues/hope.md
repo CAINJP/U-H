@@ -49,3 +49,5 @@ En Bond Rank III puedes extender la duración pagando costes acumulativos: hasta
 - **Rank III:** puede usar Veil para borrar recuerdos durante periodos más largos, pagando los costes indicados arriba.
 
 **Perfil:** la organización la mantiene en la estación orbital SERAPH por su poder para ocultar a gran escala la actividad de CAIN. Hope es la persona número 41 en ocupar el puesto.
+
+[Encuentros, regalos y rupturas](/archivo/virtues/01_afinidad.md) · [Logros del equipo](/archivo/mecanicas/harpo/special_achievements/00_guia.md)

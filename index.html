@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark">
-<link rel="icon" href="sistema/favicon.png"><title>CAIN // CENTRAL ARCHIVE</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sistema/estetica.css"><script>
+<link rel="icon" href="sistema/favicon.png"><title>CAIN // CENTRAL ARCHIVE</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="sistema/estetica.css"><script defer src="sistema/signalis.js"></script><script>
 document.addEventListener('DOMContentLoaded',()=>{
  const app=document.createElement('script');
  if(location.protocol==='file:'){app.src='sistema/portatil.js'}else{app.type='module';app.src='app.js'}
@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 </head>
 <body>
 <main class="terminal" aria-label="CAIN Central Archive">
-<header><div class="brand"><img class="header-emblem" src="sistema/cain-logo.webp" alt=""><div><h1>[ CAIN ] CENTRAL ARCHIVE</h1><p>TERMINAL 04 // BUILD 1.5.1</p></div></div><div class="header-controls"><span id="status">■ OFFLINE</span><div class="fx-controls"><button id="crt-toggle" type="button" aria-pressed="true" title="Activar o desactivar filtro CRT">[ CRT: ON ]</button><button id="sfx-toggle" type="button" aria-pressed="true" title="Activar o desactivar sonidos de interfaz">[ SFX: ON ]</button></div></div></header>
+<header><div class="brand"><img class="header-emblem" src="sistema/cain-logo.webp" alt=""><div><h1>[ CAIN ] CENTRAL ARCHIVE</h1><p>TERMINAL 04 // BUILD 1.6.0</p></div></div><div class="header-controls"><span id="status">■ OFFLINE</span><div class="fx-controls"><button id="crt-toggle" type="button" aria-pressed="true" title="Activar o desactivar filtro CRT">[ CRT: ON ]</button><button id="ghost-toggle" type="button" aria-pressed="true" title="Estela del cursor">[ GHOST: ON ]</button><button id="sfx-toggle" type="button" aria-pressed="true" title="Activar o desactivar sonidos de interfaz">[ SFX: ON ]</button></div></div></header>
 <section id="login" class="login"><div class="login-inner"><div id="startup"><div class="cain-emblem" aria-hidden="true"><img class="boot-emblem" src="sistema/cain-logo.webp" alt=""><div class="cain-mark">CAIN</div><small>CENTRAL ARCHIVE // SYSTEM BOOT</small></div><div class="boot-label"><span id="boot-stage" role="status">INITIALIZING TERMINAL</span><span id="boot-percent">000%</span></div><progress id="boot-progress" max="100" value="0" aria-label="Carga del sistema"></progress></div><pre id="boot">CAIN NETWORK INTERFACE
 INITIALIZING ARCHIVE...</pre><form id="login-form" hidden><label for="exorcist">EXORCIST ID</label><div class="input-row"><input id="exorcist" required autocomplete="off" spellcheck="false" placeholder="X971"><button type="submit">[ CONNECT ]</button></div><p id="login-message" role="status">AWAITING IDENTIFICATION</p></form><button id="shared-settings" type="button">[ ARCHIVO COMPARTIDO ]</button><div id="shared-login" hidden></div><section id="welcome" hidden aria-live="polite"><div class="cain-emblem" aria-hidden="true"><img class="boot-emblem" src="sistema/cain-logo.webp" alt=""><div class="cain-mark">CAIN</div><small>EXORCIST IDENTIFICATION // VERIFIED</small></div><h2 id="welcome-id"></h2><small id="welcome-stage" role="status">ACCESS GRANTED // ESTABLISHING SESSION</small><div class="welcome-progress" aria-hidden="true"><span></span></div></section></div></section>
 <section id="workspace" hidden>

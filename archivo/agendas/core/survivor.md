@@ -10,3 +10,5 @@
 ## Habilidades
 ### Will to Live
 Tu Stress máximo aumenta en 1. Cada vez que sufrieras Instant Death, tira 1d6: con un 6, la ignoras.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

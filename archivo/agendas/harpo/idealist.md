@@ -12,3 +12,5 @@
 - **Equal Under Heaven:** si la misión termina con el host vivo y el Sin perdonado, ganas +1 XP; ganas +2 XP si convenciste a un aliado que quería ejecutarlo.
 - **Pacifist:** +1D para convencer a alguien de dejar de luchar o evitar una pelea.
 - **I Remember, And She’s Smiling:** una vez por misión, al borde de la muerte y con más de la mitad de tus cajas de Sin marcadas, haz una prueba Hard de PSYCHE. Si tienes éxito, curas una lesión.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

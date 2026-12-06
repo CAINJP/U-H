@@ -29,3 +29,5 @@ En un área CAT centrada en ti puedes silenciar o triplicar el volumen de un obj
 
 ## Tinnitus
 Cuando se llena el Hook pierdes el oído hasta el final de la escena. Terminan los poderes de Roar y no puedes activarlos. Las acciones auditivas son Hard sin preparación o trabajo en equipo.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

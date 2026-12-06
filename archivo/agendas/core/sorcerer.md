@@ -23,3 +23,5 @@ Elige una power de cualquier blasphemy que no tengas. Puedes usarla sin cambiar 
 
 ### Weave
 Al usar una blasphemy, puedes aumentar en 1 el CAT de la siguiente blasphemy que un aliado use contra el mismo objetivo y darle +1D en las tiradas. No puedes volver a usar esta habilidad hasta descansar.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

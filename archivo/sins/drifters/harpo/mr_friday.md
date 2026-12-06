@@ -4,9 +4,7 @@
 
 **ID:** 05
 
-Entidad registrada por Mnemosyne bajo ese nombre.
+## Observaciones de campo
+Con gabardina y sombrero de ala ancha parece un humano algo más alto de lo corriente. Al provocarlo se revelan distorsiones sobrenaturales en las manos y el rostro.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-A drifter that often appears in a trench coat and wide brimmed hat. Appears to be a slightly taller than average mundane human but once provoked reveals distinctly supernatural distorted features on the hands and face.
+[Volver al registro](00_registro.md)

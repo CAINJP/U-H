@@ -14,3 +14,5 @@ Agenda registrada para una unidad RE:BOUND. Solo puede obtenerse transformando l
 - **All the Small Things:** al sufrir una lesión puedes amputarte una parte y enviarla a actuar de forma autónoma, reduciendo la dificultad de una tarea apropiada. Al final de la escena tira 1d2; con 1, la parte vuelve y eliminas la lesión.
 - **Zombie:** tus dientes se afilan y se vuelven un arma de servicio mejorable que no se puede quitar.
 - **Earth Locker:** +1D para excavar, ocultarte en tierra o hacerte pasar por un cadáver normal.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

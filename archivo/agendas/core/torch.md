@@ -23,3 +23,5 @@ Al final de una sesión, puedes reescribir algo que otro personaje aprendió de 
 
 ### Strive
 Una vez por Hunt, puedes hacer que tú o un aliado vuelva a tirar una acción completa y se quede con el segundo resultado.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

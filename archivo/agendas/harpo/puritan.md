@@ -12,3 +12,5 @@
 - **Filth Destroyer:** +1D para dañar trazas o drifters que te hayan infligido una Affliction.
 - **Proselytize:** al empezar misión elige un exorcista y concédele temporalmente tu Agenda Item no resaltado. Cada sesión que lo cumpla, elimina 1 Sin.
 - **Valley of the Shadow of Death:** antes de una tirada de resistir, puedes imponer −2 a su resultado; cada uso reduce permanentemente en 1 tu estrés máximo.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

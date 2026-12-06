@@ -4,9 +4,7 @@
 
 **ID:** 004
 
-Asociado a zonas rurales y boscosas.
+## Observaciones de campo
+Habita bosques y zonas rurales. Bajo el pelo espeso asoman dedos humanos. Carece de aparato digestivo, ingiere mediante una mandíbula faríngea y regurgita pelo y huesos. Imita el habla humana.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-Appears mostly in woodland or rural settings. “Hair” is thick and profusive. Humanlike digitation. Has no digestive system and regurgitates the hair and bones of prey, uses pharyngeal jaw to “eat”. Capable of mimicking human speech.
+[Volver al registro](00_registro.md)

@@ -4,9 +4,7 @@
 
 **ID:** 997
 
-Anomalía registrada con denominación canina.
+## Observaciones de campo
+Mide entre 1 y 1,5 m hasta la cruz. Camina a cuatro patas y se sostiene erguido sin esfuerzo. Pese a carecer de dedos definidos, abre puertas de edificios y coches. CAIN le atribuye alrededor del 1,5 % de las desapariciones en aparcamientos de Norteamérica y sus alrededores.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-1-1.5m at the shoulder. Adopts a quadrupedal gait but can also comfortably stand on two feet. Lacks defined digits but can easily operate doors to enter buildings or cars. Responsible for around 1.5% of disappearances in and around parking lots in North America.
+[Volver al registro](00_registro.md)

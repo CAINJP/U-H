@@ -12,3 +12,5 @@
 - **Swindle:** +1D para engañar/manipular por interés propio. Si un aliado obtiene algún beneficio, sufres 3 estrés no letal.
 - **Leech:** cuando un aliado usa un consumible para eliminar Sin o estrés, reduce en 1 lo que recupera para recuperar tú la misma clase de recurso: con 1–4 recuperas 1; con 5+ recuperas 2.
 - **Despised:** al luchar contra el Sin, si sale 1 en el dado de riesgo, este debe dirigirte su Severe Attack si aún no lo ha usado en la misión.
+
+[Cambiar de Agenda y conservar habilidades](/archivo/agendas/00_indice.md) · [Experiencia y avances](/archivo/mecanicas/core/creacion/00_guia.md)

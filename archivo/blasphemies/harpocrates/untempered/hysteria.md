@@ -31,3 +31,5 @@ Tira PSYCHE contra un objetivo renuente y gasta Burst solo si tienes éxito. La 
 ## Hook Apostasy
 
 Al llenarse obtienes el Agenda Item “Haz algo arriesgado sin importar las consecuencias”. Si no lo cumples al final de sesión, ganas 1d3 Sin. Al final de una misión tira 1d6: con 4+, puedes retirar el Agenda Item y el efecto. Si vuelves a llenar el Hook sin haberlo retirado, obtienes Psychosis: +1D en tiradas que sean a la vez arriesgadas y Hard, pero un resultado de riesgo 1 puede desencadenar consecuencias mucho peores; el trabajo en equipo puede contagiar el Hook a aliados. Desaparece al descansar o final de misión.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

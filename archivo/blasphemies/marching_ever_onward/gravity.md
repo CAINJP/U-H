@@ -26,3 +26,5 @@ Llamas un pequeño fragmento de roca astral hacia un objetivo. Tira PSYCHE y sol
 
 ## Atmosphere · Summon, adyacente, una escena
 Creas un círculo invisible de hasta CAT+1 de área. Las personas que carecen de un motivo importante para entrar lo rodean distraídamente e ignoran su interior. Alguien que te busca activamente puede entrar. No afecta a exorcistas ni seres sobrenaturales. Si descansas dentro, dura hasta terminar el descanso.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)

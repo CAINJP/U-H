@@ -4,9 +4,7 @@
 
 **ID:** 07
 
-Registro de Mnemosyne con nombre en clave Chainsmoker.
+## Observaciones de campo
+Solo existe en callejones y pasos urbanos estrechos. Sigue a personas que caminan solas de noche cerca de gasolineras y tiendas. Su único sonido suele ser el chasquido de un encendedor metálico que surge de su cuerpo para llamar la atención de quien pasa.
 
-Ficha de identificación sin comportamiento de combate.
-
-## Descripción de campo · EN
-A drifter that only exists in alleyways and other tight spaces in urban neighborhoods. Targets individuals walking alone at night near gas stations and convenience stores. Almost completely silent except for the distinct sound of a metal lighter flicking open that it can manifest from its main body, usually to get the attention of someone passing by. Extremely lethal if not dealt with accordingly.
+[Volver al registro](00_registro.md)

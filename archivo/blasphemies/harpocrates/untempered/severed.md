@@ -28,3 +28,5 @@ Divide sin dolor una criatura u objeto de tamaño CAT o menor en hasta cuatro pa
 
 ## Abel
 Estando dividido, elimina una versión de ti y conserva la otra. Si estás entero y bajo un efecto que te divide o copia, puedes reconstruirte desde una parte y eliminar el resto. La próxima tirada que lo aproveche suma 1D. No puedes volver a dividirte hasta descansar.
+
+[PSYCHE y costes](/archivo/mecanicas/core/psyche/00_guia.md) · [Escalas de CAT](/archivo/mecanicas/core/category/00_guia.md) · [Disciplinas](/archivo/blasphemies/00_registro.md)
