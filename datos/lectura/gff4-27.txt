@@ -1,0 +1,75 @@
+TONGUE
+
+VECTOR
+
+AXIS
+
+RAIL
+
+TABOO
+
+Instead of The Word you can choose Taboo.
+
+Instead of Brake you can choose Axis or Rail.
+
+When moving, you automatically increase your own velocity. All your own movement (not movement granted to others), is +1 CAT higher, including movement without your powers. You can ‘skate’ on a small bubble of vectorized air underneath your feet, allowing you to move across water or slippery surfaces.
+
+However, none of your powers work if you are unable to move while using them
+
+Your powers rely on rotational velocity.
+
+Inscribe Axis: The Fling and Current powers
+
+from this blasphemy moving things either
+
+clockwise or counter clockwise around you or
+
+a point you choose in hand’s reach, instead of
+
+in a straight line. The range of these abilities
+
+instead becomes the radius of this circular
+
+path.
+
+Holy Chakra: You may roll 1d6 when an object
+
+or projectile equal or lower than your CAT
+
+would impact you. If you roll a 4+, it instead
+
+orbits harmlessly around you and away from
+
+you, missing you and inflicting a max of 1
+
+stress. If successful, lose the use of this
+
+passive until you rest.
+
+Certain words are banned for you. When
+
+you, the character or the player, speak
+
+those words (even inadvertently) in any
+
+voice louder than a whisper, resolve any
+
+powers triggered by your speech, then it
+
+inflicts a supernatural destructive
+
+shockwave on everything other than you in
+
+a CAT+1 area centered on you (roll
+
+PSYCHE for effects, including harm, etc),
+
+and temporarily deafens everyone in that
+
+area. Your voice is blown out and your
+
+character is unable to speak or use powers
+
+from any blasphemy until you rest.
+
+Banned words: Sin, Cain, the name of any blasphemies or blasphemy powers, including your own, the name of a sin type (ogre, lord, etc).

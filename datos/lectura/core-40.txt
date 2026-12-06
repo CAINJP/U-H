@@ -1,0 +1,29 @@
+6. Execution
+
+Each sin has an execution talisman. Broadly speaking, the execution talisman determines how the Sin functions in a conflict scene. It also gives the exorcists a talisman to roll against when going up against the Sin in a conflict situation. It’s the lifeblood of the sin - when exorcists attack or otherwise attempt to take action to harm or defeat the Sin, it’s this talisman that fills up. The talisman is equal to 8 + pressure + its category
+
+The following rules apply when fighting a Sin:
+
+• All rolls in a conflict scene always start risky
+
+by default
+
+• Sins react differently to the exorcist’s actions
+
+based on the risk roll. They may lash out, create a threat or obstacle, or initiate a dangerous attack. There is a list of reactions for the Admin to improvise on each sin sheet
+
+• Exorcists can invoke one of the sin’s traumas to
+
+counter a reaction, reducing the stress it inflicts and directly dealing damage to a sin
+
+• If fought outside its palace, a Sin is shunted
+
+back to its palace when it takes 4 slashes or it’s reduced to 0, and cannot leave until pressure increases. It heals either when confronted, or when pressure increases, erasing 1d3 slashes on its talisman, or 2d3 if it has 0 slashes remaining
+
+• If a sin is fought inside its palace, it cannot
+
+flee, and must fight in an execution scene until its defeat.
+
+When the talisman is filled up completely in an execution scene, the Sin is at the mercy of the exorcists. They have a choice: to Execute or Fail.
+
+Though sins usually dissipate instantly on execution, some do not and may plead for mercy, shelter, or abeyance. !

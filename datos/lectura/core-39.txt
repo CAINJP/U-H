@@ -1,0 +1,35 @@
+5a. Tension
+
+At the start of the hunt, the Admin will set out a tension talisman, visible to everyone. Tension increases when:
+
+• The scene passes
+
+• A 1 result is rolled on a risk die, but no more
+
+than once a scene
+
+Not all exorcist activities can take a scene - some can be rolled in the background of other scenes, like preparation activities. If a scene is especially short, or two scenes are happening at the same time, the Admin might not count it.
+
+However, the general rule is whenever a scene passes, tension is slashed. Each time the tension talisman goes to 3 slashes, empty it. Then the Admin increases the pressure talisman (see below) by 1 and picks a tension move to activate.
+
+Tension moves often improve a Sin’s position, impede or harm the exorcists, or have some other deleterious effect on the world (see pg 104 for a list of them).
+
+Tension never increases during a conflict scene (see pg 42) or a briefing scene (see pg 36).
+
+5b. Pressure
+
+Each sin has a unique way that it affects or warps the world around it. This effect gets worse and worse the longer time goes on.
+
+At the start of a hunt, the Admin will set out a pressure talisman, visible to everyone, with a capacity of 6. As the talisman fills up, the situation degrades, in a way unique to each sin.
+
+Pressure increases by 1 when exorcists rest, and when the tension talisman fills up.
+
+The sin’s execution talisman increases by 1 for each slash on pressure. Additionally, if the pressure talisman fills up completely (to 6) the situation gets out of control. The effects of this are noted in each sin’s pressure description.
+
+39 the early bird gets the worm
+
+the late worm gets the bird
+
+TENSION
+
+PRESSURE

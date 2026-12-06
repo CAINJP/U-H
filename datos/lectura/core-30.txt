@@ -1,0 +1,43 @@
+Sin overflow
+
+If an exorcist would meet or exceed their sin capacity, they go into sin overflow at the end of the scene. They lose control of the psychic energies in their body, which start to run wild and begin their transformation into a new sin. A character in Sin Overflow has two choices: give up or resist.
+
+Give Up
+
+A character that gives up effectively ceases to be a player character and may work with the Admin to determine the Sin they become. They become an antagonist and control is handed over to the Admin.
+
+They make one final choice, which is to flee or fight. Fighting immediately forces a conflict scene with an Imago (see page 148). The new Sin may become a target of a later hunt, or a greater antagonist.
+
+If the group feels like it is a good time to break and reassess the situation, CAIN may also call the mission, ending it early. An emergence of a new Sin is a disaster that drastically changes the parameters of the mission.
+
+Resist
+
+A character that makes this choice must make a resistance check.
+
+• They must roll a d6, adding their number of sin
+
+marks (see below). If they have no sin marks, they automatically pass this test
+
+• If a character has no sin boxes left, they fail this
+
+test
+
+• on a total result of 6 or less, they pass and can
+
+keep control
+
+• on a total result of 7 or higher, they fail and
+
+must give up
+
+• a result of ‘1’ on the die always passes
+
+A character that keeps control clears all sin, permanently ticks off two sin boxes, and gains a sin mark.
+
+Sin Marks
+
+A sin mark is a physical manifestation of wild power overflow on your body, evidence of your partial transformation into a sin. You can find a list of sin marks, their effects, and their table, on pg. 86. A sin mark is a new, permanent part of your character. It grants new, beneficial power, and grants you new abilities.
+
+FACT: Exorcists with sin marks have limited lifespans. They are indelibly stained.
+
+C CASTLE 3 of 4

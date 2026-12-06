@@ -1,0 +1,177 @@
+17 18
+
+ADDITIONAL ITEM
+
+APPROPRIATE CULTURAL OBJECTS
+
+Code Image Item Cost
+
+ACO 1
+
+SEER-Issue Cassette Player
+
+A portable device that grants an Exorcist the ability to play casette tapes during hunts. Gained for free when gaining the TRACK Blasphemy.
+
+2KP
+
+4█S█
+
+ACO 2
+
+“XO” Magazine
+
+Fashion magazine for Exorcists. Especially popular with teenagers. Browsing together with another Exorcist slashes your Bond Talisman with them once. Gives both Exorcists the Agenda Item: “Buy an outfit kit expansion”. One use.
+
+1█S█
+
+ACO 3
+
+GRIEFWORM Cassette Tape
+
+Must be played using a cassette player or other audio device. Gain 2 sin to gain an ability from the Beast agenda until the end of the scene.
+
+1KP
+
+2█S█
+
+ACO 4
+
+“My Pretty Exorcist” Gachapon Machine Pull
+
+Earns you a useless but cute piece of plastic, with a value of 1d6: 1-4: zero scrip. 5: one scrip. 6: two scrip.
+
+1█S█
+
+ACO 5
+
+Arcade Machine Access
+
+Each time between hunts, choose one Bond talisman of Exorcists who both have this. Tick it up once. Choose a game:
+
+• EXORSCHISM III: Original Sin
+
+• TOMMY SABAN SUPER STRIKER
+
+• CASTLE BEACH VOLLEYBALL
+
+5█S█
+
+ACO 6
+
+“Exo-graphic Number” Magazine
+
+Sports and training magazine for Exorcists. Browsing removes the skill point limit on the benefit of the Exercise downtime activity (p.11)the next time you do it. One use.
+
+1█S█
+
+APPROPRIATE PSYCHOSYSTEMIC OBJECTS
+
+Code Image Item Cost
+
+APO
+
+Surrogate Doll
+
+Can be bonded with like another
+
+Exorcist. Rest with it to create a
+
+bond talisman, spend a scene alone
+
+with the doll or do downtime
+
+activities with it to slash that
+
+talisman. Breaks when you break the
+
+bond. You take all sin and pathos.
+
+2KP
+
+4█S█
+
+APO
+
+Beautiful Images
+
+A sky. An ocean. A dead Sin. A deer
+
+in the forest.
+
+No Aﬄiction may prevent you from
+
+resting or make it less effective.
+
+1KP
+
+3█S█
+
+APO
+
+Repetitive Cassette Tape
+
+A tape of a monotone voice reciting
+
+phrases that calm you down, set to
+
+brown noise.
+
+Resting always clears 1 sin.
+
+1KP
+
+2█S█
+
+APO
+
+Red Square
+
+Gain 1 sin and a random Hound
+
+Aﬄiction by looking at it until you
+
+cry and then eating it. Consumable.
+
+1KP
+
+2█S█
+
+APO
+
+Protocol Cassette Tape
+
+Whenever you rest, dictate a phrase
+
+from protocol to the Admin. It must
+
+be a logical instruction for CAIN
+
+to give. Gain +1D the next time you
+
+fulfill this instruction, gain -1D
+
+the next time you directly disobey
+
+it.
+
+1KP
+
+3█S█
+
+Defiant MESSAGE
+
+1 favour
+
+A note scrawled on the back reads:
+
+“We long for the same things that humans do. We
+
+breathe the same air. Swim in the same sea. We
+
+are neither ugly nor shameful. We are not things.
+
+We are beautiful.”
+
+Expand your number of sin boxes by 1
+
+for the next hunt. Does not stack.

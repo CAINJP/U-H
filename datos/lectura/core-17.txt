@@ -1,0 +1,57 @@
+Talismans
+
+Sometimes actions are more complicated and can’t be solved in one roll. In this case, this game makes use of talismans, simple trackers that represent these more complex challenges.
+
+When rolling on a talisman, make action rolls with the same parameters (dice pool, consequences, risky/hard), but then cash in all successes, making 1 slash on the talisman for each success.
+
+• For example, a character rolls 2d6 for their action and
+
+gets a 4, 6. They would get two slashes. If the action was hard, they would only get one.
+
+Talismans fill up and resolve when a certain number of slashes are completed. The longer a talisman, the longer the complexity of the task involved. You usually write this at the top of the talisman.
+
+• simple talismans are typically 1 or 2 segments
+
+• medium are 3-5
+
+• complex are 6-8
+
+When a talisman fills up, whatever it represents is resolved. Rolls that don’t fill up a talisman represent partial progress on a task. “You’ve taken out a few guards, but there’s a few left”. “You’ve decrypted half the files, but there’s still a lot left, and the self-destruct timer is ticking.”
+
+• Not all talismans track tasks. Some talismans can fill up
+
+by rolling, some fill up on their own, some track success states, and some track failure states. There’s more on talismans in the Running CAIN section starting on pg. 88
+
+• Talismans should typically be set out as needed - in other
+
+words, when approaching a complicated task, don’t make a talisman for it until the characters are able to describe their actions and approach. Circumstances can make talismans much shorter or longer!
+
+• Talismans shouldn’t be proscriptive but descriptive. It’s
+
+better to set out a talisman named ‘Shuddering Horrors’ than ‘Evade the Shuddering Horrors’.
+
+• Characters might make more or less slashes on on a
+
+talisman due to the situation. Slashes can be reduced to 0.
+
+SHUDDERING HORRORS
+
+SHUDDERING HORRORS
+
+You can use a plain tracker, or a clock if you come from other games. But I think slashing the talisman sets the tone.
+
+Here’s a talisman used to track an
+
+obstacle, and after being slashed.
+
+When it’s slashed 5 times, it will
+
+be filled up and resolved. Look at
+
+those beautiful slashes. Each made
+
+with purpose.
+
+You can write talismans any which way your heart desires, even horizontally. You can also write them like a simple tally, like this
+
+SLASH AND SLASH AND SLASH! UNTIL IT IS DONE!

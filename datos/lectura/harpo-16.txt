@@ -1,0 +1,79 @@
+PHYSIC
+
+Remove the pain, the wounds, and even the scars MEND
+
+Instant, Transmute
+
+REMOVE
+
+Until Rest, Curse, CAT Range
+
+Remove an aspect of pain or trauma from a human or exorcist of your choice. This seamlessly removes a traumatic or painful memory that you are aware of from your target until rest. This may easily affect the parameters or rolls, such as difficulty or risk.
+
+Alternatively, once per hunt, you may use this power when both of the following conditions have been met:
+
+• You meet at least 1 requirement for the Nail of Abel. • You know one correct answer to a Trauma question that you have not used to counter a reaction yet. This power fails and refunds a burst if the answer you have is incorrect, and cannot be attempted again until after your next rest.
+
+You erase a memory of an intense trauma that the Sin was born from. Remove 2 slashes on the Sin’s execution talisman if possible, then the admin selects 1 domain the sin has access to (picking the one that best matches or narratively coincides with the removed trauma if possible). The sin may not use abilities or powers granted to it by that domain until rest.
+
+You may no longer use the selected trauma question to counter this sin’s reaction until this power ends. The sin ends this power early when you encounter it in its palace, as its memories flood back to it; you may suppress this for a round by slashing the Necrosis hook twice.
+
+Passive: Within CAT+2 distance, you always know where an allied Exorcist is if they have at least 1 injury. You gain +1D on actions to track enemies with half or more of their execution talisman slashed. Some of your powers grant you or the target the Necrosis hook.
+
+BLOODHOUND BLOODHOUND
+
+Fact: The Physic blasphemy was registered into the Harpocrates dossier due to lack of substantial research for reliable field use.
+
+SEE INCIDENT: X-87 SMOTHER
+
+TESTING LOG
+
+CURE
+
+Instant, Short
+
+You rearrange and revert the physical traumas on a CAT group of humans, an exorcist, or a supernatural target in range. When targeting an allied exorcist, roll for PSYCHE, adding 1d3 to the total number of successes. Remove that number of stress from the target. If this would overheal (reduce the number of slashes below 0) you may choose to remove an injury from the target and continue removing stress as if the talisman was fully slashed. Removing an injury this way grants the Necrosis hook to your target. You may only use this on an allied exorcist once per rest.
+
+When targeting a CAT group of humans instead, you instantly cure them of any psychic phenomenon affecting them, along with all physical ailments and injuries. These effects return to them at the end of the scene.
+
+When targeting non-player supernatural being or enemy exorcist, add ½ CAT segments to their execution talisman. The next time that NPC would take a reaction, they falter as their healing comes undone, rolling the risk die twice and choosing the higher result.
+
+WOUND
+
+1 Scene, Curse, Long, 1/rest
+
+You repair any broken object that is your CAT size or smaller. You must know what the object looked like before it was destroyed or broken. Mundane humans that have seen this happen are convinced that the object was never broken in the first place, and will not be suspicious of you.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+Select up to two targets in range that you have touched before: which could be yourself, an exorcist, sin, or human, rolling PSYCHE if any target is unwilling and only spending a burst on a success. You connect the physical sensations of both targets to each other for the rest of the scene. This results in the following:
+
+• If one target feels pain, the other feels pain in the exact same location with the same intensity without being physically harmed. • The targets can feel existing wounds, pains, or weak points on each other’s bodies, and can accurately identify them through this feeling. • Unexpected sensations may catch a target off-guard or stagger them.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power. This may easily affect the parameters of rolls, such as difficulty or risk.
+
+SYNCHRONIZE Instant, Short, 1/scene
+
+Reverse the flow of your healing abilities and pull on broken threads, creating devastating entropic wounds. This instantly kills mundane humans, leaving them with lesions, cut marks, or any injuries of your choice. When targeting a supernatural creature, roll PSYCHE for damage as you deteriorate and injure a section of your target’s physical form. This power gains +1D for each of the following questions you can answer “yes” to (max +3D).
+
+• Are you able to touch a part of your target that is vital or important to them?
+
+• Have you previously healed or used healing abilities on the target?
+
+• Are you willing to rip yourself to pieces to Wipe the Stain? (Gain the Necrosis hook if you answer “yes”)
+
+Soundtrack: Just Wanna xxxx With You - Phantom Siita
+
+NECROSIS
+
+Necrosis: Your psychic abilities reject the natural order. When this hook fills up, things return to how they should have been.
+
+• Your previous wounds or injuries begin to open up again. Roll the fate die and take (1): 5 stress (2-3): 4 stress (4+): 4 non-lethal stress.
+
+• Roll two dice, taking the lower result for a permanent scar that resembles stitches burst open on your (1d6):
+
+- 1: Neck - 2: Elbows - 3: Wrists - 4: Knees - 5: Ankles - 6: Spine
+
+Rolling double 1’s will result in instant death, as your tendons snap and your body falls apart from the strain.
+
+30 31

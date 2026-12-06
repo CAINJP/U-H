@@ -1,0 +1,99 @@
+COPY
+
+1 scene, Summon, Adjacent
+
+You create a temporary, exact copy of a human or
+
+exorcist.
+
+• This creates a doppelgänger: a simple, obedient
+
+clone, without much intelligence or ability to
+
+speak.
+
+• You may give it simple instructions of one or two
+
+sentences, which it follows to the best of its
+
+ability.
+
+• It dissolves into a pale sludge when the scene
+
+ends, when touched by anyone except you, or if it
+
+takes any harm.
+
+This ability creates a copy of the target in its present
+
+state, including anything mundane a person is
+
+carrying or wearing. A doppelgänger cannot gain,
+
+use, or benefit from psychic powers and rolls just 1d6
+
+to do anything.
+
+UTILITY
+
+Until Rest, Short
+
+When you need any mundane object, tool, or vehicle that could fit in a small room, you can cause it to appear on a surface in range as though it was always there, without spending KP. However, the admin chooses one, or two if the item is dangerous or rare:
+
+• The item is used, dented, scuffed, or poor
+
+quality
+
+• The item is a real item that someone nearby
+
+owned and has now disappeared, and they will come looking for it
+
+• The item is ‘off’ somehow and appears as a
+
+cheap knockoff made of odd materials that feel spongey or organic
+
+• The item is missing some parts and doesn’t
+
+work as well as it could with them
+
+The item cannot be a unique item, etc you cannot create a particular car, key, book, etc, but is rather a generic representative of a category. It disappears after a rest.
+
+FILTER
+
+1 scene, Transmute, Adjacent
+
+You produce a strong field affecting all matter in an
+
+area about the size of a small room, which must
+
+contain you. In this area you gain +1D to examine
+
+its contents and:
+
+• you can cause any matter to become
+
+transparent or opaque
+
+• you can change the lighting in the room as
+
+though lit by an invisible light source, or snuff
+
+out any light sources in the room
+
+• you can move around any objects in the area
+
+without touching them and ‘pin’ them to any
+
+point in space in the area, causing them to float
+
+• you can safely dissect any loose inanimate
+
+object or furniture into its constituent parts or
+
+reassemble any broken object, providing any
+
+parts are present
+
+This effect expires when the scene ends, or if you
+
+leave the area for any reason.

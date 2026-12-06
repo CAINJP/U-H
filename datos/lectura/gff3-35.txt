@@ -1,0 +1,21 @@
+REPLAY
+
+Charm, Whole mission Passive: Without spending a psyche burst, you or an ally in short range from you performs a course of activity that takes no longer than 10 seconds, which you record on your player. It records you or your ally at the moment of the recording, including dress, speech, and objects held or worn, but nothing else around them. You can keep 3 recordings this way. Active: You can playback a recording by spending a psyche burst. This immediately replays a psychic double of the recording. This double is physically tangible, looks and sounds believable, can inflict harm, and can interact with the physical world, though it de-manifests after 10 seconds and cannot interact in any way that was not previously recorded (for example, it can’t respond to any speech, move through a wall, or open a door if it was not recorded previously doing so). Roll PSYCHE for its effects if they are unclear, contested, or risky, and only spend a psyche burst on success.
+
+TITLE Summon, Instant, short
+
+Effect: You play a track from your playlist. You can manifest in short range from you a psychic manifestation based on any part of the title, up to CAT in size or magnitude. The effect can create:
+
+• A psychic copy of any object named in the title • A psychic copy of any human or animal in the title • A brief burst or energy, weather, or physical force (fire/rain/wind/push/pull/pressure) named in the title
+
+The manifestation lasts until you would roll for its effects or actions, until you use this power again, or until the scene passes, then it dissipates. Anything created is tangible but has an aura of unreality or ‘wrongness’ around it to regular humans, who will catch on under close inspection. It can cause tangible harm or force and interact with the physical world but is in no way obligated to follow your instructions if it can act independently. If the use of this power would cause harm, or be risky or uncertain in some way, roll PSYCHE for its effects when it is used, only manifesting and spending a burst on success. Otherwise, it always takes effect.
+
+BOOST
+
+Instant, short Effect: You can activate this power before yourself or any ally in
+
+range uses a blasphemy and makes a PSYCHE roll. Pick a track from your playlist. Record the first three digits of the track length (like 3, 3, 5). 0s do not count, so a 10:35 track would record 1, 3, 5. For each die rolled, the action gains +1 additional CAT for every die
+
+rolled that matches a number recorded from the track length (min
+
++1 CAT, max +3 CAT, max CAT 7).

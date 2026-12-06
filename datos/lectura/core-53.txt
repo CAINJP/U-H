@@ -1,0 +1,85 @@
+VI. Smother: Suppress innate properties of
+
+things, like friction, sound, or light
+
+VII. Whisper: Your shadow talks to you. It knows
+
+the future
+
+VIII. Edit: Change yourself , the world, or others
+
+by pulling from different possible realities
+
+IX. Bind: Bind weak sins to your service and use
+
+them as servants or weapons
+
+X. Jaunt: Separate body and soul, perception
+
+and flesh
+
+XI. Palace: The contents of your mind are a
+
+tangible place you can visit
+
+XII. Sympathy: Pull on the innate connections to
+
+human tools or objects
+
+Tags
+
+Duration tags describe how long a power lasts before its effects expire.
+
+• Instant: Lasts only a few moments, then
+
+expires
+
+• Until rest: Lasts until rest
+
+• 1 scene: Lasts until the scene passes.
+
+• Entire Hunt: Lasts all hunt
+
+Powers can always be willingly dismissed unless specified otherwise.
+
+Range tags describe how close (in distance) a target must be for the power to be effective. This is a narrative range, so the tags are kept loose for a reason.
+
+• Self: Yourself
+
+• Adjacent: Right next to you
+
+• Short: Across the street
+
+• Long: A few blocks away
+
+• Extreme: Half a mile away or more
+
+Effect type tags describe advanced effects or powers you can create with a blasphemy. Effects with the same tag do not stack with each other - the most recently used power replaces the last one. Not all powers have effect tags.
+
+• Curse: A power affecting another being,
+
+usually negatively
+
+• Charm: A power affecting yourself or another
+
+being, usually positively
+
+• Transmute: An effect that affects or alters the
+
+physical world in some way
+
+• Summon: An effect that creates a psychic
+
+construction or entity
+
+Advancing blasphemies
+
+You may spend an advance to gain an extra power inside your own blasphemies.
+
+You can take additional blasphemies outside of the first one chosen. Each one reduces your cap for sin overflow by 1 and increases your xp advancement cap by +1. Doing so grants you its passive, and one of its powers. You can then spend additional advances to gain powers from this blasphemy as normal.
+
+You can only have five powers from any blasphemies at once, in any combination. You can replace a power when taking a new one, even if you are not at the cap.
+
+CATEGORY
+
+Blasphemies advance in CAT with your exorcist. Effects that draw on CAT therefore scale up with your exorcist - only those effects listed. You can find a list of Category effects on page 18.

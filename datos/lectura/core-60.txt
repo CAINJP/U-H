@@ -1,0 +1,37 @@
+VECTOR
+
+Imbue objects or living beings with sudden and sharp bursts of velocity.
+
+LIFT
+
+1 scene, Charm, Self
+
+You reverse gravity’s effect on yourself and a CAT sized group of other exorcists or humans with a low but constant Vector effect. For this scene, any affected gain the following benefits:
+
+• you can run, walk, or climb up vertical surfaces
+
+• you can slow your fall at will, and you cannot
+
+take harm from falling
+
+• you can glide a distance equal to CAT range.
+
+You must start at height to gain this benefit
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+FLING
+
+Instant, Adjacent
+
+With a touch, you can imbue velocity into yourself or another object or living being and send it flying. The combined size of the object or being and the range you send them must equal your CAT+2 or less. Once sent flying, the direction of your target cannot be changed.
+
+You can alternately remove all velocity by touching an object or person of CAT+2 size, bringing it to a complete stop.
+
+Roll PSYCHE for this power’s effects, including any harm inflicted, and only spend a psyche burst on at least one success.
+
+Fact: Has the highest fatality rate of untrained users, who usually die from falling.
+
+BRAKE
+
+Passive: Automatically remove velocity from all projectiles that would hit you, taking -1 stress from them.

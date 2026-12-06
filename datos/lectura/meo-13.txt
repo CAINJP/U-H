@@ -1,0 +1,27 @@
+WEFT
+
+Transmute, All Mission, Short
+
+You can yank and tug on the leylines beneath the ground, causing direct responses from the earth. You may choose from any of the following effects;
+
+• Create a CAT-1 size pit that goes CAT yards down. • Create a two-yard dip in the earth in CAT area. • Create a two-yard high hill in CAT area. • Create a CAT-1 size pillar that goes CAT yards up.
+
+These alterations are sudden, but not violent. This power may affect the parameters of rolls, such as difficulty and risk.
+
+DYE
+
+Transmute, Until Rest, Adjacent
+
+You gently manipulate the polarity of the leylines around you, coaxing life into different hues. Choose one of the following effects for up to CAT area;
+
+• Plant life grows at an incredibly increased rate, and you may slightly alter the course of its growth. • Water begins quickly welling up from the ground, even if the area is made of impermeable materials. • The land itself begins to glow brightly, up to the intensity of a spotlight. • Animals in the area become friendly to you and will defend you from attackers while you are in the area.
+
+This power may affect the parameters of rolls, such as difficulty and risk.
+
+NEEDLE
+
+Instant, Short
+
+You concentrate the energy of the leylines into a single blinding point. Roll PSYCHE to impale your target with a spike of concentrated psychic energy which appears from any surface in range; gain +1D if your target is CAT size or lower. If you roll at least one 6, the needle temporarily remains, holding the target in place for one turn.
+
+If this ability would trigger the eruption of Tangle, it inflicts additional slashes equal to PSYCHE to the target, but the backlash is greatly increased; you and any allied Exorcists in the area gain an injury without clearing your stress.

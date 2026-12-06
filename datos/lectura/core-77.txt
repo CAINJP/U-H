@@ -1,0 +1,59 @@
+ALLIANCE
+
+1 Scene, Summon, Short
+
+An object up to CAT size in short range can now take action to set up an ally, rolling 1d6, or PSYCHE if you are resonant with that object. The object can take or cause consequences as normal from these actions.
+
+Allies have to be able to interact with it or use the object to gain its benefits. The object doesn’t gain the ability to actually move or animate in any way, but fortune simply bends around it.
+
+BOND
+
+1 Scene, Charm
+
+For the scene, you can bond incredibly tightly with an item you are holding in one or both hands.
+
+• You are now resonant with that item. It is still
+
+mundane
+
+• You can now use it as a mundane cutting or
+
+bludgeoning weapon even if it wouldn’t normally be a weapon. It has about the power of a CAT 0 bat or sword
+
+• The item becomes virtually indestructible, and
+
+you can cause the item to recall to your hand, flying through the air, from within short distance
+
+• You can discharge this power to make a strike
+
+with the object, granting it supernatural destructive power equal to CAT. Roll PSYCHE for its effects (it gains +1D on the roll as normal due to resonance). Then end this effect and destroy the item
+
+DIPLOMACY
+
+Instant, Short
+
+You make a simple request of an object as if it was a person, or ask it a simple yes or no question.
+
+For example, you can ask a door to open or hold shut (even if it couldn’t normally lock, or you don’t have the key), a computer to turn off or find information for you, or a car to turn on without a key or drive by itself.
+
+If you need to make a roll for this, roll PSYCHE or use a social action, such as negotiation or authority.
+
+You can affect objects up to CAT size with this. Objects asked questions can answer only with yes or no answers and can’t actually vocalize.
+
+PSYCHOMETRY
+
+Instant, Adjacent
+
+You can touch objects to remotely view their memories. You can view back a number of days equal to your CAT. Roll PSYCHE, then ask a question plus an additional question per success.
+
+• Where has this object been?
+
+• Who has touched this object?
+
+• What has this object been used for?
+
+• What else is this object connected to?
+
+Memories of an object are impressionistic and imprecise, and they are only usually ‘aware’ of their very immediate surroundings.
+
+After using this power, lose its use until you rest.

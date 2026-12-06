@@ -1,0 +1,79 @@
+x
+
+Cardinal Virtuoso
+
+SEER + TEMERITY PRESENTS:
+
+Our top researchers have found a path to success for Exorcists hoping to get to know one of our VIRTUES. Cardinal Virtuoso is an alternate bond advancement system that replaces the traditional bond structure, adding a layer of complexity that encourages bonding exorcists to be more conscious of the growing power inside of them and the mentors they are emulating and learning from.
+
+In this system, bonds no longer increase automatically upon surviving a mission with a VIRTUE. In order to rank up your Bond with a VIRTUE, you must complete a mission while your affinity with that VIRTUE meets the minimum requirement.
+
+After completing your first mission, you may select 1 VIRTUE to begin bonding with and start at Bond 0 with them. From there, you have 4 main ways to increase (or decrease) your affinity with them: Conversation; Contraband; Reflection; and Quirks. Some options allow you to bond with more than one virtue, but be wary as not all of your mentors are especially “friendly” with one another.
+
+WHAT THE HELL IS THIS?
+
+Affinity represents the strength of your bond with any given VIRTUE, which always starts at 0. You cannot increase affinity with VIRTUES you are not bonded with. After completing a mission, your bond with a VIRTUE will go up if your current affinity with them meets the minimum requirement. Each VIRTUE has different affinity levels which vary in minimum requirements.
+
+Your affinity with a virtue may also drop based on certain actions you take, and if it reaches -5, your bond with that VIRTUE is broken and must be started again after the completion of your current or the next mission. Any VIRTUE who you have had a broken bond with has all of their minimum affinity requirements increased by +3.
+
+Breaking Bonds does not remove any strictures, high blasphemies, or bond bonuses you currently have, but still STAINS your relationship to that bond .
+
+AFFINITY CONVERSATION
+
+Once per virtue between missions, you may arrange a Meet-Up with the VIRTUE of choice that happens as a conference meeting, a private room in CASTLE HQ, a video call, or any other location that matches the tone of your table. You can only arrange a Meet-Up with a VIRTUE you are currently bonded with.
+
+During the Meet-Up, you must choose a conversation topic. At the end of the conversation, gain +2 affinity for each of the following: - Conversation topic related to the virtue’s Likes; - Conversation went well (discretion of Admin); - Exorcist makes a flat connection roll at the end of the conversation with at least 1 success. Lose -2 affinity after the Meet-Up if the topic is related to the VIRTUE’s dislikes.
+
+CONTRABAND
+
+You may stow away objects to give or send to your bonded VIRTUE during missions. At the end of the mission when hiding contraband, you may keep a number of small objects equal to your covert score+1/2 CAT (minimum of 2). These items cannot be used for any other purpose except for increasing a bond with a Virtue, and you may not take these items with you on missions. You may only store up to 6 contraband items at any given moment while in HQ. If you exceed that limit after bringing in contraband post-mission, you choose a number of items to discard until you have only 6.
+
+You may only give Contraband to each VIRTUE up to twice between each mission, and gifts usually increase or decrease your affinity with their respective virtues. Gifts that fall under or are related to a VIRTUES Favorite Food or Likes will always increase affinity by 3. Gifts that fall under or are related to a VIRTUE’s dislike will decrease affinity by 3. Every other gift type is considered a neutral gift, and will increase affinity by 1.
+
+[You may nurture a bond with a VIRTUE that you do not have a personal relationship with yet by sincerely enjoying a contraband item that would have otherwise been meant for them, increasing or decreasing affinity as if you had gifted it. Increasing a bond this way abides by the same limits of up to twice between missions]
+
+QUIRKS
+
+Many Virtues have alternate conditions which trigger immediately upon being met, which increase or decrease affinity. Some of these may be as simple as never breaking related strictures during a mission or gifting in a specific way. Other conditions such as bonding with another specific VIRTUE may decrease affinity drastically.
+
+As an Admin, it is up to you and your table’s discretion whether to add more quirks based on your characterization of the VIRTUE, and whether leave these quirks a secret or use them as an open guide to your players.
+
+To fully enjoy
+
+this expansion
+
+please download
+
+Games for freaks
+
+volume 1 by tom
+
+bloom on itch.io
+
+HEART BREAK
+
+X2 TEXT SPEED MOD:
+
+For shorter campaigns or those wanting to make Cardinal Virtuoso a faster process, you may choose any combination of the following updates:
+
+- Conversation/Reflection limit between missions goes from 1 a 2 per virtue.
+
+- Contraband gifting limit goes from 2 a 3 per virtue.
+
+- The Admin and Exorcists may choose for the team to take some time off during between-mission downtime, which increases all current Bonds that hit the minimum affinity requirement and resets Conversation, Contraband, and Reflection limits as if you had completed a mission.
+
+Gate users have this limit increased by +1
+
+‘
+
+Soundtracks Hs: I m Sorry for Always Apologizing ’ – Skating Polly Future Me Hates Me The Beths –
+
+REFLECTION
+
+For players that look inwards for their Bond to a VIRTUE as opposed to speaking directly to one, they may instead forgo a Meet-Up to instead engage in reflection with themselves.
+
+You reflect on your bond to a virtue by asking the following questions, and increasing or decreasing affinity based on your answers. Make sure to expand upon the initial “yes” or “no” in your responses to convince yourself and your admin that your feelings remain true.
+
+- ”Do my morals and goals continue to genuinely align with this Virtue’s?” (Yes: +2, No: -1). - ”Are the costs of the ideals this Bond asks me to live by still worth it?” (Yes: +2, No: -2). - “Is the bond to this Virtue the only one I wish to seek?” (Yes: +1. No: -0, and you may select one other Virtue to begin a bond with.)
+
+An admin may allow you to answer additional questions beyond this list, and add or subtract up to 1 affinity per question depending on your answers: Do I want this bond to define me? When this virtue says nothing, what do I imagine they would tell me? Do I think I truly understand this Virtue, or just an idea of them? (+1 or -1). 132 133

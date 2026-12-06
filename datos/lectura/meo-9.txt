@@ -1,0 +1,29 @@
+METEOR Transmute, Instant, Long
+
+You reach for the heavens, pulling a tiny fragment of astral rock towards your target. When you use this power, roll PSYCHE only spending a Psyche Burst on success. The meteor takes about one minute to arrive; reduce this time by 10 seconds per CAT. In a conflict scene, the meteor takes six player turns to arrive (it arrives at the end of the scheduled turn); reduce this time by one turn per CAT.
+
+The meteor can pierce all mundane materials in the path of its target, but causes minimal damage to the environment on impact. Inflict one additional slash on the talisman if the meteor interrupts the target while it is making a threat or creating a complication.
+
+Transmute, Instant, Long
+
+You reach for the heavens, pulling a tiny fragment of astral rock towards your target. When you use this power, roll PSYCHE only spending a Psyche Burst on success. The meteor takes about one minute to arrive; reduce this time by 10 seconds per CAT. In a conflict scene, the meteor takes six player turns to arrive (it arrives at the end of the scheduled turn); reduce this time by one turn per CAT.
+
+The meteor can pierce all mundane materials in the path of its target, but causes minimal damage to the environment on impact. Inflict one additional slash on the talisman if the meteor interrupts the target while it is making a threat or creating a complication.
+
+METEOR
+
+ATMOSPHERE
+
+Summon, Adjacent, 1 Scene
+
+You conjure an invisible circle, up to CAT+1 area, into which wayward humans cannot enter. Unless they have an important reason to enter this area - such as searching for your Exorcist - they will find themselves absentmindedly circumventing the radius, and will pay no attention to whatever is inside. Supernatural entities and Exorcists are unaffected. If you rest inside this area, the effect lasts until after resting.
+
+MOON
+
+Transmute, Adjacent, 1 Scene
+
+You may touch an object and imbue it with a strange attraction. Humans which see it are drawn to it and inordinately fascinated by it, though they don’t know why. Supernatural entities may be drawn to it as a sort of psychic beacon. This allure fades with the effect at the end of the scene.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+Practical usage of GRAVITY for SEER still under active Investigation.

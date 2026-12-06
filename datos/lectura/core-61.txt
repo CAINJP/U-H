@@ -1,0 +1,33 @@
+CURRENT
+
+Until rest, Transmute, CAT+2 range
+
+You create a weaker, but persistent Vector force in an area that lasts until you rest. It creates a line that goes about CAT+2 range in length and covers about the width of a street. It pushes constantly in one direction (including up or down) like a strong wind. Allies moving in that direction gain +1D on actions to move with the current. Anything moving against that direction struggles, and anything falling falls slowly. It becomes hard for allies to move against the current, and actions taken against anyone trying to struggle against the current gain +1D. You can dismiss this effect at will.
+
+BULLET
+
+Instant, CAT+1 range
+
+You can imbue strong bursts of velocity into the air at your fingertips, creating pressurized air bullets that hit with extreme force. Roll PSYCHE for its effects, only spending a psyche burst on success.
+
+• Gain +1D when making shots from an
+
+elevated position.
+
+• Gain +1D when making shots to disarm,
+
+distract, or disable instead of harm.
+
+FINESSE
+
+Instant, CAT range
+
+Passive: You may finely manipulate threads of force to perform fine motor skills you could perform with your hands at ½ CAT range, such as opening doors, picking up objects, or even skills like typing on a keyboard, etc. Roll a relevant skill such as interfacing for this.
+
+• You have to be able to see your target, even if
+
+it’s far away. However, you can perform this manipulation even if your path to the target is blocked, such as if you could see it through a window, etc.
+
+• You can pick up objects and move them around
+
+through the air but they cannot be any bigger or heavier than a laptop or a full briefcase.

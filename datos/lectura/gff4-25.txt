@@ -1,0 +1,45 @@
+FLUX
+
+You can use the Stop power without spending any psyche bursts, lasting a full minute, and it does not cause temporal instability. Using the power this way ‘steals time’ from your future lifespan and supernaturally ages you.
+
+Draw an actual clock on your sheet, starting at 12:00 noon, then advance time by 1d3 hours. Also advance the clock by 1 hour if you suffer sin overflow, or you may advance it any time you would gain temporal instability (1 hour for 1 temporal instability). This clock cannot be affected in any other way.
+
+Each hour from 12-5pm ages you 1d3 years. Each hour from 6-9 ages you around 1d6+2 years, and each hour from 10-12 ages you around 2d6+8. This has no effect on your abilities. At midnight, you die of old age (this cannot be ignored).
+
+Once a hunt, without spending a psyche burst, you may cause a temporal fracture when undertaking any course of action. This fracture ends when an action roll is made, when you would die or suffer sin overflow, or after exactly 777 seconds have expired in the fiction.
+
+This activity takes place in an alternate timeline, in which everything is otherwise exactly the same. When the fracture expires, you revert to the main timeline, undoing all outcomes, resources spent, harm taken, or consequences, but keeping any knowledge or memory from the alternate timeline. You or an ally may take +1D on the next roll that takes advantage of this information. Then play forward as normal.
+
+Your body is suffused with tension fields
+
+that make you extremely dense, heavy, and
+
+tough. Your weight is tripled and only
+
+forces 2 categories higher than your
+
+current category can move you against
+
+your will. Your unarmed strikes count as
+
+service weapons (and can be upgraded). In
+
+addition, you can only take a maximum of 1
+
+stress from falling or impacts from vehicles
+
+or objects, no matter the category.
+
+In return, actions that require you to move
+
+quickly are hard for you by default.
+
+LEAD
+
+SOUL
+
+CLOCK STOPPER
+
+TIME SPLITTER
+
+Instead of Steal Time you can choose Clockstopper or Timesplitter.

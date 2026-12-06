@@ -1,0 +1,59 @@
+GATE
+
+SMOTHER
+
+Instead of Absentia you can choose Digit or Ban.
+
+STROLL
+
+Once a scene, without spending a
+
+psyche burst, you can attempt to
+
+teleport yourself to a point in short
+
+distance you can see (even just
+
+partly) with enough space for you to
+
+arrive by rolling 1d6. On a 3+, you
+
+are successful. On a 1-2, you
+
+teleport anyway to a point in range,
+
+but the Admin tells you where you
+
+end up.
+
+BAN
+
+Gain the Abstract power from this Blasphemy for free (even the limit of 5 powers). You can now use it once a hunt to affect a single human or exorcist, leaving them an unrecognizable blur and preventing them from taking action. They recover if taking harm or if the scene passes.
+
+Roll PSYCHE for effects and only spend a psyche burst on success. Take or grant +1D on the next action taking advantage of this as normal.
+
+RUMMAGE
+
+DIGIT
+
+Once a scene, you can spend 1 kp to pull a random item out of a space that an item could be stored (clothing, suit pocket, in a desk drawer, etc). This only works if you are not looking while you’re pulling the item out. The item that comes out may not necessarily logically fit the space, but comes out anyway. Roll 1d6, then the Admin picks something from the rolled list.
+
+1. Fountain pen, Live Grenade, Leather gloves, Lighter (small, plain), Pack of cigarettes (2 missing), Phone charger
+
+2. Roll of coins, Crowbar, Stapler, Claw hammer, Camcorder (1 hr tape), Chapstick
+
+3. Handgun (unloaded), two cigarettes, Faded photograph, Instruction manual for building furniture (in Swedish), Map of the area (folded, well used, in Swedish), Large pack of caramel candies.
+
+4. Cell phone (10% battery), Thick sheathe of printer paper, Large amount of cash, Full bottle of wine, Fire Axe, Huge box of nails
+
+5. Chewing Gum, Lipstick, Coffee Mug (novelty), Folded Letter, Hat (situation appropriate), Clip of 9mm ammo for a handgun
+
+6. Useful key, Pocket Knife, Lighter (oversized, novelty), Bicycle (foldable), Dictionary for translating Swedish, six sided die
+
+You can instantly (and cleanly) lose a finger to gain +1D and +1 CAT to any power when you use it. It disappears as if it had been cut off a long time ago. Roll 1d6 (2-3: left hand, 4-5 right hand).
+
+If you run out of fingers on one hand, you automatically lose fingers on the other. If you roll a 1, you lose another finger and roll again (this can keep going!). If you roll a 6, you can choose which hand you lose a finger on.
+
+Gain -1D on any rolls that would require using the affected hand until the next hunt, when you have time to adjust to the disability. If you have no fingers left, you lose your head instead and suffer (gruesome) instant death, which cannot be ignored.
+
+Instead of Pocket you can choose Stroll or Rummage.

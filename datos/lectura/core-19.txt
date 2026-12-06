@@ -1,0 +1,39 @@
+0 1 2 3 4 5 6 7
+
+People One A few Small group Large group A Crowd A huge crowd Thousands of
+
+people
+
+Many thousands of
+
+people
+
+SIZE Human Size Heavy Furniture Large animal Vehicle Large vehicle Building Large building Skyscraper
+
+AREA Personal A few people Entire Room A few rooms Whole building A city block A whole neighborhood A whole town
+
+DISTANCE/
+
+RANGE (0-2 Short)
+
+(3-4 Long) (5+ Extreme)
+
+Touch Same Room Across the
+
+Street Down the Block A few blocks
+
+away Across town Visual range Over the
+
+horizon
+
+Speed Average human Fast human Fast animal Car Train Maglev Airliner Jet Fighter
+
+Magnitude Small Noticeable Large Very Large Massive Destructive Overwhelming Cataclysmic
+
+Use CAT 0 when describing general human or mundane capabilities. Well trained humans can sometimes reach CAT 1. Higher CAT effects vs lower CAT targets are more effective, less risky, or easier, and may not even require a roll if they are 3 or more lower. Lower CAT effects vs higher CAT targets are less effective, more risky, or harder, and may be impossible if they are 3 or more higher.
+
+IS IT CRUEL TO DAMN THE RIVER THAT FLOODS IN THE RAINY SEASON AND DROWNS THOUSANDS? -ADMIN
+
+XXX0955 8:21am
+
+As above, so below

@@ -1,0 +1,57 @@
+EXPANDED TRACES
+
+STALKER
+
+An individual who has been graced with a sinseed who the cultists cannot differentiate from themselves, but possesses an unhealthy obsession to the sin or sin host that makes them wildly unpredictable. Their powers have allowed them to partially resist the influence of the idol and possess some of their own mental faculties, and tend to be more resourceful, cunning, and deceptive than a cultist would be. Stalker (exorcist): CAT 1-5, depending on capabilities. Execution Talisman: 5+CAT (solo).
+
+- Uses unexpected shows of psychic force when the Idol is in danger or at risk. - Follows the exorcists around the investigation zone, and attempts to sabotage their progress. - After taking 5+ slashes on its execution talisman, always rolls the risk die twice and takes the lower result.
+
+Reactions:
+
+Inflict stress. Attacks with: Supernatural abilities, dissonant whispers, concealed mundane weaponry. (1): 5 stress, (2/3): 3 stress, (3+): 1 stress.
+
+Or: create a complication or threat: Hide within the crowd, expose the exorcists, set a building on fire, kidnap key witnesses, manipulate bystanders, pull out a gun.
+
+Or: Escape (1-2): Threat. Aims to flee the current scene to recover. Ends the conflict scene early and regains 1d3 slashes on execution talisman if successfully fleeing.
+
+VULTURES
+
+Creatures produced from the lingering seething rage that seeps into the air of the investigation zone from a hound. They often appear in flocks to where bodies of the deceased can be found and completely devour them, an extension of the hound’s rage even past a grudge target’s death. Vultures (sins): Execution Talisman: 1 (solo), 3 (group), 5 (massive flock). They have the following features:
+
+- Can be seen flying in the distance above areas where a grudge target is moments before the hound attempts to execute a grudge target. - Conflict scenes with them immediately begin if getting within short range of a corpse they are circling, and they are always hard by default to hit from a distance while they are flying. - If not executed by the exorcists within 2 rounds of conflict, the vulture activates a hard threat to take the corpse away from the scene and consume it, making certain rolls on the investigation of that death hard or impossible.
+
+Reactions:
+
+Inflict stress. Attacks with: Talons, sharp beaks, ear- splitting shrieking. (1): 3 stress, (2/3): 2 stress, (3+): 1 stress.
+
+Or: create a complication or threat: kick up a cloud of feathers, vomit gore and acid, strike the eyes or extremities, fly high above, flee prematurely (1).
+
+Or: Call Flock (1-2): Threat. If threat is successful, more Vultures are called to the scene. Add 1d3 slashes to their execution talisman.
+
+BOG BODY
+
+Flat and large supernatural entities that disguise themselves as floors, puddles, or other flat surfaces in areas that an ogre’s miasma has begun to accrue. Lies in wait for living begins to step on top of its soft body, where they begin to sink into its lethal maw. Bog Body (sin): Execution Talisman: 3 (puddle), 5 (room-sized), 7 (street-sized). They have the following features:
+
+- Hard to hit by default when obscured by fog, heavy rain, or the dark. A bright source of light negates this difficulty. - Actions to flee or physically move are hard by default when submerged by the Bog body, as if sinking in quicksand. - Takes +1 slash from harm that has an area of effect, like an explosion.
+
+Reactions:
+
+Inflict stress. Attacks with: Crushing weight, suffocation, severe dread or panic. (1): 4 stress, (2/3): 3 stress, (3+): 2 stress.
+
+Or: create a complication or threat: Trap the exorcists, pull the ground from underneath the exorcists, close off exits, suffocate.
+
+Or: Devour (1-2): Threat. If threat is successful, completely submerges a target exorcist within its body. Set complication talisman of (1): 5, (2): 3, While inside, the exorcist takes 1d3 stress at the end of each round of conflict and cannot move, speak, or breathe while trapped.
+
+Replace Stumblers with:
+
+Replace Myrmidons with:
+
+In addition to the Cultists, the Idol possesses a:
+
+Traces are the echoes or reflection of a sin that manifest in response to a growing psychic energy birthed from trauma. Latent properties and differences in the trauma experienced between sins, even amongst the same classifications, can influence the form and capabilities of their subsequent traces. This section details 6 potential traces which may appear in the investigation area of their respective sins, either adding additional traces to an investigation or replacing existing ones.
+
+All traces, when fought alongside the sin or other traces, can take 1 free reaction per round, rolling their own reaction dice. Otherwise the admin can choose to take a reaction with either this trace, another trace, or the sin, but not all at once.
+
+Theory EOD8: Many animal species are reported to detect disasters before they arrive, often attributed to subtle changes in the air or earth tremors that alert them. These new traces exhibit similar behaviors, and appear to be emerging from somewhere deep in the psyche in preparation for an impending disaster all living beings innately dread. XX:XX: RESEARCH PENDING - XXXXXXX MNEMOSYNE HEAD
+
+108 109

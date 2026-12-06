@@ -1,0 +1,55 @@
+Increasing in power
+
+Your exorcist increases in power two ways: by gaining and spending experience, and by surviving missions.
+
+Experience
+
+You earn experience at the end of a session by answering the checklist questions on your sheet. At the end of a session, exorcists gain experience. Go down the checklist and for every ‘yes’ answer, gain 1 xp.
+
+• Did you survive?
+
+• Did you follow your first agenda item?
+
+• Did you follow at least one bolded agenda
+
+item?
+
+• Did you take an injury or affliction?
+
+When an exorcists’s experience bar is full (4 segments) they can empty it and cash it out for an advance.
+
+Some hunts may take more or less sessions - meaning exorcists may have more or less opportunities to earn experience during each hunt.
+
+Advances
+
+Any time your experience bar is full (4 segments), you cash it out for an advance. You can bank these advances and spend an advance after a session in the following ways:
+
+• Gain a new agenda ability
+
+• Gain a new blasphemy power or unlock a new
+
+blasphemy and gain its passive.
+
+• Evolve a sin mark and roll for a new ability for
+
+that sin mark. On duplicate, choose.
+
+• Gain 3 scrip
+
+• Improve a skill by 1. You can do this six times,
+
+total, and have only two skills at 3 maximum.
+
+Survival
+
+If you survive enough missions, you qualify for an advance in category rating. You only needed to have participated in a mission and survived - the experience and training from fieldwork is usually enough to hone your powers. Each category rating requires a number of total missions survived.
+
+• Category 2: 1 mission survived.
+
+• Category 3: 2 total missions survived.
+
+• Category 4: 4 total missions survived.
+
+• Category 5: 7 total missions survived.
+
+Increasing in category ups the general capabilities of your powers.

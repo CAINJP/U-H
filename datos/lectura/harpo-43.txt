@@ -1,0 +1,69 @@
+Grave Bearer R:1 Gain+1D to attack enemies with 2 or less segments remaining on their talisman.
+
+Execution R:0 EVOLVED: You may permanently reduce your sin cap by 1 to add +2D to an attack with this weapon and make that attack supernatural.
+
+Heaven’s Touch R:3 This weapon gains +1D to attack binders or those who have defied the ethos of CAIN. This weapon glows when a binder is nearby.
+
+Sharpness R:1 This weapon may easily part steel or other objects with little to no resistance. This may easily affect the parameter of rolls.
+
+World Dividing R:2 EVOLVED: This weapons ignores reductions to slashes it deals due to resistance to mundane weaponry
+
+Bloodletter R:1 Any being you attack with this weapon takes 1 slash on its talisman if the conflict scene ends without it being slain.
+
+Relentless R:1 EVOLVED: Gain +1D to track or find any being you've harmed with this weapon.
+
+Soaring Chariot R:2 You may take 2 non-lethal stress to be psychically launched up to a ½ CAT distance while wielding this weapon.
+
+Defender R:1 Gain+1D on all rolls made to defend another individual using this weapon.
+
+Perfect Parry R:1 EVOLVED: Once per round, rolling a 5+ as the final result of a Defend action allows you to deal 1 slash to the source of harm you are defending against.
+
+Gestation
+
+When you suffer a sin overflow that almost pushes you over the edge, your Bound Weapon may respond through gestation, a state in between that of an object and a minor sin itself. You may select one of the following enhancements for free after successfully resisting sin overflow with a modifier of +2 or higher on the final result. This enhancement does not count towards your bound weapon’s max enhancement capacity of 3. However once this option is taken, your Bound Weapon cannot gain any further enhancements, and has reached its final state.
+
+Slaughterhouse
+
+Instinct R:0
+
+GESTATION: Gain the bolded agenda item: Kill.
+
+1/mission after you fulfill this agenda item, this weapon gains +1 CAT, grows slightly in size, and radiates palpable bloodlust. While in this state when a scene ends without you fulfilling this agenda item, gain 1 sin and 1d3 non-lethal stress.
+
+It returns to normal after the mission is over.
+
+ENDLESS
+
+GRIEF R:0
+
+GESTATION: Gain the bolded agenda
+
+item: Die.
+
+If you would fulfill this agenda item, you
+
+may take 1 action before doing so, and
+
+trigger divine agony on that action even if
+
+you could not do so normally. This weapon
+
+gains +1 CAT for the rest of the mission.
+
+This can stack.
+
+If you would fulfill this agenda item again
+
+in the same mission, gain 1d3+X
+
+irreducible sin. This weapon returns to
+
+normal at the end of the mission.
+
+Resplendent Egosplitter R:0
+
+GESTATION: Gain the bolded agenda item: show someone you are worthy of their attention.
+
+Once per mission when you fulfill this agenda item, this weapon gains +1 CAT and becomes conspicuous if it wasn’t already.
+
+Whenever a scene passes without you fulfilling this agenda item again while in this state, temporarily swap one of your bolded agenda items with your unbolded one. You cannot select an agenda item that has been your unbolded agenda this mission. If you would be unable to select any more bolded agenda items due to this, take 1d3+X irreducible sin instead. The weapon and your agenda items return to normal at the end of the mission. 84

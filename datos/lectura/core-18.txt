@@ -1,0 +1,73 @@
+Category
+
+Sins are powerful supernatural forces, and Exorcists the weapons used to combat them. Sins may easily surpass human limits. Unfortunately, exorcists are limited by the general limits of human capabilities.
+
+However their powers, Blasphemies, are not.
+
+Much like natural disasters, both sins and exorcists are rated by Category, generally indicating their power, usually written as CAT. As each increase in category, the speed, scale, and strength of their capabilities increase drastically.
+
+• Category goes from 0-7, with Category 0 being
+
+general human capabilities. Anything mundane an exorcist does is usually at CAT 0.
+
+• Exorcists’ themselves are rated from category 1
+
+to 5, but can sometimes push past CAT 5. This describes the capabilities of their powers.
+
+Mundane vs supernatural
+
+Anything mundane an exorcist does to try and harm or subdue a supernatural force such as a sin is always hard, no matter what. Their capabilities and equipment are the general capabilities of a (well trained) human, usually rated at CAT 0.
+
+However, their supernatural powers are able to surpass this limit: an exorcists’s blasphemies increase in category with them.
+
+Using Category
+
+Category determines the general size, strength, and scale of things in fictional terms. For example:
+
+• A car versus a 16 wheeler freight truck
+
+• A couple humans versus a whole crowd of
+
+humans
+
+• A shack versus a skyscraper
+
+• A handgun versus a bazooka
+
+The Admin can use the category of something to judge whether:
+
+• a roll is hard or risky for a character. A roll is
+
+typically hard or risky if the target of a power is higher category. Conversely, a roll can be less risky or hard, or the Admin could throw in an extra +1D if the target of a power is of a lower category.
+
+• a roll is impossible for a character given their
+
+current capabilities. For example, a character that can lift objects with their powers and is Category 4 could easily lift a car (CAT 3), but would probably find it impossible to lift a skyscraper (CAT 7). Generally tasks that are three or more categories higher than an actor are impossible for them
+
+• A roll is even required for a task, typically if
+
+it’s three or more categories lower. For example, an exorcist throwing a building at a single mundane human probably wouldn’t have to roll at all to crush them like an insect.
+
+• a character can do something beyond
+
+human capabilities, and to what extent
+
+These capabilities are usually listed out in short form in each power entry.
+
+Fact: 40% of exorcists do not survive
+
+long enough to be rated category 3.
+
+You’ll note this means exorcist’s basic gear become totally ineffective
+
+against sins of CAT 3+. This can be
+
+bypassed with better gear (an exorcists weapons can be upgraded, see pg. 84) or a little creativity.
+
+Hitting a sin with a mundane force is always hard, but still possible.
+
+You could hit a CAT 4 sin with a
+
+train for example, and it would
+
+still hurt.

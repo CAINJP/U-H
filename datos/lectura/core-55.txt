@@ -1,0 +1,37 @@
+SEVERANCE
+
+Instant, Short
+
+You can project a tension field of incredible strength over any edge, as obvious as a blade and as subtle as a fingernail, and use it as a cutting implement. Roll PSYCHE to cut an object or opponent with a clean and decisive blow, only spending a psyche burst on success.
+
+• Gain +1D if you are striking to protect
+
+another person
+
+• Gain +1D against immobile objects or
+
+opponents
+
+MALLEATE
+
+Until rest, Transmute, Adjacent
+
+You can invert and infuse a tension field to make an area of nonliving matter incredibly pliable and soft. The size of this block of matter you can affect is affected by CAT. Choose one of the following effects, then you may gain or grant +1D when you or any ally next acts to take advantage of this power:
+
+• Rubber: The matter becomes bouncy and
+
+springy
+
+• Mud: The matter melts into a thick mud. It
+
+becomes pliable and sticky and difficult to move through
+
+• Liquid: The matter melts into liquid
+
+This power may easily affect the parameters of rolls, such as difficulty and risk. When the effect expires, the matter slowly reverts to its original state and form.
+
+FORTRESS
+
+Until rest, Summon, Short
+
+Once a scene, you can create a spot tension field with a size determined by up to CAT that appears as a large plane of shimmering force, invisible to humans. It can only exist as a flat plane (no bends or curves), and intersect or overlap any nonliving material, but otherwise is as hard as a solid object and prevents all living and nonliving matter and energy from crossing it. It has a 2+CAT talisman for its durability, which can take damage and be slashed like an execution talisman by opponents. The field lasts until destroyed, until used again, or until rest.

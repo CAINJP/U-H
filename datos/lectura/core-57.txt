@@ -1,0 +1,55 @@
+HELL
+
+Until Rest, Transmute,Adjacent
+
+You may dump energy into the ground and anything touching the ground in an area determined by CAT+2, choosing hot or cold. Choose one of the following effects, which lasts until you rest. You may gain or grant +1D when you or any ally next acts to take advantage of this power:
+
+• Simmer: Discomfort for humans, lowered or
+
+raised temperature, hot or cold surfaces, etc.
+
+• Poach: Major discomfort for humans, who
+
+cannot remain in the area, and discomfort for sins and exorcists. Freeze or boil water, pipes, crack glass, etc.
+
+• Boil: Deadly to humans, sins and exorcists take
+
+2 stress if they remain in the area for longer than a scene. Light fires or freeze the air in rooms, melt windows or burn doors, or freeze objects.
+
+This power may affect the parameters of rolls, such as difficulty and risk.
+
+SABRE
+
+Instant, CAT range
+
+Release a blast of energy in a highly destructive beam. The beam goes in a straight line in a range equal to CAT, piercing through walls, doors, and obstructions effortlessly. It is extremely loud and bright. Roll PSYCHE for its effects, only spending a psyche burst on success.
+
+You may optionally lift the limiter on this ability when using it. If you do, for every ‘6’ result you roll when using ability, this ability inflicts 1 extra slash on a talisman, but you also take 2 stress, which could kill you or cause you an injury. This stress cannot be reduced or ignored in any way.
+
+STORM
+
+Entire Hunt, Transmute, Extreme
+
+You can spend any number of psyche bursts to send potential energy into the atmosphere, affecting a microclimate in an area equal to CAT+2, with a maximum of CAT 7. Choose one of the below, plus one more per psyche burst spent. The chosen effects last for the whole mission or until dismissed.
+
+• Clear: Clear the skies in the area, canceling any weather
+
+(including the below).
+
+• Rain: Rain drenches the area for the duration of an intensity
+
+you choose (drizzle, pouring, torrential).
+
+• Cold: The air freezes, freezing water and icing over roads
+
+and paths. Any precipitation becomes snow.
+
+• Fog: Thick fog rolls in, limiting visibility.
+
+• Gale: Whipping wind rolls through the area, blowing away
+
+fog, smoke, or dust, and making it hard to hear or be outside.
+
+This power may easily effect the parameters of rolls, such as difficulty and risk.
+
+Once used, lose the use of this power until you rest.

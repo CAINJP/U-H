@@ -1,0 +1,59 @@
+Part by Part
+
+Your exorcist is made up of three parts:
+
+• your skills
+
+• your agenda
+
+• your blasphemies
+
+Your general capabilities are rated by category and tightly monitored by CAIN. You also have the things you bring with you on a mission - your tools, your flesh, and your psyche.
+
+• Your body has stress, injuries, and psyche
+
+burst.
+
+• You might also have hooks or afflictions that
+
+you pick up during a hunt.
+
+• You also may gain sin. Do not let it build up.
+
+Finally, you have a standard kit of things you can bring with you on missions that you can tweak or modify.
+
+That’s all you get. Let’s discuss each in detail.
+
+SKILLS
+
+Your skills give you dice when taking actions that fall under their purview. Skills are rated from 0-3. Characters will have at most two skills at level 3.
+
+• There are ten basic skills: Force,
+
+Conditioning, Coordination, Covert, Interfacing, Surveillance, Investigation, Authority, Negotiation, and Connection
+
+• There is one special skill, PSYCHE. This skill
+
+goes up on its own, and governs the use of your psychic powers. You only roll it when using these powers.
+
+A player can decide which skill to use when taking an action. However, the Admin is free to tell them if using that skill would be risky or hard, or not effective given the circumstances.
+
+You can apply only one skill at a time to an action, but you probably have the choice of multiple skills for the same situation. For example:
+
+• you could open a door by forcing it open or
+
+using your coordination to shoot the lock off, using covert to pick it, or interfacing if the lock is electronic
+
+• getting through a dangerous area could be
+
+conditioning (it’s on fire) or covert (it’s occupied) depending on your approach
+
+• looking up information on someone could be
+
+investigation using town records, but could also be connection if you are looking by knocking on doors.
+
+Using different skills or approaches slightly changes the context, consequences, and outcome of the action and may change whether something is risky, hard, or even requires rolling.
+
+Skill Descriptions
+
+Here’s a brief, further description of each skill. Think about each as a flexible category describing your exorcists’ general capabilities rather than a series of proscribed activities.

@@ -1,0 +1,39 @@
+BOND RANK
+
+MINIMUM AFFINITY TRACKER
+
+THE VIRTUE AFFINITY TRACKERS Quick Reference > [Likes, Dislikes, and Favorite Foods can be found in Games for Freaks Vol 1 under the Virtues section.]
+
+[Gifts related to Likes or Favorite Food increase affinity by 3. Gifts related to Dislikes decrease affinity by 3. All other gifts increase affinity by +1 by default.]
+
+[Conversations can increase affinity to a maximum of 6 at any given moment.]
+
+[Bonds become broken when affinity drops to -5 or lower. Virtues with a broken bond have their min affinity scores increased by 3 each. ]
+
+0 I II III
+
+BOND RANK
+
+MINIMUM AFFINITY TRACKER
+
+0 I II III
+
+Each tracker comes with a personal tracker you can cut out or find in the game- resources file in this project’s downloads on ITCH.io
+
+Disclaimer i The following reactions of Virtues are simulated predictions by a small group of Temerity and Seer staff. These depictions do not reflect reality, and subsequent reactions taken by Virtues in real life may differ drastically from what is shown below. Caution is advised.
+
+Likes Religious debate Classical Music Cleanliness
+
+Dislikes Charity Tardiness dogs
+
+Favorite Food Health Food Dates
+
+Sourced from gff1
+
+Likes Dogs slow Afternoons Taking Photos Gachapon Phone/Fighting games
+
+Dislikes Fortitude Rude people Work Horror Movies
+
+Favorite Food Fast Food/Hot Chicken sweets
+
+Sourced from gff1 134 135

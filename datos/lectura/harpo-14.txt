@@ -1,0 +1,119 @@
+ROAR
+
+Manipulate the vibrations between the air as a conductor commands an orchestra.
+
+Passive: You can hear the minute details of everything you focus on up to ½ CAT distance from you, ranging from the pace of a heartbeat to the weight of footsteps. Some of your powers grant you the Tinnitus hook.
+
+SENSITIVE
+
+TUNE
+
+1 Scene, Transmute, CAT Area
+
+Forcibly alter the vibrations of the world in a CAT area centered on
+
+yourself. While this effect is active you may apply any of the following
+
+effects to a living being or object of CAT size or smaller within range:
+
+- Volume: Completely silence a target for the duration. Alternatively, you
+
+can choose to increase the volume of a target to up to three times its
+
+original volume.
+
+- Dissonance: Exert powerful vibrations into the target, causing it to
+
+seize up and shake violently. This may disrupt, damage, or hinder
+
+targets.
+
+- Echo: You force a target to repeat the last sound it made within range
+
+on a loop (ie. a phrase, a scream, a loud impact, a gunshot, etc.)
+
+Every time you trigger an effect beyond the first, gain the Tinnitus hook.
+
+Gain or grant +1D when you or an ally next acts to take advantage of an
+
+effect each time you trigger one. This may easily change the parameters of
+
+rolls, such as difficulty or risk.
+
+CHORUS CHORUS CHORUS
+
+1 Scene, Curse, Long
+
+Change the point of origin for the sounds of objects up to CAT size or living beings within range. Select one of the following effects:
+
+- Harmonize: Pick a living being or any object with a sound system (smart device, speaker, etc.) within range. A living being loses the ability to speak freely. Instead, whatever you say is also projected from their mouth using your voice. An object now projects your voice while you're speaking.
+
+- Swap: Swap the “sounds” of any two targets. A gun and a window as targets would make the window produce a gunshot when slammed shut, and the gun make the sound of a window slamming when fired. A dog and a plastic bag may cause the bag to bark when shaken, or the dog to only make light rustling sounds through its mouth.
+
+Gain or grant +1D when you or an ally next acts to take advantage of this power. This may easily affect the parameters of rolls, such as difficulty or risk.
+
+RESONATE
+
+1 Scene, Charm
+
+Temporarily improve your hearing capabilities, and increase the range of your passive to CAT+1 for the rest of the scene. You may also select certain phrases, sounds, or keywords that when made or spoken within this range, you automatically focus on. You also naturally echolocate, allowing you to perceive shapes, forms, or dimensions within that range while using your passive.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power. This may easily affect the parameters of rolls, such as difficulty or risk. If you are the target of a particularly powerful sound-based attack, you take the Tinnitus hook and end this power early.
+
+RING
+
+1 Scene, Transmute, CAT+1 Range
+
+For the rest of the scene, you can cause anyone in range to hear the voices of you or your allies, even if they would not normally be able to hear them, due to distance, physical obstacles, or otherwise.
+
+This does not work on deafened individuals or those in hermetically-sealed locations. You only need to know what a recipient sounds like in order to ring them. You may increase the CAT range of this power by +2 by taking the Tinnitus hook.
+
+This may easily change the parameters of rolls, such as difficulty or risk.
+
+CONCUSS
+
+Instant, CAT Range, 1/scene
+
+Create an amplified sound that causes a concussive blast
+
+in a line equal to your CAT range that bounces off flat
+
+surfaces. This blast of sound shatters glass or other
+
+fragile materials, and deafens beings that it hits for a few
+
+seconds. Roll PSYCHE for its effects, only spending a
+
+psyche burst on a success. Gain +1D on this roll for every
+
+“yes” you can answer to the following questions:
+
+• Are you able to project your voice through an
+
+amplifying sound system, such as a speaker or
+
+microphone?
+
+• Are you in an area with good acoustics, such as an
+
+amphitheater, stairwell, subway underpass, etc?
+
+If you answered “yes” to both questions, the area of
+
+effect upgrades from a line to affecting everything in
+
+CAT+2 area. Allies caught in this enhanced area take 2
+
+non-lethal stress unless covering their ears preemptively
+
+or wearing ear protection.
+
+You may take the Tinnitus hook if you answer “no” to a
+
+question, changing that answer to a “yes” instead.
+
+CASTLE Complaint Log T82: Get Agent HAS to stop making noise past curfew. I woke up with my ears bleeding today despite being stationed over 5000 ft away from them. It’s ridiculous. CASTLE Response: Earplugs and Sleeping kit are available for 1 scrip from our provisions office.
+
+Tinnitus: When this hook fills up, gain the Tinnitus condition: You become deaf. You immediately end and cannot use any of your Roar powers, and actions that rely on hearing without teamwork or set-up are always hard. Remove this condition at the end of the scene.
+
+Soundtrack: Labyrinth - Showing Teeth 27 26

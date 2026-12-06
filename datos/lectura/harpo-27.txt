@@ -1,0 +1,57 @@
+Bloom
+
+Unfold potential and form like petals in spring. Leave change in your wake. Scion
+
+1 Scene, Charm, Touch, 1/rest
+
+Metastasize
+
+Instant, Touch, 1/scene
+
+Transmute the form of a living being into its next state. When targeting yourself or an exorcist you may select one sin mark they currently have and empower it, causing it to grow in size and pulsate. The next time they would use an ability on that sin mark, they may add +1D to any subsequent rolls that utilize or take advantage of that mark, and may treat their CAT as if it were +1 for any abilities on that mark. It then returns to its usual state.
+
+1/rest you may target a mundane human instead and make a fate roll. (1): They become a drifter of the Admin’s choice (2-5): They suffer degenerative disorders and internal bleeding, as their body rapidly decays (6): They become psychically sensitive, as a sinseed emerges within their body. You may reroll this die by spending an additional psyche burst, up to twice.
+
+This may easily affect the parameters of rolls, such as difficulty or risk.
+
+Passive: You possess untapped potential. Up to ½ CAT times per scene, when you gain sin in place of a psyche burst, relieve 1 stress. Whenever you gain a new sin mark, you may choose to evolve it for free. This may stack with other abilities. It is never painful when you sin overflow.
+
+AS WITHIN AS WITHIN
+
+Fact: Project XT-271 aims to find a way to preserve the mindstate of imagoed Bloom users before they lose control over their forms.* Research pending..
+
+SEE INCIDENT: X-65 PUGILE TESTING LOG
+
+BOUQUET
+
+1 Scene, Charm, 1/scene
+
+Target a living being and rapidly multiply organs or limbs they possess. Select an organ or body part (i.e. lungs, heart, eyes, arms, legs, skin, etc.) and roll 1d6. You multiply the target organ or body part by the result of the die, as it grows seamlessly and harmlessly within them, on them, or from them. On a 1, the selected part instead rapidly expands and bursts open violently, rolling PSYCHE for damage this would inflict. You may reroll this die by spending an additional psyche burst, up to twice.
+
+These additional organs or parts may easily affect the parameters of rolls, such as difficulty or risk (additional livers helping a target process poisons in their body, additional hearts allowing them to perform physical activity for longer, or additional eyes improving their perception). Gain or grant +1D to an ally that can take advantage of this power. Parts grown this way cannot be valid targets for powers or effects that consume limbs or body parts.
+
+Pollen
+
+1 Scene, Charm, 1/scene
+
+This power does NOT cost a psyche burst to use. Imprint your psychic signature onto the soul of another willing exorcist. Select one of your blasphemy powers other than this one, or a sin ability you have on a mark location that the target also has. You grant an ally in range your selected option for the duration of the scene. If granting a blasphemy power, you also temporarily grant any passive required for the power to function to your targets. For palaces and bound sins, you share your own palace or bound sin instead of generating entirely new ones. You may choose to grant an additional choice of blasphemy power or sin ability by gaining 1 sin, up to a max of 2 times.
+
+Summon scales, petals, particulates, or small flying insects that surround your body in a swarming cloud for the duration.
+
+These clouds extend your reach from adjacent to short range, and can manipulate objects as if they were your own hands, using your skill checks when required for rolls.
+
+If you would take an action that is risky due to hostile beings, you may use this cloud to obscure your presence and prevent any hostile beings from taking a reaction, dissipating the cloud and ending this power early.
+
+This power may easily change the parameters of rolls, such as difficulty or risk.
+
+BLOSSOM
+
+Instant, CAT area, 1/rest
+
+Cause organic matter of your choice to violently grow in up to a CAT area centered on yourself. Plant life and vegetation may grow to extremely large sizes, which can change the scene drastically. Mundane living beings of your choice inside of this area quickly develop massive tumors that burst open, age a few years, and change in physically traumatic ways. Roll PSYCHE for creative uses of this power. You may increase the CAT of this power by +1 by spending an additional psyche burst, up to twice.
+
+Gain or grant +1D to the next roll that takes advantage of this power. This may easily affect the parameters of rolls, such as difficulty or risk.
+
+*When you imago, you retain full control over your new form and are not hostile to the exos by default until the end of the scene. The admin then takes control when this scene resolves.
+
+Soundtrack: Solipsism Gift of Goat - Oblique Occasions – 52 53

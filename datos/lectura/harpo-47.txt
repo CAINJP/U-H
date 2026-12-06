@@ -1,0 +1,63 @@
+The increased manifestation rate of Sins has given birth to new behaviors and instances within them. The more that sin manifestations occur, the higher the rate of variance and differentials between them, paralleling the biological process of mutation. When these variations would increase the lethality of a sin or change their behaviors in significant ways, experienced exorcists are sent to execute them.
+
+This section details alternate ways to determine the durability and lethality of a sin, alongside different ways to structure a hunt for a specific sin that may go beyond what a typical mission entails.
+
+AB1-REACTIVE Certain sins react to the immediate change in the grace of an atmosphere from the moment the exorcists arrive, and their physical durability changes as a result. Admins may alternatively use the following formula to determine the length of a sin’s execution talisman to scale up or down with the number of players in a single mission:
+
+2.5 x (# of Exorcists) + PRESSURE + CAT (Rounding up for any final length ending in 0.5)
+
+AB2-RETICENT Certain sins are more resilient against exorcists that have failed to understand it. For these sins, until a trauma question has been answered correctly, exorcists cannot deal 3+ slashes against its execution talisman on a single roll, reducing it to 2 instead. After answering a trauma question successfully, this value increases by 1, meaning the exorcists cannot deal 4+ slashes against its execution talisman in a single roll (reducing it to 3 instead). Answering another trauma question successfully increases it by 1 again, and a third final successful answer removes this reduction entirely.
+
+When the exorcists are at least CAT 2+, the admin during mission briefing may report that “a second unknown sin has been identified near the investigation area within: ____ miles”. The admin fills in the report with distance in miles away from the investigation that this sin has been sighted, which determines the minimum pressure in which the sin can appear to invade the current mission.
+
+A ruinous sin does not get shunted to its palace after taking 4+ slashes, and instead will not leave until half or more of its execution talisman has been slashed, in which it retreats from the current mission and SEER is able to provide additional information on its manifestation. The Ruinous Sin then relieves 2d3+2 slashes on its talisman before it next appears. After each sighting the exorcists learn:
+
+A Ruinous Sin is designed the same way a normal sin would be, through answering its trauma questions, selecting domains, and creating an investigation around its manifestation. An admin would design and use a Ruinous Sin as a recurring antagonist for a singular story arc within a campaign of CAIN, with its final execution being the end of that story arc, and therefore would use a maximum of 2-3 of them in any single campaign. For campaigns with a shared setting across multiple players and admins, or for those with experienced players, they may adapt this system to make Ruinous Sins be stronger, require more successful retreats to create a final execution, or make any other changes that fit the tone and difficulty of their table.
+
+AB3-TENACIOUS Some sins refuse to retreat to their palace even upon a lethal struggle, and will instead flee the zone before preparing to strike the exorcists again. These sins, instead of being shunted to their palace once 4 or more slashes are inflicted on their talisman, travel to a different part of the investigation area. It relieves 1d3 segments on its talisman when confronted again, or 1d3+1 if the pressure rose before it was confronted again. A sin can only flee this way up to [½ CAT]-1 (min 1) number of times, and is shunted back to its palace normally when taking 4+ slashes after that.
+
+RUINOUS SINS
+
+The rules in which the act of Binding operate under allow sins to retain their existence without their growing power eventually manifesting a Sin Event. These esoteric contracts often appear in the form of pacts or agreements between binder and sin, creating a temporary equilibrium of grace.
+
+For certain sins that display a particular level of intelligence or awareness over their own existence, they can form pacts to themselves, creating a promise that until fulfilled, refuses to allow the sin to enter into a sin event. These promises often revolve around revenge, resentment, or envy of another being, and drives these Ruinous Sins to travel far outside of their original area of manifestation and attack the exorcists or other sins. The reduced grace signature of these sins makes them harder to discover and find, but the threat they pose is still tangible and lethal to the exorcists.
+
+ADVANCED BEHAVIORS
+
+200 miles (pressure 5+)
+
+150 miles (pressure 4+)
+
+50 miles (pressure 2+)
+
+100 miles (pressure 3+)
+
+10 miles (pressure 1+)
+
+1st Sighting: The Sin Classification, Type, and Category are discovered. A name is granted to that manifestation
+
+2nd Sighting: The name of the sin host has been identified and one domain the sin possesses is confirmed. 3rd Sighting: A single trauma question answer has been identified alongside the location of their original manifestation. A Final Execution is declared against it. The pressure for this hunt starts at 4 as the sin’s mounting grace is fully released into the atmosphere, and its execution is near eminent.
+
+AS ABOVE SO BELOW
+
+FACT: If a Ruinous Sin attacks the exorcists
+
+while they are already in the middle of a
+
+conflict scene, it immediately deals its
+
+CAT+ PRESSURE slashes to whatever beings the
+
+exorcists are fighting, and takes 1d3 slashes in
+
+the resulting struggle. While both beings are in
+
+the same scene, the Ruinous Sin can take 1 free
+
+reaction per round alongside that being, or
+
+vice-versa. Unless it can be repelled quickly,
+
+fleeing that scene immediately is advised.
+
+92 93

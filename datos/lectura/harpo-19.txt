@@ -1,0 +1,73 @@
+EXPIRATION
+
+Control the natural hunger that rests within the air. Accelerate oxidation to a devastating effect.
+
+INCENSE
+
+1 Scene, Summon, CAT Range, 1/rest
+
+You expel or manifest a visible atmospheric vapor or smoke that floats up to a CAT distance away from you. Laced with psychic influence, this substance floats towards one of the following options of your choice, making the nearest ½ CAT instances of that option clear or obvious:
+
+• The traces of supernatural beings other than the exorcists, objects they may have touched, footsteps left behind by psychic beings, etc.
+
+• Points of fragility in physical structures, stress fractures, or architectural weak points.
+
+• Deceased beings or corpses.
+
+After you follow the smoke to its point(s) of interest, it fades away into the air. This may easily change the parameters of rolls, such as difficulty or risk.
+
+OXIDE
+
+Instant, CAT+1 Range
+
+Temporarily sense the location of exposed metals, oxygen, or flammable materials within range through air contact, and rapidly degrade an area of your choice. The oxidation affects an area up to your CAT, and you may choose one of the following effects:
+
+• Flake: Things you select begin to rust away and flake into red dust, corrode, or age rapidly, becoming irreparably damaged and unusable.
+
+• Burn: Rapidly oxidize the selected object or area, causing it to ignite instantaneously. This lasts only for a few moments, but completely incinerates whatever you select.
+
+If this would cause damage to a hostile target, roll PSYCHE for it. This may easily affect the parameters of rolls, such as difficulty or risk.
+
+REPOSE
+
+1 Scene, Summon, CAT Area
+
+DECOMPOSE
+
+1 Scene, Charm, Self
+
+Rapidly decompose inanimate organic matter (corpses, plants, food, etc.) you touch into its simplest chemical components. For the rest of the scene, any organic matter up to CAT in size that you touch breaks down within seconds into gases, water, and carbon compounds, forming a thick, dark, unrecognizable sludge. This substance is highly flammable.
+
+Gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+BLOAT
+
+Special Duration, Transmute, Touch, 1/rest
+
+By touching a living or dead being, you can make it emanate dangerous fumes within a CAT area. You may increase the CAT of this power by +1 for every additional burst you spend on it. This effect lasts for 2d3 minutes if the target is alive, or for the rest of the scene if the target is a corpse. When you activate this power, you can choose the opacity of this gas, ranging from transparent to opaque smog.
+
+This gas can ignite from any source of combustion, such as fire, a spark, or concentrated heat. The resulting explosion damages structures and kills or injures any unprotected humans in the area. Roll PSYCHE for damage if this would harm a living or supernatural being.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+FUN FACT: Expiration users have existed in CASTLE and TEMERITY teams for decades, but have historically taken a custodial role in corpse disposal and organization-wide waste management. Further applications of the power have expanded their usage to the field.
+
+EXHALE
+
+Passive: You maintain minor control over the properties of the air around you in a ½ CAT area. At will you can control:
+
+- How heavy the air feels, from no resistance to a light pressure. - The humidity, from dry to slightly moist. - The sound of living things breathing, from silencing it to making it overtly audible. - Scents in the air, from negating smells to doubling the strength of existing odors.
+
+Page 6 of 15
+
+You temporarily halt the processes of decay, poisons, and death in up to a CAT area around you. Humans suffering fatal wounds or injuries are sustained temporarily while within this zone. Within this area, matter that is decaying through either mundane or supernatural means also temporarily pauses. This may delay certain hooks or the effects of certain afflictions at admin discretion.
+
+Additionally, when an allied exorcist in this area takes stress while on the brink of death, you may burden yourself with their potential death and take all stress inflicted instead.
+
+This may easily affect the parameters of rolls, such as difficulty or risk.
+
+Soundtrack: Lunch Hour - Macroblank 36 37
+
+Whenever you use an Expiration power that is not Repose, slash a 6 segment talisman named [DEAD AIR] and make a fate roll. If that roll is equal to or lower than the current number of slashes on this talisman, the drifter of the same name enters the scene. Then remove all slashes from the talisman. The rules for [DEAD AIR] are at the end of this section.
+
+DEAD AIR

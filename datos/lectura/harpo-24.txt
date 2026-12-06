@@ -1,0 +1,63 @@
+Erudition
+
+Control the flow of perceived information. All rivers run towards you.
+
+Deduce
+
+Instant, 1/hunt
+
+Psychically break down information and objects uncovered in this investigation down to their immutable truths. Select a number of objects you possess or pieces of information (a phrase, a statement, a person, place, or thing) equal to your ½ CAT+1. You may ask any of the following by choosing one or more of your subjects and selecting one question, which the admin must answer “yes” or “no” to as honestly as possible. Questions may be asked more than once, but take 2 stress for every question asked beyond the first:
+
+- ”Are these subjects connected?” - ”Is this statement accurate”? - ”Would I get useful information about subject A from subject B?” (choose two targets as A and B).
+
+Gain or grant +1D to the next action that takes advantage of one of these answers.
+
+Confluence
+
+Until Rest, CAT Area, 1/scene
+
+By focusing for a moment, you force individuals of your choice in a CAT area centered on yourself to experience a shared overlay of your understanding of a topic, skill, or single subject. This happens instantly but can project the full knowledge of the investigation at hand, months of training in a particular skill set, or any wide breadth of knowledge. You may leave out details to disguise the source of information, but must still share the knowledge in an accurate and precise way.
+
+Alternatively, you can target one individual in this area that you can maintain eye contact with for a few seconds, and absorb skills or knowledge they possess. This can be trademark skills, specialized knowledge, years of research on a particular subject, or certain practical skills.
+
+Gain or grant +1D to the next action that takes advantage of this power. This power may easily affect the parameters of rolls, such as difficulty or risk. All knowledge transmitted through this power is revoked when this power ends.
+
+Rumor
+
+Entire Hunt, 1/rest
+
+To use this power, you communicate the following phrase to a human in the investigation zone: “I heard a rumor that _____”. You may fill in the blank with any combination of words, as long as it remains a single sentence.
+
+After this scene ends, whenever you encounter another NPC for the first time after using this power, make a fate roll:
+
+(1-2): You are unaware of whether or not this person has heard this rumor.
+
+(3-4): This person has heard this rumor, but does not willingly express their feelings on it.
+
+(5+): This person has heard this rumor. You gain +1D on any roll made to determine how they feel about it, and rolls made to determine this can never be hard or impossible.
+
+If your original target was someone secluded or reserved, roll the fate die twice and pick the lower result for all encounters. If they were well-connected in the community or a talkative individual, roll twice and pick the highest instead.
+
+Mindwalk
+
+Instant, Long, 1/scene Force your way into the mind of another living being for a fraction of a second. You may only target someone whose real name you know. Their mind becomes a physical space you can traverse with your consciousness as if the target owned a Palace (even on targets without one). Most mundane human minds will resemble a small room or place of comfort for the individual. This power shunts the consciousness of your target within this space as well.
+
+Once inside, time slows down, and you gain a number of action rolls equal to your ½ CAT to investigate, probe, or communicate with your target. Once inside, you cannot see anything that your target would not want you to see normally, but may take actions to convince your target or interrogate them to change this. This power then ends when your actions resolve.
+
+The target cannot forget your face or voice after this power resolves. The next time you and the target would get within visual range of each other, you both make eye contact and instinctively recognize each other.
+
+Codex
+
+Permanent
+
+Passive: You possess a codex of blasphemies, supernatural phenomena, individuals, and other various information stored in your mind. 1/rest whenever you encounter a blasphemy power you do not possess (whether upon use from an ally or enemy), you may add it to your codex. You can only have a maximum of ½ CAT+2 blasphemy powers recorded this way. When you write down this blasphemy, you may additionally write down, if you know it: the name of the individual that used it, the location, and time of use.
+
+Once per rest, by citing as much information as you know about a recorded power, you may use it yourself at a CAT rating equal to yours and expending psyche bursts as indicated by the original power. You then remove it from your codex and gain 1d3 sin.
+
+As Above
+
+Passive: You can close your eyes and detect any functional and powered-on security cameras or surveillance devices with the ability to “see” within a CAT area, and see from their perspective while your eyes remain shut. At CAT 4, once per mission you can attempt a hard PSYCHE roll to see from the perspective of a satellite camera focused anywhere within the current investigation zone for a few moments. At CAT 5, you can attempt this once per rest.
+
+Fact: A majority of Erudition users are not exorcists, but rather TEMERITY and SEER assets kept onsite to assist in research and data analysis.
+
+Soundtrack: Q&A - pinata 46 47

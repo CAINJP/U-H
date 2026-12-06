@@ -1,0 +1,35 @@
+AGENDAS
+
+Pick an agenda when creating your exorcist, then pick an ability from that agenda. You can gain a new ability from your active agenda by spending an advance.
+
+Agendas have two agenda items, normal and bolded. If you fulfill your normal agenda item, at the end of a session, you get 1 xp. If you fulfill at least one of your bolded items, you also get 1 xp. Often these require a different approach than your agenda would otherwise encourage.
+
+You are able to swap agendas between missions if you feel like your old agenda no longer fits your character. Swapping agendas carries over any bolded agenda items and abilities, though doesn’t automatically grant you a new ability. You can then take abilities from your new agenda as normal - although you can’t have more than five abilities total from any agenda (you can swap any out if you feel like replacing one any time when you spend an advance to gain a new ability).
+
+Agendas broadly describe your character’s approach to problems rather than being descriptive of your character as a whole.
+
+BEAST
+
+► Get into a fight
+
+► Hold Back
+
+► Insects!!!: You have +1D when inflicting harm or violence against human opponents. ► I’ll take you down with me: Regain 1 psyche burst when you take an injury, fill out a hook, or take an affliction. ► Rule of Nature: When you inflict violence with an action, if you roll two or more 6s, the action inflicts 1 more slash on any talismans and you regain 1 psyche burst. ► Red Muscle: You can take 2 nonlethal stress to gain +1D on any violent or forceful roll. ► Bare Teeth: While you have two or more injuries or afflictions, it is no longer hard to use mundane capabilities against supernatural forces and your human physical abilities are at 1/2 CAT instead of CAT 0.
+
+DOOMED
+
+► Demonstrate your humanity
+
+► Demonstrate your distance from humanity
+
+You may only pick this agenda if you
+
+have a sin mark. If it's your first
+
+agenda, you may start with a sin mark of
+
+your choice (only choose location, still
+
+roll 1d6 for ability).
+
+► Xenoflesh: Ignore ‘1’s rolled for gaining Sin. ► Humanity’s Last Breath: Pick a sin mark you have. Evolve that Sin mark. It no longer modifies resistance rolls. ► Quickening: When you gain 2 or more Sin as part of an action, your action also gains +1D. ► Sympathetic Mutation: You may take 1d3 sin to grant an ally the benefits of any sin mark ability you have for one scene. Their body is infected by a lesser version of it that dissipates when the scene is over. ► Metamorphosis: Between missions or when resting, you can gain 1 sin to re-roll the ability of one of your sin marks. If you roll an ability you already have, choose one instead.

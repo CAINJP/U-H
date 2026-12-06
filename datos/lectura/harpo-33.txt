@@ -1,0 +1,65 @@
+War
+
+Wage war with overwhelming violence. It’s what your kind does.
+
+Detonate
+
+Instant, CAT Range, 1/scene
+
+Weapon
+
+1 Scene, Transmute, Touch
+
+Turn any mundane object into a weapon of your choice. You decide its shape, form, and size, but it always has a CAT equal to yours. It has an execution talisman of your ½ CAT+2 before it is destroyed, may be targeted by enemies separately, and it takes 1 stress every time it is used for an attack. It is considered supernatural, but cannot gain bonus dice from set up, teamwork, or outside abilities other than divine agony. Roll PSYCHE when choosing to attack with it. This roll always gains +1D for each of the following question you can answer yes to:
+
+- Is this object important to someone else?
+
+- Is this object important to you?
+
+- Is this object traditionally dangerous, powerful, or of note?
+
+The object is gone forever once the weapon is destroyed.
+
+Passive: All weapons you are wielding are considered to have a +1 bonus to their current CAT. You can telekinetically pull loose weapons not being stored, held, or affixed to a surface within a short distance to your hands.
+
+Red Horse Red Horse
+
+Spear
+
+Instant, 1/scene
+
+Become a weapon of mass destruction and propel yourself at mach speed up to a CAT range. You break through walls, objects, and structures, and damage all creatures you launch yourself into or through this way. You do not take any physical damage while using this power. Roll PSYCHE to determine damage, and you may damage multiple creatures at once this way.
+
+You may spend additional psyche bursts on this power to increase the CAT distance you travel by +1 per additional burst spent.
+
+Gain or grant +1D to the next roll that takes advantage of this power.
+
+Tacticus
+
+Charm, Self, 1/rest Select any point within CAT distance that you can see. You create an explosion in an area up to your CAT+1, at a minimum of CAT 2. This blast will always reach its maximum area size by default. Roll PSYCHE to successfully contain the blast to any area smaller than CAT 3, spending a psyche burst regardless of success or failure. Deal a number of slashes equal to your ½ CAT + 1. If you or another Exorcist are caught in this blast, they take slashes dealt as stress.
+
+The explosion is powerful, bright, and loud. It evaporates most structures and mundane objects, and is instantly fatal to humans. If this causes considerable and substantial damage, your Admin may dock any amount of scrip for clean up.
+
+This power does not cost a psyche burst to use. Wage a simulacrum of war within your mind of the current battle, that allows you to predict your opponent’s next move. Select a number of combatants in the same scene as you, then ask your Admin the following question question which they must answer truthfully:
+
+- Can I win this fight?
+
+If the answer is a yes, gain +1D on the first action you take this scene to inflict violence or harm against the selected combatants. Regardless of the answer, up to ½ CAT times during this scene you can roll the risk die twice on your turn and take the higher number, having seen all possibilities.
+
+Bellum
+
+1 Scene, CAT+1 Area, 1/rest
+
+Fill living beings around you within a CAT+1 area with extreme anger and the urge to commit violence. All beings of your choice within range are filled with this roiling emotion, which may influnce them to attack each other as they struggle to differentiate friend from foe. For the duration, all creatures under the effect of this rage also have their physical CAT increased by 1, even if they are mundane in nature.
+
+This may easily affect the parameters of rolls, such as difficulty or risk.
+
+“War, the red rider, comes not with prayer but with
+
+steel, an exorcist of destruction, casting out peace like
+
+a demon, declaring that sins be laid bare in blood.””
+
+- Exorcist Father Santori
+
+Soundtrack: Amongst the Low and Empty - SIGNS OF THE SWARM 64 65

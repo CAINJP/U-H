@@ -1,0 +1,45 @@
+Passive: You have a powerful cursed object, which is the focus of your powers. It’s a music player, typically a tape player or a cd player with attached headphones. It doesn’t take KP, and you can supernaturally form and reform it in your hands at will. Make a (real) playlist of 6 songs at the start of each hunt. Some of your powers key off this playlist. Any music you play from this playlist can be heard diagetically (in the game) if you so choose. It appears to come from either a visible location in short range, your player, or nowhere in particular (like a soundtrack), and you can turn it on and off at will.
+
+PLAYLIST
+
+Fact: The loose or leftover cursed objects created by this power are curated in Temerity archive 52. The collection is quite extensive and has a fairly rabid following among certain subsections of CAIN staff.
+
+VIBE
+
+Charm, Self, 1 scene
+
+Effect: When a scene starts, you may use this power to play a track
+
+from your playlist. Decide if the track is Melancholy, Chill, or Angsty.
+
+Gain a bonus based on the tracks’ type for the rest of the scene.
+
+• Melancholy: You or any ally relieve 1 stress when they fail a roll.
+
+• Angst: After you or an ally gains an injury, hook, or affliction, they
+
+gain +1D on their next action.
+
+• Chill: At the end of the scene, everyone in short range of you
+
+recovers 1 stress if there was no risky or hard rolls made this
+
+scene.
+
+SHUFFLE Transmute, Instant, CAT area
+
+Effect: You may choose any number of objects, vehicles, or
+
+people in the affected area. Anything swapped may have a size up
+
+to 1/2 CAT (min 0). You instantly swap their positions and
+
+momentum. You must swap things of approximately the same size
+
+and mass. If attempting otherwise, or if you need to roll for effects
+
+such as harm, roll PSYCHE and only spend a burst on success.
+
+When you or an ally next acts to gain advantage of this power,
+
+they may gain +1D.

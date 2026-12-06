@@ -1,0 +1,15 @@
+Effect: You call any human, sin, or exorcist. Only spend a psyche burst if they pick up. If they didn’t have a phone on them, this power manifests one when they pick up, and a new number for them (which you don’t know unless they tell you).. This phone is a little odd and disintegrates into psychic energy when you rest.
+
+198.56.789
+
+CALL Instant
+
+POWERREG 19.43.2002
+
+DISK Instant, adjacent
+
+Effect: You touch an adjacent willing human or exorcist, or an object, vehicle, or construction of CAT size (including anything on or inside that object), and store them as a CD, spending a psyche burst. You can keep a number of CDs equal to your CAT +1. They reset between missions, and their contents are freed. A person stored is in a stasis of sort and has no awareness or sensation, and cannot take harm or be affected in any way, though hooks, talismans, and afflictions on exorcists within can continue to build up, affecting them instantly on release if filled. When you touch the CD again, or if is broken before them, the stored person or object reappears in a space in short range of you, regardless of it there is room for it or not. Roll PSYCHE for any of its effects.
+
+SURGE CAT+2 range, Instant
+
+Effect: You instantly transpose your physical form and a group of up to CAT size of humans or exorcists in short range from you into a psychic electrical charge, then travel rapidly through a phone line or a networked computer, appearing instantly on the other side. However, you must be able to clearly see your destination, or else know the phone # of the target you want to reach, or the network address of the computer on the other side. You can use this power without knowing your destination, but where you end up is entirely up to the Admin.

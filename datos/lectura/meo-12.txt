@@ -1,0 +1,29 @@
+WEAVER
+
+You grasp the world's veins - will you strum them like a harp, or tear them out?
+
+Passive: You can improve the combined CAT of any of your Tapestry powers by +2 when you use them (to a max CAT of 7 for individual parts). However, when you do, gain the Tangle Hook.
+
+TANGLE
+
+Tangle: You gain this hook with your passive. If this hook fills up, your manipulation of the leylines causes them to knot together. The next time you use a Tapestry ability, the leyline nearest to you erupts in CAT area from the ground as the knot unwinds. You take 3 stress, and any of your allies who are with you take 1 stress as well. This can easily kill humans, and can damage supernatural entities. This explosion causes considerable physical damage to the surroundings and can easily draw attention from mundane and psychic entities alike. If you rest before this eruption occurs, you may spend one resting die to untangle the knot safely, clearing the danger.
+
+TRIM Curse, 1 Scene
+
+Once per rest, you may snap one of the leylines connected to the local Sin entirely, temporarily severing its power. By calling out one of its Domains, you may negate that Domain and any of its effects (such as afflictions or creatures) until the end of the scene. If performed in a conflict scene, has lasts for one round. You must call out a Domain the Sin actually has; if you claim an incorrect Domain, you expend the Psych Burst for no benefit.
+
+CASTLE Internal Memo – DR. Haley Marsh
+
+WEAVER users display markedly higher rates of ego death
+
+and often quickly shift to speaking in the third person. Theory that planet Earth is alive merits further research
+
+from TEMERITY, though they already have their hands full. Following the events on 08/18/XXXX, WEAVER users
+
+are not to be deployed to volcanic regions unless
+
+WARP
+
+Instant, CAT Range
+
+You can ride the current of the leylines, pulling you along with incredible speed. You may nearly instantly move to any grounded location in CAT Range - this is not teleportation, and requires an unobstructed path to your destination. You may also bring CAT adjacent entities along with you so long as they are willing.

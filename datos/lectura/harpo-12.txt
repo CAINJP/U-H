@@ -1,0 +1,65 @@
+REVULSION
+
+An aura of disgust surrounds you. Push away everyone and everything.
+
+ISOLATE
+
+Until Rest, Curse, Short
+
+Temporarily transfer your psychic antipathy to another target. For the duration of this effect, nullify the effects of the Putrid passive. All other living beings perceive the target as disgusting while within CAT range of them, and will not listen to or willingly assist them while within that range.
+
+This may cause Cultists to waver in their faith, Myrmidons to attack the wrong targets, or humans to start ostracizing another individual. This easily affects the parameter of rolls, such as difficulty and risk.
+
+Whenever the tension increases, roll PSYCHE. On a failure, this effect ends early.
+
+PUTRID
+
+FACT: Users of this blasphemy have a low survival rate, usually dying due to risks or dangers associated with being alone in the field. Body retrieval rate of Revulsion users is extremely low
+
+Passive: Your psychic presence triggers a deep instinctual avoidance response in all humans, exorcists, and supernatural beings around you. When within arm’s reach of you, all other Exorcists may not use Set-Up or Teamwork to assist you. You are immune to effects that would force you to psychically or physically connect with another being.
+
+If half or more of your sin boxes are slashed, supernatural beings may avoid actions or movement that puts them within a short distance of you.
+
+SPEW
+
+Instant, Short, 1/scene
+
+You curdle the mental state of a being who can perceive you. Force a target within range to forcibly eject things from within them that they cannot stomach, either physically or mentally. For mental attributes, they are said aloud in a forced and frantic way, as if vomiting. Select a number of the following equal to your ½ CAT:
+
+- The contents of their stomach.
+
+- A guilty memory or secret.
+
+- Their worst fear and/or what they find the most disgusting.
+
+Gain or grant +1D when you or any ally next acts to take advantage of each answer.
+
+CONTAMINATE
+
+1 Scene, Transmute, Long
+
+You ruin the sanctity of a space for living beings, making it feel agonizingly unclean. Select a CAT+1 area within range. Living beings of your choice no longer feel comfortable in that space, hesitant to touch anything, including the floors or walls. This may hinder the movement of a supernatural being, or prevent humans from wanting to enter certain locations.
+
+Gain or grant +1D when you or an ally next takes advantage of this power. This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+OVERWHELM OVERWHELM
+
+1 Scene, Curse, CAT Range
+
+Assault the senses of a target within range on both a physical and mental level. Pick two of the following: - Sight - Smell - Hearing - Touch - Taste
+
+Until the end of the scene, the target cannot rely on the selected senses, overwhelmed by an influx of adverse sensations. This distorts their senses, but does not remove them entirely.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+REPEL
+
+1 Scene, Charm, Self, 1/scene Imbue yourself with an intolerable field of antipathy for the rest of the scene, which pushes away all exorcists, humans, and sins within up to a CAT area centered on you. An allied exorcist may attempt to grab onto something nearby as you trigger this power. Other Revulsion users, anomalies, and sins born from a deep sense of isolation are immune to this effect.
+
+The force of this push is oppressive, and all beings under the effect of this power find it hard to approach you unless assisted, such as with a car or vehicle, or another source of opposing force. Exorcists, humans, and minor sins(traces) within a ½ CAT area of you find it nearly impossible to approach you, as this force goes from oppressive to unbearable. If the results of this would be risky, unclear, or inflict harm, roll PSYCHE.
+
+Gain or grant +1D to yourself or an ally that can take advantage of this power while it is in effect. This power may easily affect the parameters of rolls, such as difficulty and risk, but also make certain actions hard or impossible as outlined above.
+
+Attempting to focus on or use other powers becomes hard by default while this power is active. This power ends early if you take an injury.
+
+Soundtrack: RRRRafflesia Utsu P – 23 22

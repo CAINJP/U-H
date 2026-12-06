@@ -1,0 +1,67 @@
+81 82
+
+FAVOURS
+
+Despite the iron fist with which the Blackcoat Pillars keep CAIN’s rank and file under their (and ultimately, AUTHORITY’s) thumb, not all CAIN members see this as the way things ought to be.
+
+For some cunning young Exorcists, the Burning of Crows is merely history, a past tense implying that disobedience simply requires some diplomatic finesse to fly.
+
+For some who are old enough to have witnessed the Burning, staff and Exorcists alike, it was a grievous, unwarranted overreach of AUTHORITY that they have not forgotten, nor forgiven.
+
+If you are loathe to be the Blackcoat Pillars’ dog, you may be able to mitigate their scrutiny another way: through Favours.
+
+Favours can substitute Loyalty tokens in any of their uses, but they are also spent when used to contribute to one’s own Loyalty test, as opposed to Loyalty tokens.
+
+As these Favours primarily come from influential individuals or groups within CAIN who are willing to risk their neck to give you some leeway, you must also be careful not to expose your benefactors. If caught, they may be violently reprimanded and your ability to gain Favours from them may collapse.
+
+Sustaining yourself only on Favours rather than licking any boot is the mark of a true punk, but also quite difficult.
+
+FAVOURS
+
+BENEFACTORS
+
+BENEFACTORS
+
+There are three types of benefactors that you can gain Favour from: Jobbers, Partisans and Spies.
+
+• Jobbers will cover for you for with a simple goal in mind: scrip. You pay them, they get someone off your back for a while. It’s a simple trade. These benefactors have the least vision, and are often low ranking Exorcists desperate for a better meal plan and willing to act up a little bit for cash.
+
+• Partisans are people who want CAIN to change, but are constrained by its tyrannical bureaucracy in the light. So, they have to move pieces in shadow. Examples of Partisans include idealistic branch managers or self-assured young Exorcists with a plan. Partisans undermine CAIN’s authority with their activity, but typically do not want to cause the organisation’s downfall.
+
+• Spies, on the other hand, are characterised by the fact that they actively work against CAIN’s interests. They can be individuals from within who have grown to hate the system, or even infiltrants from world governments or investigation agencies. These individuals obscure their true identity even from you, using codenames.
+
+Each of these benefactors has something different that they want from you in exchange for Favours.
+
+• Jobbers want scrip.
+
+• Partisans want you to complete objectives between hunts.
+
+• Spies want you to complete objectives during hunts.
+
+1-3: At least two Exorcists must carry out the Grunge Work activity before your next hunt. The player who rolled this objective gains a Favour.
+
+1-3: During the next hunt, meet an outside agent for an interview in a difficult to reach place designated by the Spy. Gain two Favours.
+
+4-5: During the next hunt, drop off an Occult Item in a difficult to reach place designated by the Spy. Gain two Favours.
+
+6: During the next hunt, find a human designated by the Spy and roll 1d2. 1: execute them, 2: smuggle them into CAIN. Gain two Favours.
+
+4-5: You must successfully carry out the Muster activity before your next hunt. Gain a Favour.
+
+6: At least two Exorcists must successfully carry out the Wiretap activity before your next hunt. They each gain a Favour.
+
+1-3: pay 5 scrip. Gain a Favour.
+
+4-5: pay 6 scrip. Gain a Favour.
+
+6: pay 7 scrip. Gain two Favours.
+
+JOBBER OBJECTIVES
+
+PARTISAN OBJECTIVES
+
+SPY OBJECTIVES
+
+At any point between hunts, you may choose a benefactor and roll on the appropriate table below to gain an objective (and mark slashes on their Heat talisman). There can only be one objective active for each Benefactor, and the player who rolled it must be the one to fulfill it (or part of the fulfilling group if multiple Exorcists are required).
+
+Favours are added to your pool of Loyalty tokens as soon as you complete the objective.

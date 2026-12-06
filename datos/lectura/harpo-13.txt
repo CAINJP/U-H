@@ -1,0 +1,107 @@
+VALENCE
+
+Control the bonds between everything and everyone.
+
+DISSOLVE
+
+Until Rest, Curse, CAT Range
+
+Disintegrate the bonds between anybody temporarily. Select two targets that know each other within CAT range. Other exorcists, binders, humans, sins, and traces are all valid targets, including dead ones.
+
+Until you rest, the two targets forget everything they know and remember about each other, as if they had never met. This temporarily pauses psychic hooks afflicted by sins or traces until they are encountered again, severs someone’s psychic connection to someone else, and makes the target’s faces and voices unfamiliar to one another
+
+After you rest, both target’s memories return to normal and all effects of this power end.
+
+You are a valid target for this power. If you choose yourself as a target, you may not end this effect early.
+
+.
+
+Passive: When you use a power with the Transmute tag, you may take 2 stress to increase the CAT of that power by 1. If you do, gain the Hubris hook.
+
+ADEPT ADEPT
+
+VALENCE TESTING LOG RESULTS VL283
+
+BASE RESULT
+
+GOLD -> LEAD ✔
+
+A:8M:2B:4E:5R:7 -> A:1M:9B:0E:1R:2 ✔
+
+SIN HOST: XxxxX -> XXXXXX
+
+Hubris: When this hook fills up, you gain the Hubris condition. Whenever you use one of your Transmute or Valence powers, it can no longer be dismissed early, and the Admin may:
+
+1. Make it select another valid target within range of you.
+
+2. Select a different Transmute or Valence power you possess on your intended target. (The Admin chooses the effects of the new power).
+
+3. Reduce its CAT to 0.
+
+After the Admin takes this action, remove this condition.
+
+FUSE
+
+1 Scene, Transmute, Short
+
+Bond any surface to another on a molecular and psychic level. Select 2 targets, which can be either objects or beings, which must be in contact with each other when you use this power. Roll PSYCHE when targeting one or more unwilling targets, only consuming a psyche burst on a success.
+
+You fuse the point of contact between the two targets. While fused, nothing can remove the surfaces from one another until the end of the scene. However, this does not render either target indestructible or immune to harm.
+
+Gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+ALCHEMY
+
+1 Scene, Transmute, Touch
+
+Change the composition of anything you can touch. Touch an object that is equal to your CAT size or smaller. You may choose to change one material of that object [The copper in an electronic device, water in a cup, the metal of a car, etc.] and change it into one of the following at the same temperature of the original material:
+
+• Gold • Iron • Water
+
+• Glass • Oxygen • Mercury
+
+• Salt • Aluminum
+
+Then gain the Hubris hook. This power may easily affect the parameters of rolls such as difficulty or risk. You may choose a material not on this list (which the Admin must approve) by slashing the Hubris hook. Based on the rarity or danger of the material you choose, the Admin may either slash your Hubris hook again, slash it twice, or fill it out completely.
+
+CATALYZE
+
+Instant, CAT Range, 1/scene
+
+Psychically remove the space between “now” and “then”, and accelerate the inevitable. You can speed up or begin any “reaction” (chemical, kinetic, emotional) within CAT distance, to various effects. Pick one of the following options and describe your intended course of action, to which your admin determines its final effects:
+
+• Heat: Jump start a potential reaction that normally requires a trigger or long period of time. This can trigger and potentially combust dormant materials such as gunpowder, fuel, or batteries. It may also remove an individual's hesitation, causing someone on the verge of acting or speaking to follow through immediately, bypassing doubt or fear.
+
+• Chain: Accelerate the strength and propagation of an active reaction. Explosions, bullets, and chemical reactions are violently accelerated and may increase in force or effect. Mild acids accelerate into active corrosives. When applied to a living being it amplifies a current state of reaction, turning fear turning into panic, a moment of relief into full relaxation, or a spike of adrenaline into dizzying stress or excitement.
+
+This may easily affect the parameters of rolls, such as difficulty or risk, and may be used alongside the actions of you or your other allies if relevant.
+
+TEMPER
+
+1 Scene, Transmute, Curse
+
+Alter the strength and rigidity of emotions and objects alike. You may choose to target a CAT amount of people within range or an object equal to your CAT size or smaller. Apply one of the following effects:
+
+• Brittle: A being’s current emotion becomes less intense, more prone to change from external influences, and less impact on the decisions of that being. An object becomes extremely brittle; and easier to destroy or break, anything thin with any weight on it may suddenly break or shatter.
+
+• Harden: A being’s current emotion becomes more intense, harder to get rid of or change moods from, and becomes more impactful on the decisions of the target. An object becomes dense and durable, much harder to destroy or break, and can withstand more force than it normally would.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+DISSOLVE OPTIONAL RULE: When used on
+
+two allied exorcists, this may temporarily
+
+reduce the bond* between them to B-rank
+
+while this power is in effect. If they would fully
+
+slash their bond talisman before this power
+
+ends, it ends early.
+
+* Exorcist bonds are a system available through Glory Unto Them, a supplement created by Rowan A. for CAIN.
+
+HUBRIS
+
+Soundtrack: Bourgeois de Ville - Mary Shelley 24 25

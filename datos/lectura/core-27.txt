@@ -1,0 +1,41 @@
+PSYCHE BURST
+
+Using blasphemies builds up residual energy in your internal psychic sea, built of raw and powerful emotion. Without outlets, this energy will overflow and cause your power to grow wild. Fortunately, you are a trained exorcist and can control this power into a form called Psyche Burst.
+
+Using any blasphemy power usually requires a psyche burst. Some can spend multiple for extra benefit.
+
+• You can always spend a psyche burst to add
+
++1 advantage die to any roll (yours or an ally’s) by using your blasphemies in a creative way. You can do this once per roll.
+
+• You always start a hunt with three psyche
+
+bursts
+
+• You can recover them by resting during a hunt
+
+(see pg. 38) or through the uses of abilities.
+
+All exorcists have the following basic blasphemy:
+
+BLAST
+
+Instant, Short
+
+Spend a psyche burst and roll PSYCHE to produce a weaponized form of concentrated psychic energy in melee or short range. The specific look and feel of this basic exorcist skill varies between exorcists. The strength of this blast scales with CAT.
+
+When your exorcist produces a blast, they might:
+
+• Imbue a slash of a blade or a shot with a
+
+ranged weapon with psychic energy
+
+• Shoot an invisible ball of force from their
+
+fingers
+
+• Fire scathing lightning
+
+• Shoot a bead of ghostly, frigid fire
+
+Unlike your mundane service weapons, blast is a supernatural weapon and therefore scales with CAT and doesn’t become hard by default when used against sins.

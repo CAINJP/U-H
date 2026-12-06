@@ -1,0 +1,13 @@
+COIL Instant, Short
+
+Effect: Your limb peels apart its flesh and skin, then lashes at a target in short range like a whip, dealing harm or pulling them some distance. Roll PSYCHE for its effects.
+
+• Gain +1D if you have 3 or fewer sin boxes remaining • Gain +2 CAT if you have sin overflowed this mission.
+
+POLYP Entire Hunt, Charm, Adjacent
+
+Effect: You harmlessly but gruesomely remove and place either or both of your eyes, or your mouth, (or any combination of your eyes and mouth) on a human, exorcist, sin, or flat surface you can touch. For unwilling or unaware targets, roll PSYCHE and only spend a burst and activate this power on success.
+
+You can see and speak normally from your eye and mouth, but they disappear on your face for the duration. You take any stress your eye or mouth would take as a consequence of your actions with them, and they return to your face when you end this power, or after they take harm.
+
+Additionally, any number of times while active, you can take 1 sin to use a blasphemy power from any eye or mouth in CAT+2 range as if you were there, spending a psyche burst as normal. Gain +1D if doing so would grant you an advantage.

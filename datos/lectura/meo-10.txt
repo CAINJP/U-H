@@ -1,0 +1,29 @@
+AUTHOR
+
+The pen is mightier than the sword. Your scripture is as law.
+
+Passive: Any words which you physically inscribe are impossible to erase by mundane means, only removable by destroying the medium which they are written upon. Certain words carry special weight, and function as Power Words. The rules for Power Words are in the bottom left of this sheet.
+
+CALLIGRAPHY
+
+STORYTELLER
+
+AUTHOR USERS RESTRICTED FROM SENSITIVE DOCUMENT STORAGE AREAS – CASTLE REF 128
+
+Whenever you write one of your Power Words, you may expend a Psych Burst to enchant it with psychic essence - this counts as a Summon. When you do so, choose whether it triggers from being Touched (which does not require skin contact) or Read (which does not require the word to be read aloud). These effects originate directly from the word itself. You cannot trigger your own Power Words, but are susceptible to their effects. Power Words can easily affect the difficulty and risk of rolls unless otherwise stated. The psychic charge dissipate upon resting if not triggered, and can only trigger once unless stated. All Authors begin with the word Push;
+
+• Touch: Launches the victim CAT distance away. • Read: Pushes everything in CAT area away with light force.
+
+Once per rest, you may speak a Power Word to enact its Read effect. Doing so adds a +2 to its CAT, but all communication becomes hard until the end of the scene. Additionally, gain the following Power Word.
+
+BLEED • Touch: Inflicts a deep gash to the area it touches. Requires a PSYCHE roll and refunds Psych Burst on failure. • Read: All entities in CAT area begin bleeding superficially from their eyes, nails, and mouths.
+
+STORYTELLER Once per rest, you may speak a Power Word to enact its Read effect. Doing so adds a +2 to its CAT, but all communication becomes hard until the end of the scene. Additionally, gain the following Power Word.
+
+LIE • Touch: Any humans the victim speaks to for the next hour will inherently disbelieve anything the victim says. • Read: All humans in CAT area become immediately trusting of you and your group. Does not work on anyone who is actively hostile towards you, and expires at the end of the scene.
+
+DEUS EX MACHINA
+
+Calligraphy now applies to words you type or write digitally, and you may additionally create Power Words through digital means. Only the original Power Word which you wrote contains power - screenshots or emails do not preserve the effect. Additionally, gain the following Power Word.
+
+TRUTH • Touch: The victim becomes unable to lie for CAT minutes. • Read: All humans in CAT area are able to see supernatural entities and abilities for exactly one minute.

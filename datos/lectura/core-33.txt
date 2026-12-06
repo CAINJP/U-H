@@ -1,0 +1,91 @@
+Whenever you would slash a hook a 3rd time and fill it up, the Admin may ‘cash it in’ at any time to erase it and apply its consequences, which are always worse than they would be up front.
+
+When you create a hook, write it as its consequences, for example:
+
+• an exorcist is fighting a sin, and takes a nasty
+
+hit. The Admin decides to give them a hook instead of filling up their stress, giving them a ‘festering wound’ hook.
+
+• an exorcist decides to steal a key from a hotel
+
+owner, but rolls badly on the risk die. Rather than apply consequences right away, the Admin writes ‘wanted by police’ as a hook.
+
+• an exorcist decides to push themselves while
+
+performing a seance. The Admin writes ‘pass out from exhaustion’ as a hook.
+
+Additionally:
+
+• a character’s own abilities can also give them
+
+hooks
+
+• hooks always inflict more severe
+
+consequences than the alternative (more stress, afflictions, permanent character changes, etc)
+
+To deal with hooks, abide by the following rules:
+
+• hooks reset after each mission, so a
+
+character should start a mission with no hooks
+
+• when an exorcist rests during a hunt, they can
+
+remove slashes on a hook (see pg. 38)
+
+Bargaining
+
+Characters are always free to suggest hooks to the Admin as consequences for their own or another’s actions. They are even able to suggest hooks as a payment or tradeoff for the following:
+
+• +1D advantage
+
+• make an action less hard or risky
+
+• use a free psyche burst as part of the action
+
+• Slash a talisman an extra time
+
+They can only try for these bargains when they or one of their allies is taking action, and it’s up to the Admin whether to take them or not, and whether to modify the consequences or severity of the hook. Either way, the terms of the bargain must be clear before rolling.
+
+Kit
+
+Exorcists are equipped with a standard issue CAIN-issued kit to bring on a mission. You deploy with 5 kit points, which represent your capacity and inventory of items. This is an abstract and you don’t have to decide what you are bringing with you when you embark on a mission - you can pull something out from your listed kit items when it’s needed, as long as you have points left.
+
+You can spend the listed number of points to pull out any of the following choices, at any time (each choice gives you all items listed).
+
+• 0: Standard issue uniform, collar, shoes, button
+
+pin.
+
+• 1: Notebook and pen.
+
+• 1: Matchbook (20 matches). Clean
+
+handkerchief.
+
+• 2: Your service weapons: A CAT 0 firearm,
+
+ammunition, and melee weapon. This can be upgraded (see pg. 84)
+
+That’s all you get. However, you can expand what is available to you in your kit by spending scrip, which you get from completing missions. Scrip must be spent between missions, and you can see a list of items on pg. 78. These items are always available for you. Many of them are useful during a mission. Many of them are not.
+
+Picking up items
+
+You can pick up anything you can find during a mission and use it with no issues (mark KP as usual). However, you cannot keep it between missions.
+
+MOVING ON
+
+You can skip ahead and make an
+
+exorcist right now, starting on pg.
+
+44. However, it might be worth first
+
+reading through the hunt rules in the
+
+following section so that you can
+
+have more context for your choices.
+
+The decision is up to you.

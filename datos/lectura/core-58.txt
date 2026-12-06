@@ -1,0 +1,49 @@
+FLUX
+
+Manipulate the direction and flow of time itself.
+
+REVERSAL
+
+Instant, Adjacent
+
+By touching an object up to CAT size, you can reverse its passage through time for the last hour.
+
+• This could physically move the object, revert
+
+damage on an object, etc.
+
+• It can still affect the physical world, so anything
+
+in a reversing object’s way would get hit, and anything placed on it will move with it.
+
+• If it would cause damage or impact, roll
+
+PSYCHE for it
+
+• It cannot reverse life on non-living matter, such
+
+as corpses, but can temporarily move them and revert damage as if they were alive.
+
+You can stop this effect by willing it, but to resume it requires using this power again.
+
+Many of your powers give you this hook. When the hook resolves, roll 1d6:
+
+1. Permanently add to your agenda ‘Prove that you are the real you.” If you gain this result again, you immediately suffer sin overflow.
+
+2. Mysterious injuries open up. You take an injury, which could kill you.
+
+3. You disappear until rest. You return if there’s a conflict scene (and right away if one is ongoing). You have no memory of where you were. When you return, you take 2 stress.
+
+4. You find you are wearing someone else’s clothes. Erase your entire kit this mission, but regain any spent kit points.
+
+5. Your body is different. For the remainder of this mission, pick a skill you have 1 or more dice in. It now rolls 0d. After the mission, you have time to train and get used to this, reverting this effect, though keeping any physical changes.
+
+6. Your face looks a little different. The changes are permanent.
+
+Fact: This power is relatively new and, as it stands, is barely understood. Fortunately temporal events are tightly regulated by TEMERITY through a captive Sin called the Spindle.
+
+Passive: For one rest per hunt, anyone in your group may re-roll all their resting dice, taking the second result as final. This may cause them déjà vu. Please reassure them.
+
+STEAL TIME
+
+TEMPORAL INSTABILITY

@@ -1,0 +1,89 @@
+SOMNIA
+
+Make your dreams reality. Turn reality into nothing but a dream.
+
+SURREAL
+
+1 Scene, Transmute, CAT Area
+
+You dramatically change the landscape in a CAT area around you into visions of your dreams. The features and landscape within that area change into one of the following of your choice:
+
+• Bliss: Hard surfaces become soft and fluffy to the touch, lights shine brighter, and supernatural beings may appear less threatening than usual.
+
+• Terror: Objects of your choice become angular, solid, and sharp, the sky and area darken, and supernatural beings may appear more threatening than usual.
+
+• Incongruence: Hanging objects begin to droop, lights flicker, and visible features of buildings or landscapes warp slightly.
+
+At any point during the scene, spend 1 additional psyche burst to make these changes last until rest. These changes do not affect the abilities and statistics of Sins, traces, or other enemies.
+
+This may easily affect the parameters of rolls, such as difficulty and risk. If the mood selected matches one of the dreams on your list, additionally gain or grant +1D to the next roll that takes advantage of this happening.
+
+HAZE
+
+1 Scene, Charm, Self
+
+Temporarily alter the state of tangibility for yourself and things you are wearing or carrying. For the duration of the scene, you are still visible as normal, but you cannot be harmed or touched through physical means. Objects and beings in motion move through you with ease, but you treat inanimate obects and surfaces normally, unable to move through them, like the floor or walls.
+
+While in this state, you may additionally touch an object or structure that is equal to your CAT size or smaller, and cause it to share the same traits as you do, becoming intangible but not invisible.
+
+Gain or grant +1D to the next roll that takes advantage of this power.
+
+If you take stress from supernatural phenomena, you may choose to discard a dream on your Dream list to keep this effect active, otherwise this effect ends early.
+
+1 Scene, Summon, Short
+
+Select a dream from your Dream list. You bring forth any number of intangible objects or living beings with a combined size of your CAT+1 from that dream into reality. You control their movements and actions, although they cannot inflict harm on anything or anyone due to being intangible.
+
+If they move out of long range, they disappear, and they cannot intelligently vocalize, only making garbled sounds when attempting to do so. This power may easily affect the parameters of rolls, such difficulty or risk.
+
+Spend 1 additional psyche burst to manifest these constructs into the waking world, and extend the duration to Until Rest. They become physically tangible even to those without Grace, and may interact with the world around them. They have a combined 2+CAT talisman for their durability, which can take damage and be slashed like an execution talisman by opponents. Roll PSYCHE for creative uses of this power.
+
+LULL
+
+Curse, CAT Area, 1/rest
+
+You adjust the levels of waking for all beings of choice within a CAT area centered on yourself. Pick 1 of the following effects, which last for the duration: • Sleep: Targets become lethargic, sluggish, and tired. Beings on the brink of death, humans, and weakened traces will fall asleep. You may force any being who falls asleep this way to experience one of the dreams on your Dream list while they are asleep.
+
+• Wake: Beings of your choice become active and energetic, unable to rest. Creatures who are drowsy or fatigued are instantly awakened, and will find it impossible to sleep.
+
+This may easily affect the parameters of rolls, such as difficulty or risk.
+
+DAYDREAM
+
+Instant, 1/rest
+
+You blink rapidly and phase a portion of reality into your subconsciousness as if it was never real in the first place. Select any number of objects you can see at once, whose combined size is equal to or lower than your CAT. Alternatively, you may also select a single mundane human you can see.
+
+As you blink, your selected target(s) disappear from reality. This is not immediately questioned by mundane individuals in the same scene, although the absence of any important missing person or objects may be questioned later.
+
+The last 66 seconds are added to your Dream list. Once this dream is removed from the list, any objects or individuals are returned to reality in the same location they were taken. This dream removes itself from your Dream List when you next take a rest or at the end of the mission.
+
+Gain or grant +1D to the next roll that takes advantage of this power.
+
+Passive: You are immune to psychic phenomena
+
+while you are asleep, and while resting if you
+
+choose to sleep. At the start of each mission or
+
+after you sleep during a rest, you may describe a
+
+single dream up to 66 seconds in length, and add
+
+it to your Dream list. This list can store up to
+
+½ CAT number of dreams, and if gaining a new
+
+dream would exceed this limit, you must remove
+
+a previous one. Some of your powers interact
+
+with this list.
+
+HYPNOS
+
+WARNING: ATTEMPTS TO KEEP SOMNIA USERS AWAKE FOR LONGER THAN 36 HOURS WILL RESULT IN XXXXXX AND PERSONNEL LOSS
+
+MANIFEST
+
+Soundtrack: Hole Dwelling - Kikuo 34 35

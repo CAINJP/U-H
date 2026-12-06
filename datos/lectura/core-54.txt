@@ -1,0 +1,37 @@
+TENSION
+
+Project a spot psychic field of incredible density and durability. This often takes the form of a metallic shimmering surface, visible only to the psychically sensitive.
+
+STASIS
+
+1 scene, Curse, Short
+
+With a gesture, you can lock yourself or a CAT sized group of humans or exorcists in a tension cage that covers them like a second skin, paralyzing them. If a human is hostile or unwilling, roll PSYCHE, and only spend the burst on success.
+
+Once trapped, your target is locked in, unable to move or act for the scene, and is immune to all harm and effects from the outside. The effect only ends once the scene passes and you cannot end it earlier. They can be moved around like a (very stiff) object and are fully sensate while inside, though they can see as though looking through a thick pane of glass and don’t need to breathe.
+
+AEGIS
+
+Instant, Short
+
+When you or a visible ally in short range of you would mark stress from external harm, you can intervene by answering the following questions:
+
+• Can you reach your target in time?
+
+• Is there any part of the environment you can
+
+use to shield your target?
+
+• Is your heart in this?
+
+You create a flash tension field of incredible strength, blocking damage. For each ‘yes’ answer, roll 1d6. For every 2+ rolled reduce stress suffered by 1, and for every 6 rolled reduce it by 2. This could reduce stress suffered to 0.
+
+After using this power, lose its use until you rest.
+
+IRON SOUL
+
+Passive: When you would fill up your execution talisman, you may roll 1d6. On a 4+, go to 1 stress under maximum instead and ignore any excess, then lose the use of
+
+this passive until you rest.
+
+Fact: Tension users are highly likely to experience ‘locked in’ syndrome episodes at least semi-regularly until they are able to master their powers. See field manual.

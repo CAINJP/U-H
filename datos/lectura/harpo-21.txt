@@ -1,0 +1,65 @@
+WAVE
+
+Control the ebb and flow of the psychic sea itself.
+
+Passive: You have an overflowing reservoir of psychic energy. You raise your psyche burst max by +1. Your psychic signature is easily detectable within ½ CAT distance to other supernatural beings, drifters, traces, and other exorcists.* You can suppress your psychic signature for a scene by taking 2 non-lethal stress when the scene begins.
+
+WELLSPRING
+
+PRESSURE
+
+1 Scene, Transmute, Short
+
+Create a zone of overwhelming force by condensing psychic energy on a point you can see within range. The area of this pressure reaches up to a ½ CAT area, but the intensity of the force increases alongside the pressure of the current hunt. The magnitude of this power always has a CAT magnitude equal to ½ PRESSURE + 3, as shown below:
+
+Pressure: (1-2): Massive. Can impede the movement of anyone caught within the zone as it pushes down on them.
+
+(3-4): Destructive. Can crush large objects such as cars or vehicles, and lethally injure humans or damage sins.
+
+(5+): Overwhelming. Uncontrollably destructive. Leaves craters in the ground where used and flattens mundane humans.
+
+If use of this power would be risky, unclear, or inflict harm, roll PSYCHE to determine its effects. Gain or grant +1D to the next ally that takes advantage of this happening. DRAIN
+
+1 Scene, Transmute, CAT Area, 1/hunt
+
+Generate a massive sinkhole in the psychic sea centered on you. Every drifter, trace or sin within a CAT area temporarily dissipates as they slide into the subconscious layer of the psychic gestalt. Beings with psychic abilities caught in the area, including you and your allies, are drained of their grace. Any action that would expend a psyche burst or roll with PSYCHE is hard by default until the end of the scene. Enemies that rely on psychic abilities may find it hard to generate meaningful damage or effects through them, but can still use mundane capabilities or weaponry as normal.
+
+When this power ends, any supernatural being removed by this ability quickly remanifests, and may be additionally aggressive or hostile to the user of this power. Then regain 1 psyche burst for every burst spent on this power after the first. This power may easily change the parameters of rolls, such as difficulty or risk.
+
+BREACH
+
+Instant, Charm, Self Part the waves of the psychic sea that others find it hard to move through. This power can be used as a part of another action you or an ally take. You can freely move through and ignore the effects or stress from any of the following phenomena for exactly 33 seconds:
+
+- Environmental psychic effects such as an ogre’s miasma, lord’s domain, etc.
+
+- Lingering psychic effects in the air, or psychically induced weather etc.
+
+- An ally’s psychic power that has an area of effect.
+
+You can choose to spend an additional burst to instead breach through normally impenetrable psychic obstacles, such as tension fields or other barriers.
+
+Gain or grant +1D to the next ally that takes advantage of this happening. This may easily affect the parameters of rolls, such as difficulty or risk. PATTERN
+
+Instant, 1/rest
+
+You may only use this power during a resting scene. The phenomena of grace follows a subtle order which you can perceive in greater detail than most.
+
+Roll PSYCHE, and ask the admin one of the following questions, plus one more per success, about the sin’s next action or tension move it is planning on taking once the pressure rises:
+
+• Who or what will be targeted? • What will happen? • Will the sin be there when this happens? • Will a supernatural entity other than the sin be there when this happens?
+
+Actions taken by the exorcists to avoid or impede the actions of the sin may break the pattern and render answers unreliable. Gain or grant +1D when you or any ally next acts to take advantage of each answer.
+
+LIGHTHOUSE
+
+Instant, CAT+1 Range, 1/scene
+
+You burn the grace inside of your body to produce a distinct and highly visible flash of psychic energy, visible only to the graced. Anywhere within a few seconds to a couple minutes, a drifter enters the scene attracted to this light (the rules for this are at the end of this section). It may initially be distracted or entranced by your psychic signature, and not be immediately hostile to you for a few moments before taking its usual course of action.
+
+This may also be used to create a signal of psychic energy detectable by your allies who can see in your general direction, as the flash reaches up to a CAT+1 distance away.
+
+Gain or grant +1D to the next action roll that takes advantage of this happening. This power may easily affect the parameters of rolls, such as difficulty or risk.
+
+Fun Fact: In recent years, Wave users previously located in XxxXx, Bermuda for containment have been distributed for active service in global CASTLE divisions.
+
+* EXERCISE EXTREME CAUTION: Drifters or certain sins may be attracted to your grace, and approach you if they detect it. Additional rules for this found at the end of this section. Soundtrack: Buddy, Ryo kensuke ushio – 40 41

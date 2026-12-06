@@ -1,0 +1,75 @@
+93 94
+
+Fatal Decrees
+
+DEATH OF A PILLAR
+
+When a Pillar is personally defeated by Exorcists during a Death Squad incursion, AUTHORITY itself assesses their loyalty to have been compromised by psychic contamination, and decides that they are no longer fit to function as top level agents of CAIN.
+
+To go brazenly against protocol and attempt to destroy valuable CAT5 CAIN assets without clearance from AUTHORITY is to sign your own death warrant.
+
+As such, a Fatal Decree is issued: the Pillar is designated as a Hunt target and the player Exorcists are assigned to carry out their execution immediately.
+
+PLAN AND PRACTICE
+
+When embarking on a Fatal Decree, you are effectively fulfilling the role that a Death Squad may have fulfilled for you - with the exception that this attack is sanctioned by AUTHORITY itself.
+
+In theory, the Pillar will be deployed to a false mission area by their administrative contacts; an environment far from civilian sites, where it will be easy to catch them alone and hunt them down.
+
+Unfortunately for you and CAIN, this goes according to plan in none of the Fatal Decree scenarios in this book.
+
+CRISIS ACTION
+
+The Fatal Decree scenarios occur when the previously mentioned trap has already failed. The Pillar has caught on and fled, or has set themselves up to oppose you, knowing of your approach.
+
+As soon as you embark on this hunt - in some cases without the chance for any preparation - you’ll be faced with a Sin with unique Domains and unexpected tricks.
+
+The foes you’ll look in the eye in these battles will be unlike what you normally face as an exorcist. They will reflect your future fate if you are ever too disloyal. And they will try to break that fate and slit your throat with its shards.
+
+EMERGENCY TIMING
+
+As the Fatal Decre Hunts are defined by something (or a lot) not having gone as planned, the Pressure talisman for these hunts is shorter.
+
+A Fatal Decree’s Pressure talisman can only take three slashes before the situation spirals out of control.
+
+That means Exorcists will have to choose very carefully what actions they take during the hunt.
+
+Trauma questions
+
+As a Fatal Decree isn’t centred around investigation during the mission itself, it’s expected that players try to use their knowledge about the Pillar from prior in the campaign to answer the Sin’s Trauma Questions.
+
+In addition, just before the FD, player Exorcists can carry out a Fatal Inquiry, a special downtime internal investigation into their briefing documents and the records of CAIN to learn what they can about the Pillar.
+
+REMAINING LOYALTY
+
+If players start a Fatal Decree while still having Loyalty tokens for that Pillar which they didn’t use during the Fatal Inquiry, they may use them as “mini”-Trauma Question answers, representing their familiarity with the Pillar’s abilities, temperament and history.
+
+During a Fatal Decree, players may spend Loyalty tokens of the appropriate Pillar to either negate a single stress dealt by one of the Sin’s attacks or abilities, or they may convert them into pathos.
+
+PERFECT SINS
+
+All the Sins you’ll face on Fatal Decree Hunts are Perfect Sins as described in Games for Freaks #3. This means that they have a number of extra abilities compared to normal Sins.
+
+The Fatal Decree Sins, however, alter these abilities slightly, as follows:
+
+• FD Hunt Sins only have three “Perfect” abilities.
+
+• These Perfect abilities may be sourced from different Perfect Sin types.
+
+• If a Sin has a Perfect ability relating to its Severe Attack that references another Attack that its type has (e.g. an ability referencing Judgement on a HOUND Sin), that means this Sin can use either Severe Attack when it has the opportunity. This does not give it more uses of its Severe attack (it must choose which one to use).
+
+• Instead of gaining the special Complications related to Perfect Sins at the start of combat and at 50% talisman, the Sin starts with a number of these Complications active determined by how far Pressure has increased.
+
+• Other Perfect Sin rules (longer Execution talisman for traces and for itself) remain in effect as normal.
+
+Code ACTIVITY TYPE
+
+FI
+
+FATAL INQUIRY
+
+Use CAIN’s vast records to gather information about your target. All Exorcists who participate may roll Investigation, Surveillance, Covert, Interfacing or Authority to gather a joint pool of successes.
+
+Then, participating Exorcists may pick any number of Favours or Loyalty tokens (for the target Pillar of the Fatal Decree) they have, and add those to the pool of successes as well.
+
+The final number of successes is used to check what information the Exorcists find out, using the investigation page of the Fatal Decree. FATAL DECREES

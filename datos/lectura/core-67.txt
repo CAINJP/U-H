@@ -1,0 +1,51 @@
+SHIVER
+
+1 scene, Charm, Self
+
+When you are looking for a human, sin, exorcist, location, or object, you can declare ‘I feel a shiver’. You send a psychic pulse out to CAT range in a radius around you, which remains active for this scene. While your target is close enough to be in range, you feel a strong sense of cold and discomfort. You can home in on this feeling easily. It’s never hard to track your target while this power is active. If your target is in short range of you, you also gain +1D on any rolls to track or locate them.
+
+PRECOGNITION
+
+Instant, Self
+
+When the Admin is describing a scene or you are about to take a course of action, you can ‘flash back’. Make an action roll or play a scene out in the past, where you had a vision of the present moment. This cannot completely alter the established facts of the present (you can’t have knocked someone out in the past if you just finished having a conversation with them in the present, for example), but could change the situation or alter present details, or it could set up yourself or any ally. For example you could have made preparations for the current moment (locked or unlocked a door, stowed some gear, made a phone call, etc). If you use this power for gear, mark KP for it as normal.
+
+If the situation is complicated, also take 1 nonlethal stress. If it’s convoluted or far fetched, take 3 nonlethal stress.
+
+DISSECT
+
+Instant, CAT range
+
+Examine a human or exorcist you can see in CAT range, roll PSYCHE, and ask your shadow one of the following questions, plus one more per success. They answer truthfully, but can use a maximum of three words to answer each.
+
+• Is this person lying?
+
+• What is the main emotion this person is
+
+feeling?
+
+• Where has this person just come from?
+
+• Where are they planning to go next?
+
+Gain or grant +1D when you or any ally next acts to take advantage of each answer.
+
+OMNIPRESENCE
+
+Instant, CAT+2 range
+
+When an ally is in a scene, and you are not present in that scene, and your ally is in CAT+2 range, you can use this power to walk in on the scene, having already predicted that this course of events would happen. Roll PSYCHE, and choose one of the following per success:
+
+• nobody is following you
+
+• you are hidden
+
+• you are able to enter your ally’s location
+
+without distraction or harm
+
+• you have a useful tool or object on you for
+
+the present situation (a key, a weapon, a wrench, etc)
+
+After using this power, lose its use until you rest.

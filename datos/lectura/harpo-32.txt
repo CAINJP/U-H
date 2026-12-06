@@ -1,0 +1,55 @@
+Conquest
+
+Take control. It’s what your kind does.
+
+Tame
+
+1 Scene, Curse, Short
+
+You may select any number of traces whose combined execution talisman is less than or equal to your CAT+1, a drifter whose CAT (determined by the admin) is lower than or equal to yours, or any number of mundane animals within range. They now treat you as if you were an ally or friend, and may follow or listen to simple commands. This control breaks if you or an ally directly harm the tamed creature(s).
+
+This may easily affect the parameters of rolls, such as difficulty and risk. Passive: During a mission, small objects you have ownership over or things you are holding in your hand cannot be taken away from you by any means.
+
+White Horse
+
+Anchor
+
+1 Scene, Transmute, Short
+
+Create a zone of overwhelming pressure equal to CAT area centered on a point within range. Within this area, your willpower manifests as a great weight within the air, pushing down on living beings within it:
+
+- Targets of your choice find it difficult to move freely in the area.
+
+- No one, including yourself, can leave the area without immediately taking 1d3+1 stress, or 1+½ CAT slashes as a cost.
+
+Gain or grant +1D to the next roll that takes advantage of this power. This effect ends early if you use another blasphemy power.
+
+Command
+
+1 Scene, Curse, Long
+
+Issue a command to a CAT sized group of humans or a single supernatural being. Your target(s) must be able to hear you. If this being has a higher CAT than you, take 1d3+1 stress for each category of difference. Choose one of the following commands:
+
+Freeze: They stop what they are doing completely, and become unable to move for a few moments, until moved or harmed by another living being. Drop: They abruptly drop everything they are holding. Approach: They approach you as quickly as possible. Flee: They attempt to escape from you as quickly as possible.
+
+Gain or grant +1D to the next action that takes advantage of this power. This may easily affect the parameters of rolls, such as difficulty and risk.
+
+Pestilence
+
+Curse, CAT+2 area, 1/hunt
+
+Control the duplication of harmful pathogens on the surface of the target’s skin, giving them a severe disease which rapidly spreads to all mundane humans within a CAT+2 area by the end of the scene. When the scene transpires, the diseases granted are considered mundane. While sickened these humans may grow weak, desperate, or potentially die if not treated within an appropriate time frame.
+
+Gain or grant +1D to the next action that takes advantage of this power. This may easily affect the parameters of rolls, such as difficulty and risk.
+
+Fact: Conquest appears to be an archaic version of the Bind blasphemy, predating the act of binding itself with something much older and unknown.
+
+Territory
+
+1 Scene, CAT+1 Area, 1/rest
+
+Designate an area equal to your CAT+1 centered on yourself as your “territory” for the rest of the scene. Supernatural creatures instinctively know that this area “belongs” to you for the duration. Mundane humans may instinctively act in deference to you, or intuitively believe you possess ownership of buildings or structures within this area, unless they outright know otherwise.
+
+Gain or grant +1D to the next roll that takes advantage of this power. This may easily affect the parameters of rolls, such as difficulty and risk.
+
+Soundtrack: Leila - Daevar 62 63

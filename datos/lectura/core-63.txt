@@ -1,0 +1,59 @@
+BLOOM
+
+1 scene, Summon, Short
+
+By splitting space in creative ways, you create a number of controllable duplicates of any of your limbs or hands equal to CAT+1 on any surfaces in short range from you, emerging from a tear in space. They are stuck in place and cannot move. Gain or grant +1D when you or any ally next acts to take advantage of this power:
+
+• You can control them like your normal limbs,
+
+making action rolls through them and you have normal sensation with them.
+
+• They can be placed on any surface, including
+
+moving surfaces or living beings.
+
+• You take any stress they would take from your
+
+actions made through them.
+
+TRANSMISSION
+
+Instant, CAT+2 range
+
+Instantly move to any other area in CAT+2 range. However, the Admin asks you the following questions and rolls 1d6 per ‘no’ answer.
+
+• Are you familiar with your destination?
+
+• Can you see where you are going?
+
+• Are you calm and concentrated?
+
+On at least one ‘1’, you end up in a different location nearby your destination, but the Admin chooses where. On a double 1, you end up somewhere else briefly before arriving at your final destination. Not only are you off target, but you also take 2d3 stress.
+
+MAZE
+
+Entire Hunt, Transmute, Adjacent, CAT area
+
+You rearrange an area equal to CAT around you, causing the rearrangement of human built structures in the area. Gain or grant +1D when you or any ally next acts to take advantage of this power. You may:
+
+• create or remove doors and windows, or change
+
+the existing arrangement of doors and windows
+
+• add corridors, or rearrange the floor plan of
+
+rooms
+
+• change the direction of gravity inside of a room.
+
+For example, you could make a wall the ‘floor’
+
+• make a room larger or smaller
+
+• arrange or remove the furniture inside a room any
+
+way you like
+
+You cannot remove rooms entirely, make any room smaller than a closet or larger than a ballroom, or add anything that does not already exist in a building other than corridors. This could cause a structure to be bigger on the inside than outside.
+
+For each choice, the Admin rolls 1d6. If they roll at least one ‘1’ the Admin gains one use of this power against you at your current CAT and can activate it any time they like.

@@ -1,0 +1,17 @@
+4c. Rest
+
+Exorcists that rest are recovering and letting time pass.
+
+The exorcists must decide to rest as a group. If they do, pressure always increases by 1.
+
+Each exorcist rolls 2d3, then takes each die and assigns it to an item from the following list. They are able to make the same choice twice.
+
+• Regain that many psyche bursts
+
+• Erase stress equal to the d3
+
+• Erase slashes on a hook equal to the d3
+
+Resting also ends the effects of some powers and abilities, or resets others.
+
+C CASTLE

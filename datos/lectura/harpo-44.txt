@@ -1,0 +1,83 @@
+86 87
+
+Tools of The Trade
+
+The term Wretched Hosts refers to a broad category of identification for binders who have found themselves entwined with sins in a way that CAIN identifies as taboo. Some identify Wretched Hosts as previous form II sins whose host has regained control, while others identify them as binders who have affixed sins to their bodies. Binders who possess a Bound Weapon can sometimes fall under this category, and encountering one unaffiliated with CAIN can be lethal to an unprepared exorcist squad. Binders who fuse with their Bound Weapon face the same fate as Exorcists that Imago while wielding a Bound Weapon, and may suffer the curse of an Unsevered Bond.
+
+WRETCHED HOSTS AND BINDERS
+
+GLUTTONS INNUMERABLE
+
+MASS R 0:
+
+GESTATION: Gain the bolded agenda
+
+item: take more than you need.
+
+Once per scene when you fulfill this
+
+agenda by taking weapons, ammunition,
+
+explosives, or another dangerous item, this
+
+weapon may absorb that item into itself.
+
+This adds +1D to a temporary dice pool
+
+known as your “pot” (max +3D)
+
+While attacking with this weapon you may
+
+choose to cash in every dice in your pot as
+
+bonus die, but take 2 irreducible sin for
+
+each unsuccessful result on the final roll.
+
+This weapon returns to normal at the end
+
+of the mission
+
+BLACK VEIN DETESTATION
+
+REQUIEM R:0
+
+Merciless Justicar R:0
+
+GESTATION: Gain the bolded agenda item: punish wickedness.
+
+This weapon gains +1 CAT and +1D on attacks made with this weapon to the sin during the execution scene. If you or your group would ever spare a host, take 6d6 irreducible sin.
+
+Renegade
+
+Exorcist: CAT 0-6, depending on strength.
+
+Execution Talisman: 2+CAT (Amateur), 5+CAT (Skilled), 8+CAT (Expert).
+
+A binder that has created and wields a Bound Weapon. Possesses all the capabilities a regular binder would and more. Expresses a degree of lethality far beyond what is expected for an untrained exorcist.
+
+• Possess the same capabilities as a binder (page 153 in CAIN core book), and inherits their special reactions, Psy Clash(1) and Fuse(1-2). This binder’s CAT is treated as +1 when rolling for a Psy Clash if the target exorcist is not wielding a bound weapon.
+
+Reactions: Inflict stress. Attacks with: Supernatural weaponry (short or far range), homing ammunition, hyper-sharp blades, oppressive strikes (1): 5 stress, (2+): 3 stress.
+
+Or: create a complication or threat: Cut down a whole building, bludgeon an exorcist, strike your sinseed, fire excessive ammunition, aim to kill in a single strike. Reveal a hidden attribute or ability of their weapon.
+
+Wretched Host (Variant)
+
+Exorcist/Sin: CAT 0-6, depending on strength.
+
+Execution Talisman: 3+CAT (Amateur), 6+CAT (Skilled), 9+CAT (Expert)
+
+A binder who has become one with a Gestated Bound Weapon, bordering on the line between exorcist and sin. Their weapon possesses a mind of it’s own and resembles a bound sin. High profile targets for execution and should not be allowed to live under any circumstances.
+
+• Possess the same capabilities as a Renegade (as seen above) and shares all abilities, reactions, and complications on that stat block, but possesses an additional unique reaction.
+
+Special Reactions:
+
+Or: Complication (1-2): Symbiosis: Can use once per scene. The Wretched Host stops issuing commands to their Bound Weapon and allows it to think on its own, making their behavior and attacks wildly unpredictable. Set a complication talisman of 2+CAT. While this complication is active the Wretched Host rolls twice on the risk die and always selects the lower result. Successful actions that would specifically target or disrupt the Bound Weapon may inflict +1 slash on this complication talisman.
+
+GESTATION: Gain the bolded agenda item: kill needlessly.
+
+When you fulfill this agenda item for the first time in a mission, gain the Centipede Bite Hook. 1/rest when you would fulfill it again you may remove a slash on it.
+
+While you have the Centipede Bite Hook, all of your actions to inflict harm or violence on another being gain +1D. You may gain an additional +1D on any action to inflict harm or violence by slashing this hook once or triggering the centipede bite affliction as if pressure has increased while you have it.

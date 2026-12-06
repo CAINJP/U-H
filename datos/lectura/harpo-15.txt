@@ -1,0 +1,91 @@
+WITNESS
+
+Bear witness to everything. Even the things not meant to be seen.
+
+GLARE
+
+Instant, Short, 1/scene
+
+You create a flash of blinding light at any point within range. This is disorienting to living beings that rely on sight within a CAT range of the light. Roll PSYCHE for creative uses of this power, and gain or grant +1D to you or an ally that next takes advantage of this power.
+
+Additionally, the location that you used this power in can be freely recalled through your passive until rest without slashing the Cognito hook.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+Passive: Your memories cannot be erased or manipulated by effects or powers outside of your own. At any point, you may choose to “recall” a previous location or space you were in by gaining the Cognito Hook. You may investigate or ask the Admin for specific details of that scene (at the moment you were last present) as if you were physically there. Some of your powers interact with the Cognito Hook.
+
+XANTHOUS
+
+REDACT
+
+Until Rest, Transmute, CAT+1 Range
+
+Temporarily remove one piece of information from the minds of everything and everyone within range. You may redact:
+
+• A name.
+
+• A location.
+
+• A certain individual’s action.
+
+• A death.
+
+• Any other simple piece of information that can be mentioned in one sentence, at the approval of your Admin.
+
+Beings under the effect of this power have this information seamlessly blocked in their mind, unable to recall or identify the piece of missing information. Then gain the Cognito hook. Gain or grant +1D to you or an ally that next takes advantage of this power. This may easily affect the parameters of rolls, such as difficulty or risk.
+
+This effect ends early if you take an injury. This may temporarily render the answer to trauma question unusable for the duration.
+
+YELLOW is most
+
+likely the first
+
+color that the
+
+human eye
+
+perceives after
+
+birth.
+
+CHANT
+
+1 Scene, Curse, CAT Area, 1/scene
+
+You begin to mumble and whisper a stream of unnerving knowledge in subtle tone, audible within up to a CAT area around you, which only sins and the subconscious of the human mind can perceive. The feeling this invokes is similar to the anxiety one experiences when someone knows something about them that they shouldn’t. Attempting to speak coherently or being silenced in any way ends this power early.
+
+This cannot inflict harm, but is disorienting and severely distracting, interrupting the stream of coherent thought of anyone affected. Roll PSYCHE for creative uses of this power, gaining +1D for each slash on your Cognito hook for the first time you roll. Alternatively you may gain +1D for each trauma question you’ve successfully leveraged against the sin if making a PSYCHE roll involving or targeting the sin the first time you roll. This power may easily affect the parameters of rolls, such as difficulty or risk.
+
+CONFESSIONAL
+
+1 Scene, Short, 1/scene Target a human or exorcist in range who can perceive you in some way. For a few moments, you can both clearly hear and see each other regardless of the environment or other psychic effects. Make a PSYCHE roll. For every success, you may ask the target one of the following questions to which they feel compelled to answer truthfully, but may still answer through lies of omission or other loopholes. For every die that does not result in a success, the target asks you a question of their choice from the list below, to which you feel equally compelled to answer:
+
+- ”What do you truly care about right now?” - ”How have you hurt someone you love?” - ”When and how did you last sin?”
+
+This power ends as soon as all questions are answered. This may easily change the parameters of rolls, such as difficulty or risk. Gain or grant +1D to any actions you make that can take advantage of each answer that is shared.
+
+SANCTIFY
+
+Entire Hunt, 1/hunt
+
+You must spend 5 minutes of focused concentration to use this power before it activates. Sanctify a single building or distinct space (park, venue, etc.) of up to a ½ CAT + 2 area in size. This effect does not move with you. For the duration of this effect, you now know:
+
+• Who is within that space, although not their exact location or specific details. (You know the approximate number of humans in the space, but not their names. You may know if a supernatural entity is here, but not if it is the sin or a drifter. Etc.) • When something or someone enters or leaves, but not from where within range they enter or leave from. • The location of any exits or entrances in that space, and what path to take to return to this space no matter where you are in the investigation area.
+
+1/scene while this power is active, you may whisper a human or exorcist’s real name from anywhere in the investigation zone. If they are within your sanctified area, they turn as if hearing you from behind them, and you immediately see their current immediate surroundings. Then gain the Cognito Hook if you discovered someone’s location this way. This power may easily affect the parameters of rolls, such as difficulty or risk.
+
+ACTIVELY MONITORED Due to the inability to effectively decommission Witness users through amnestics, SEER actively monitors all Witness users.
+
+Are being watched
+
+Are being watched
+
+can see everything
+
+Are being watched
+
+You
+
+Soundtrack: Headbutt - Igorrr 28 29
+
+Cognito: When this hook fills out, your brain begins to bleed from overexertion. For the rest of the scene, using any of your psychic abilities or performing a complicated mental task is hard by default, and at the end of the scene you suffer an injury. You can suffer 6 non-lethal stress instead by touching a mundane human In adjacent range before the scene ends. This transfers some of your mental strain onto them, causing them to experience cranial hemorrhaging and possible death.

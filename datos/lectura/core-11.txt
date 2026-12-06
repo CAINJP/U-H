@@ -1,0 +1,93 @@
+Taking Action
+
+To do most things in this game, just do it. Most actions in this game won’t require rolling dice However, if the outcome of a character’s action is risky, contested, or unclear, a character states their intent and makes an action roll.
+
+The Action Roll
+
+To make an action roll, a player rolls a number of d6s (six sided dice, also written as D, lke +2D), assembled the following way:
+
+• Add up to 3d6 for a character’s skill in an
+
+action. Skills describe how good a character is in general at a type of activity, like physical fitness or investigation. They go from 0-3, with level 3 skills being exceptionally rare.
+
+• Add up to 3d6 for advantages. This could
+
+come from aid from an ally, situational bonuses, or a character’s abilities
+
+• If a dice pool is 0 dice, you instead roll 2d6 and
+
+pick the lowest result instead. Dice pools can’t go below 0 for any reason.
+
+Then roll all dice. Any die rolled of 4+ is a success. Action rolls with at least one success accomplish their goal. You may be able to cash in extra successes in certain circumstances.
+
+If you don’t get at least one success, you fail, and suffer the consequences.
+
+Judging a Roll
+
+When a character states their intention with an action roll, the Admin must judge if that action is hard or risky. This is up to the Admin and the character is always able to ‘back out’ of a roll and renegotiate based on the situation.
+
+Hard
+
+Hard is very simple. If an action is judged to be hard, a character only scores successes on a 6.
+
+The Admin may judge a task to be hard if it the approach is beyond a character’s typical capabilities, if they are under duress or in a bad situation, or they don’t have the appropriate resources (tools, information, etc) to tackle a task.
+
+Situations that might be hard:
+
+• trying to fight blind
+
+• rushing someone with a gun and trying to
+
+disarm them unarmed
+
+• jumping an especially large gap between
+
+buildings
+
+• trying to talk your way out of an active arrest
+
+• sneaking past a security guard in broad
+
+daylight
+
+• conducting research on a blood sample
+
+without appropriate tools
+
+• trying to fight while hanging off the side of a
+
+building
+
+Impossible
+
+The Admin is always able to say a roll is impossible given the circumstances. Players can always change this by changing these circumstances - using tools, abilities, or resources they have available to them. Exorcist capabilities are about that of an average well trained human - but their powers are not, and can push far beyond what is possible for a person to accomplish.
+
+When to Roll
+
+Only roll if a character’s action is risky,
+
+contested, or unclear. Rolls should be
+
+reserved for tense or dramatic moments in
+
+the game where the action could take a
+
+turn, important information could be
+
+revealed, or the situation could change
+
+suddenly. If the outcome wouldn’t be any of
+
+these, don’t roll for it, just move the
+
+story forward. Ultimately, the Admin always
+
+decides when a roll is necessary.
+
+Characters should generally make one roll
+
+for most tasks, and can’t re-attempt the
+
+same task unless the situation or context
+
+changes significantly.

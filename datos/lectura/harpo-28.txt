@@ -1,0 +1,79 @@
+Husk
+
+Shed presence and intent like dead skin. Leave shells in your wake.
+
+THIN
+
+1 Scene, Transmute, CAT Area
+
+You drastically thin the air in a CAT area centered on yourself: - Humans inside asphyxiate and die in minutes.
+
+- Supernatural beings, including exorcists, that need to breathe find it hard to function or focus.
+
+- Fire and other sources of combustion are snuffed out, and cannot be reignited.
+
+- Exorcists suffer 1 stress after taking an action, if they need to breathe.
+
+Gain or grant +1D to actions that take advantage of this power while it is in effect. This power may easily effect the parameters of rolls, such as difficulty or risk.
+
+Passive: You are empty. You do not bleed and are resistant to mundane pain. You do not need to breathe. You lack a psychic presence through the perception of other beings, and cannot have your mind read or entered. Whenever you gain sin marks, they are never visible and when you imago you become a Shell instead.
+
+SO WITHOUT
+
+MOLT
+
+Instant, 1/hunt Molt from your own skin, leaving behind everything you once were. When you use this ability, you must do so as a reaction to taking 3 or more stress at once OR by taking 2 stress. Shedding your skin allows you to remove one affliction of choice on yourself and also restores limbs and removes scars that have been afflicted on previous missions (limbs lost or scars afflicted on the current mission will not be removed. Body parts loss due to your powers or psychic abilities cannot be restored this way.)
+
+Roll PSYCHE. On a failure, you must answer the following question truthfully: What is an important memory you have? The admin removes that memory from you.
+
+Gain or grant +1D on the next action that takes advantage of this power.
+
+CHAFF
+
+Summon, Short
+
+Leave behind psychic husks that are even visible to the mundane. Select yourself or any other sentient being that you can touch. You create a number of near-identical duplicates of your target equal to your ½ CAT. You can place them anywhere within range and move them as you please, but they cannot move on their own and cannot emote or speak. They can, however, be placed in ways that defy gravity (such as on ceilings or walls) without difficulty. When a creature other than you touches them, the duplicate is revealed to be hollow and paper thin before it crinkles away.
+
+For the first time in a scene when you would take stress after triggering this power and you have an intact husk of yourself, you may negate that instance of stress and crumple away, having been a husk all along. The husk of your body that is still intact is revealed to be you. You cannot trigger this against severe attacks.
+
+This may easily affect the parameter of rolls such as difficulty or risk.
+
+DISEMBOWEL
+
+Transmute, Short, 1/scene
+
+Pull everything meaningful out of something or someone. Select a human being or an object with internal components up to your CAT+1 in size. For a human target, you may pull out either:
+
+- A vital organ of choice which teleports into your hand, and causes them to die of injuries (if relevant).
+
+- One important memory or feeling of the admin’s choice, which you can analyze. This leaves the target insensate, motionless, and emotionless until you return it, when they are no longer in range, or if this power ends early. They may return disoriented, confused, and scared.
+
+For an object, you pull out a vital component of it (i.e. a car’s engine, a phone’s SIM card, etc). You may specify what you target when you use this ability, and the Admin determines the final results. Gain or grant +1D to the next roll that takes advantage of this power.
+
+Fact: Shells birthed from Husk users are a subject of major interest to TEMERITY, as their fragility has made them nigh impossible to transport or conduct further research on. XX:XX: RESEARCH PENDING - XXXXXXX TEMERITY HEAD
+
+SHELL
+
+Something once alive, now empty.
+
+Shell(sin): Execution Talisman 1
+
+Shells do not move from the location they were birthed and will crumble at attempts to move them.
+
+They take on a form of the exorcist’s choice, but are almost always paper thin and empty, regardless of size.
+
+Reactions:
+
+Silence (1-6): One exorcist may observe the Shell and relive a memory they had with the exorcist that birthed the Shell. They take 1 non-lethal stress.
+
+DREAD
+
+1 Scene, Curse, CAT Range
+
+Select a target within range that you can see. For as long as you can maintain line of sight with the target, both of you become unable to see, perceive, or communicate with any other living beings except for each other. This may cause humans to feel confusion, fear, or a deep sense of dread. In a conflict scene, your target may target you more or create complications and threats focused around you.
+
+Gain or grant +1D to the next roll that takes advantage of this power. This power may easily affect the parameters of rolls, such as difficulty or risk.
+
+This effect ends early if you take an injury.
+
+Soundtrack: Pain Tool - Cristobal Tapia De Veer 54 55

@@ -1,0 +1,97 @@
+ENIGMATA
+
+Become indecipherable. Endlessly descend into the psychic sea.
+
+SINK
+
+[???], 1/rest
+
+You may trigger this power when in front of a doorway, causing it to resemble the one deep within your mind. You then turn the handle and walk through it, entering the Basement. The Basement is an unnavigable and distorted reflection of the real world, and mirrors the investigation zone through the lens of collective memory. Frequently seen or densely populated locations appear increasingly detailed and distorted. More obscure locations appear clearer and more accurate, but may lack details that were never observed or remembered by those within that space:
+
+- Time does not pass normally in the Basement. You cannot rest here, and cannot slash tension or pressure from actions taken while in the Basement. - No mundane life exists here. You may bring a number of willing humans or exorcists with you equal to CAT, but slash the Descent Talisman once for each person that enters besides yourself.
+
+When this power ends, you resurface from your current location in the Basement to its corresponding space in the real world. You may use this to travel to other places by exiting through their reflections, but navigating the Basement is always hard by default.
+
+This may easily affect the parameters of rolls, such as difficulty or risk. Gain or grant +1D when taking advantage of this power, up to a number of times equal to your ½ CAT.
+
+CIPHER
+
+Until Rest, Summon, Touch, 1/scene
+
+You create a cognitively hazardous glyph on any flat surface that is smaller than the size of your palm (which may include your body). Roll 1d3 to determine the effect of this glyph:
+
+1): The glyph lingers in the minds of people who see it. You can know if someone has seen it or not by looking at them, and these people always instinctively know where to go to find this glyph again.
+
+2): All beings subconsciously avoid looking at this glyph, and turn away when facing it if possible.
+
+3): This glyph is harmful to look at for humans. Sustained eye contact with it may cause cranial bleeding, as if they were making direct eye contact with a sin.
+
+TRISMEGISTUS: You may choose to slash the Descent talisman to decide which effect occurs instead of rolling. If you are already in Descent, take 2d3 sin instead.
+
+Gain or grant +1D to you or an ally that takes advantage of this power. This power may change the parameters of rolls, such as difficulty or risk.
+
+Passive: You can access the Basement, a psychic space formed from the collective unconscious. The door to it is in a place deep within your mind that only appears to you in certain moments. Your presence here has birthed a hostile tulpa that lives within the Basement, a physical manifestation of your worst fears or traumas that you cannot escape, not even down here. The rules for it are on the lower-left side of this page. Additionally, gain the Sink power for free.
+
+DESCENT
+
+The tulpa cannot be killed, but is constantly following you. You determine its size and appearance. Create a 6- slash Descent talisman. Slash it whenever you enter the Basement, or when your powers tell you to. When fully slashed, your tulpa catches up to you and you Descend, falling deeper into a truth that only you can understand.
+
+While in Descent, you gain the following conditions: - Any attempt you make to explain what you've learned or seen in the Basement becomes unintelligible OR must be spoken in a language that you have not spoken in any previous scene or mission. - 1/scene, the Admin may trigger one of your Enigmata powers without spending a psyche burst. It cannot be ended early, and it cannot be a power you have already used 1/rest or 1/scene. - During a resting scene while in Descent, you must choose to Sink and go to the Basement on your own after spending your resting dice. This does not spend a burst or 1/rest usage, and you float back in a location of the Admin’s choice at the start of the next scene. - If you give up or fail to resist during sin overflow, your imago escapes to the Basement instead of the real world.
+
+These effects last until the end of the mission. At the end of each mission, the slashes on the Descent talisman are halved (rounding down) and this condition is removed. Soundtrack: GOD RACE - METAROOM 49
+
+SO BELOW
+
+RIDDLE
+
+Until Rest, Transmute, Touch
+
+You render recorded information useless, jumbled, and incoherent on a source you can touch until rest. This target can be anything that is written, recorded, or digitally uploaded. This power makes that piece of information impossible to access from the corrupted source until rest.
+
+ALEXANDRIA: 1/rest, you may slash the Descent talisman to affect an entire database, collection, or repository of information, which must be in the same medium as and connected to your target. (I.e., targeting a case file from a police department would corrupt every paper case file in that department’s collection, but targeting the internal search database on a police department’s computer would corrupt that entire digital database).
+
+This power may easily change the parameters of rolls, such as difficulty or risk, and may make certain actions hard by default.
+
+LEAK
+
+Until Rest, Curse, Touch, 1/scene
+
+You puncture the psyche of a mundane human’s mind, and suffuse it with false memories. Roll 1d3 to determine the nature of this memory: 1): A tragedy or loss of drastic proportions. 2): A celebration or joyous event. 3): A moment of extreme fear and hostility. You determine the contents of this memory, but the length of the memory cannot exceed 66 seconds, and it must always include you in some way. The target believes these memories to be true.
+
+LOFTUS: You may choose to slash the Descent talisman to decide which effect occurs instead of rolling. If you are already in Descent, take 2d3 sin instead.
+
+Gain or grant +1D to you or an ally that takes advantage of this power. This power may change the parameters of rolls, such as difficulty or risk, and may make certain actions hard by default. When this power ends, the memory does not leave the target, but they become aware that memory is illogical or impossible in some way.
+
+You cause yourself and all beings within a CAT area to
+
+temporarily forget one of the following at random: How
+
+to; (1): breathe, (2): walk and run, (3): fight, or (4): use or
+
+operate technology and machinery, for 33 seconds. OR
+
+(5-6): For the next 33 seconds, everything that happens
+
+will not be remembered by any targets of this power.
+
+EBBINGHAUS: You may choose to slash the Descent
+
+talisman to decide which effect occurs instead of rolling.
+
+If you are already in Descent, take 2d3 sin instead.
+
+Gain or grant +1D to you or an ally any time you can
+
+take advantage of this power while it is in effect. This
+
+power may change the parameters of
+
+rolls, such as difficulty or risk, and
+
+may make certain actions hard by
+
+default.
+
+MNEMOS
+
+CAT Area, Transmute, 1/scene

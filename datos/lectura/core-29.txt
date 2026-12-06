@@ -1,0 +1,49 @@
+THE TWELVE BLASPHEMIES
+
+When you create an exorcist, you’ll pick from one of the twelve blasphemies available, pick two powers from that blasphemy and decide how you first manifested your powers. You can see a list of these on pg. 52.
+
+• Blasphemies all grant a passive ability and a
+
+number of other abilities that can be trained with experience
+
+• When using your blasphemy to take action, you
+
+usually spend a psyche burst, then immediately gain the blasphemy’s effects. Sometimes you will roll and only spend a psyche burst on success, and sometimes you can spend multiple at once
+
+• Blasphemies often grant you advantage dice
+
+Unlike your regular, human abilities, your blasphemy’s abilities also scale up with your exorcist’s category, allowing you to perform unbelievable feats of supernatural force. The specific way they scale up is listed in each blasphemy.
+
+Taking additional blasphemies
+
+You start with one primary blasphemy, but can acquire extra blasphemies through training. Doing so is extremely stressful and manifests additional sinseeds, so it is closely monitored by CAIN.
+
+You can spend an advance to gain a new blasphemy instead of gaining a new blasphemy power. You gain that blasphemy’s passive ability, gain one power from it and can gain additional powers in that blasphemy moving forward. However:
+
+• reduce your cap for sin overflow by 1 per extra
+
+blasphemy taken. You do this by crossing out a sin box on your sheet
+
+• Your xp cap for advances increases by +1 per
+
+extra blasphemy taken
+
+Category and Blasphemies
+
+Your exorcist is rated by category (1-5) and will improve in category rating by simply surviving missions.
+
+Category broadly represents your skill in both dealing and avoiding harm as well as increasing the speed, reach, and scale of your blasphemies. When comparing an exorcist to an opponent, use their category when generally measuring the strength of their powers.
+
+There’s broad examples of category scaling on pg. 18.
+
+SIN
+
+An exorcist is a limited being. The targets of their hunts are not. An exorcist’s reserves of power are limited unless they take time to recover their strength - a luxury they may not have.
+
+There are ways to push beyond your limits. Doing so is not sanctioned by CAIN but is sometimes necessary during the course of a mission.
+
+Instead of spending a psyche burst, you can gain 1d3 sin. This includes any use of psyche burst, such as spending psyche burst for +1D on rolls or using a psyche blast. If you’d spend multiple psyche bursts, roll all these d3s at the same time.
+
+Hitting your sin cap at any point during a mission will put you into sin overflow - but only at the end of a scene. This means an exorcist can gain limitless sin and tap an incredible source of power if they are already over capacity.
+
+Sin is not reset per hunt, but is instead halved, rounding up, after a mission is over (providing you survived).

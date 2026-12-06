@@ -1,0 +1,51 @@
+For example: three characters are trying to climb a wall. One character has 3 in conditioning, and another has only 1 in conditioning but owns a grappling hook. The combined dice pool would be 3, and the grappling hook could help bring the roll down from a hard roll to a regular roll, or perhaps make it so there’s no roll at all!
+
+Teamwork allows characters to pool their resources and make one roll or take one action to move a large number of people through a situation without having each individually roll. However, everyone takes the same consequences from an action (including stress suffered) which could make teamwork rolls a risky venture.
+
+Setup
+
+A character can always take action to set up another character, including themselves. Examples of this:
+
+• causing a distraction so another exorcist can
+
+slip by a guard
+
+• giving a character a boost to get to a high
+
+vantage point
+
+• carefully preparing a ritual site for your own use
+
+• providing covering fire
+
+Setup rolls can be hard or risky as normal. The action must always be taken with the intent and outcome of setting up another character, and has no other effect by itself. Characters can still suffer consequences from it.
+
+On success, setup can give one of the following on the target’s next action that follows the opening made for them:
+
+• +1D
+
+• Decrease difficulty (hard > normal)
+
+• Decrease risk (risky > straight)
+
+A character can only benefit from setup once per action.
+
+Divine Agony
+
+There is one final way to improve a roll. Exorcists naturally accrue pathos, powerful negative energy that builds up from failure, regret, and physical suffering.
+
+In any scene, an exorcist gains 1 pathos whenever:
+
+• they make a roll with no successes
+
+• they take an injury or affliction
+
+• they fill out a hook
+
+• another exorcist dies or suffers sin overflow
+
+Pathos can be stocked up to 3. More details on hooks, injuries, death, and sin overflow can be found in the section on pg. 30
+
+Pathos can be spent to perform Divine Agony. This can only be performed once per session by each character, and only once per scene for the whole group, so choose carefully who activates this power! An exorcist calling on this power when making a roll burns away all pathos, gaining +1D on that roll per pathos burned. This can exceed and stack with any other bonuses, allowing a roll to push past the +3 advantage die limit.
+
+Erase all pathos at the end of a session.

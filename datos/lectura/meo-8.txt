@@ -1,0 +1,21 @@
+GRAVITY
+
+All things are inexorably and inextricably bound to one another. In the beginning, all creation was as one, and it shall be so again.
+
+Passive: You always know the direction your allied Exorcists are in. If you become suddenly separated from them, you may choose a single other Exorcist to pull along with you if they are willing.
+
+Charm, 1 Scene, Short
+
+Once per scene, you can cover yourself in a glowing coat of energy, forcibly becoming the center of attention. Any entities you are currently in conflict with now regard you as their primary target, and must Threaten you with their next possible reaction. Allied rolls to intercept this Threat roll at +1D.
+
+STAR
+
+COMET
+
+Instant, Self
+
+You may place an invisible mark on any humans or objects you touch, up to a total equal to your CAT. Placing a new mark removes the oldest one if you are at maximum. This does not take a Psyche Burst.
+
+You can then draw a marked object or entity to you by spending a psyche burst; it will appear in your path naturally, as if by coincidence, before the end of the scene. Affected people will always have a reason they believe for coming this way, even if it would be otherwise unreasonable.
+
+ORBIT

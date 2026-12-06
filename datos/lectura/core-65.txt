@@ -1,0 +1,67 @@
+ABSTRACT
+
+1 scene, Transmute, Short
+
+With a gesture, you remove recognizable properties of CAT+1 number of distinct tools, vehicles, windows, doors, or any other objects that can be held or worn. The chosen objects can no longer be used for their intended purpose and no human, sin, or exorcist (including you!) can recognize them - staring at them for too long causes extreme discomfort, even for exorcists. For example, weapons can no longer fire, doors can no longer open, or windows can no longer be looked through.
+
+Gain or grant +1D when you or any ally next acts to take advantage of this power. It may also affect the parameters of rolls while active.
+
+DARK AGE
+
+Until Rest, Charm, Short
+
+You produce a strong field from your body disabling
+
+even the simplest human advancements from working in CAT area. The effect moves with you. You
+
+can choose up to three of the following to suppress, ceasing their operation, then gain or grant +1D when
+
+you or any ally next acts to take advantage of this
+
+power:
+
+• Electricity
+
+• Internet
+
+• Combustion engines
+
+• Running Water
+
+• Door handles, window latches, zippers, catches
+
+• Open fires
+
+These things stop working even if it would not make sense, i.e. suppressing running water would mean water pressure simply stops working. You can end this effect willingly, but must end all effects at once.
+
+SMOOTH
+
+1 scene, Transmute, Short
+
+You temporarily remove almost all friction from a CAT sized group of human or exorcists, or an area up to CAT. The area or target(s) become incredibly slippery. If targeting an area, it becomes hard for anyone to stand, climb, or move normally in the area, though people are able to slide around.
+
+• Roll PSYCHE to affect hostile targets with this
+
+power, only spending a psyche burst on success.
+
+• You can sculpt this area if you wish to affect just
+
+part of it, or sculpt a path.
+
+Gain or grant +1D when you or any ally next acts to take advantage of this power. This power may also easily effect the parameters of rolls, such as difficulty and risk.
+
+BLIND
+
+1 scene, Transmute, Adjacent
+
+A number of objects or living beings equal to CAT, or location of a size up to CAT you touch ceases producing sound, reflecting light, or both for the scene. Gain or grant +1D when you or any ally next acts to take advantage of this power:
+
+• Targeting a person allows the effect to move with
+
+them for the scene
+
+• Targeting a location affects an area, removing all
+
+sound and/or light. You can ‘filter’ this effect by allowing light or sound inside the location to operate normally, but not enter or exit the area.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.

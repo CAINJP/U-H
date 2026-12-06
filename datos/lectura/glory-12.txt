@@ -1,0 +1,147 @@
+Bond Effects, Progressed Bonds & Breaking Bonds
+
+9 10
+
+Exorcist Bonds are a way for Exorcists to improve their abilities through personal connection, while at the same time risking greater suffering should something happen to their closely held peers.
+
+When an Exorcist takes an action that would grant another Exorcist Agenda XP and that Exorcist is in the scene with them, these two Exorcists can create a shared three-slash bond talisman. Slash it each time:
+
+● One of these Exorcists sets up the other.
+
+● Both of these Exorcists are part of a
+
+teamwork action.
+
+● One of these Exorcists sacrifices
+
+something meaningful for the other.
+
+When the bond talisman is filled, these Exorcists gains a bond, based around beliefs they each have about one another. Here’s an example:
+
+B
+
+“Sun is such a drama queen. I cannot believe he’s trying
+
+for clout with AUTHORITY. He’s a menace, hah!”
+
+SUN YUEBIN according to Fan BAO
+
+B
+
+“I like how earnest Fan Bao is and how little she cares
+
+about what she says. That girl is wicked funny.”
+
+FAN BAO according to SUN YUEBIN
+
+DEEP IN MY HEART
+
+CAIN unabashedly touts it as part of their centuries-spanning dogma: Exorcists are not human. So it was written, long ago, in the Covenant of Worms, a medieval parchment text said to now adorn the central meeting room of AUTHORITY, set in a glass case in the wall.
+
+However, while the letters of that mummified goatskin scroll writhe in the minds of all who serve CAIN, they do not change this fact:
+
+Exorcists long for connection to one another. Each of them possesses that exceptionally human weakness. That font of pathos, of love and of loss.
+
+It is precisely for this reason that many Exorcists serve CAIN at all. The chance to be with one another, to be seen, held, needed, no matter how briefly and at what cost of great self-destruction. To their battered hearts, even the disdainful treatment of CAIN is acknowledgement.
+
+There is a saying:
+
+“Hungry dogs will eat shit.”
+
+BREAKING BONDS
+
+The act of breaking a Bond does not have to mean that the characters betray each other or go from friends to enemies.
+
+It means that these characters now have to rebuild their relationship from the ground up. Whatever it was before has ended.
+
+The way players agree to distribute sin and pathos between their Exorcists when they break their bond should reflect the fiction of their confrontation.
+
+As a shorthand, characters who feel guilty or vengeful when breaking a bond should get the most sin, and ones who feel hurt or vulnerable should get the most pathos. These are intentionally not mutually exclusive.
+
+To complicate the lives of Exorcists, an Admin may (within reason) declare certain actions impossible to take without breaking specific Bonds, like treason, murder, or leaving someone behind.
+
+Bonds can be broken at any time by characters’ narrative actions. If multiple Bonds break in one scene, only the highest level Bond (choose one if tied) generates sin and pathos.
+
+Breaking a Bond grants the involved Exorcists 1 XP each.
+
+B
+
+“Sayaka seems like the kind of person who loves to see
+
+people suffer. Heh. She’s like a little centipede sin.”
+
+WATANABE SAYAKA according to BLUE VALENTINE
+
+A
+
+“I just know Sayaka has a rotten personality under that
+
+aloof veneer. I’ll expose it to the world.”
+
+WATANABE SAYAKA according to BLUE VALENTINE
+
+S
+
+“Sayaka is turning everyone against me. I can’t lead a
+
+normal life until I completely humiliate her.”
+
+WATANABE SAYAKA according to BLUE VALENTINE
+
+However, this is also a possible progression of a bond: BOND EFFECTS
+
+The benefits of having Bonds are as follows:
+
+● If an Exorcist has at least two Bonds,
+
+when entering a Sin’s Palace, they automatically gain 1 pathos. If they have a Bond with every member of the group, or at least one S Bond, they also gain a Psyche Burst.
+
+● Bonds can be progressed from level B
+
+to A and then to S by the same process as gaining a Bond.
+
+● Bonds can be broken to create pathos
+
+at the cost of sin. Level B Bonds grant 2 sin and 1 pathos when broken, to be divided amongst the Exorcists to whom the Bond belonged.
+
+● Higher level bonds create more extreme
+
+effects when broken: 1d3 sin and 2 pathos for A Bonds, 1d3+1 sin and 3 pathos for S Bonds.
+
+● A Bond can only be progressed once per
+
+hunt, and not in the same hunt that the Bond was created.
+
+● Progressing a Bond grants the involved
+
+Exorcists 1 XP each.
+
+A and S Bonds should be interpreted as the connection between characters growing more intense, not necessarily more positive or affectionate. For instance, this is a way a bond could progress:
+
+B
+
+“I often say I wish Sun would stop spotlighting me and
+
+hyping me up, but I secretly enjoy it a little.”
+
+SUN YUEBIN according to SUN QINGYI
+
+A
+
+“I feel like it’s impossible to make friends on my own, so
+
+without my brother Sun, I’d be miserable.”
+
+SUN YUEBIN according to SUN QINGYI
+
+S
+
+“I’ll let the whole world die a miserable death before I let
+
+anyone take Sun away from me.”
+
+SUN YUEBIN according to SUN QINGYI
+
+PROGRESSED BONDS
+
+EXORCIST BONDS

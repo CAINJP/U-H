@@ -1,0 +1,31 @@
+GATE
+
+Manipulate space as a sculptor works with clay.
+
+Passive: You can fit a compressed tear in space into a piece of clothing that you are wearing.
+
+• You gain +1 KP
+
+• You can stow or retrieve items inside your pocket, which
+
+can hold a combined total of items worth up to 3 KP. Once inside, the items are stored in an extra dimensional space and hidden and safe, no matter their size. The pocket is attached to your clothes and if they are destroyed, items inside pop out.
+
+POCKET
+
+PINCH
+
+Instant, Special range
+
+You can choose a single living being or object you can see. The combined size of the object or being and the distance you attempt to move them must be CAT+2 or less. Roll PSYCHE if your target is unwilling, only spending a psyche burst on success. As long as you can see your target, on at least one success, you can pinch space between the two of you to move your target right next to you. From the target’s perspective, they don’t appear to move at all, but the world smears around them. They ignore all physical obstructions between them and you - as long as you can see your target, they simply appear next to you.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+TEAR
+
+Until Rest, Summon, CAT range
+
+You create a point in CAT range, and another point within the same range, though you have to be able to see both points when you use this ability. The two points are connected by a slash in the fabric of reality, a portal that can be moved through and connects the two points as though they were right next to each other. Objects, beings, and forces up to ½ CAT in size can freely move through the tear for the duration, and momentum is preserved.
+
+You may gain or grant +1D when you or any ally next acts to take advantage of this power.
+
+ALERT: Abuse can lead to extreme personnel loss. Use with caution. !

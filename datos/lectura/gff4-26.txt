@@ -1,0 +1,61 @@
+ARDENCE
+
+Your powers focus on the cold at the end of the universe, the fathomless emptiness of entropy. This changes the following:
+
+• Pallor: You are always cold to the touch and can’t be warmed up. You can’t suffer negative effects or harm due to cold weather or temperature (even extreme cold), but you still feel it. You subtract 1 from all your resting rolls if the area where you are resting isn’t warm.
+
+• Void Affinity: No power you take can ever produce heat.
+
+• Rise from Abyss: Your powers from this blasphemy increase in potency increase the closer you are to death. They gain +1 CAT in all capabilities if you have an injury, a further +1 CAT if you have two or more, and a further +1 CAT if another exorcist has died this mission.
+
+• Collapse: If you die, your body snap freezes and begins collapsing into a non- space. Touching it without protection can inflict incredible harm from the cold (around 3-4 stress). It will require special removal by CAIN, therefore it cannot be recovered by your compatriots.
+
+BLACK MATTER
+
+NIHIL
+
+Instant, Melee
+
+By placing your palms outwards, you release a terrifying annihilative force at hand’s reach, affecting a base 1/2 CAT area immediately adjacent to you. Roll PSYCHE for its effects, and only spend a psyche burst on success. This force is tremendous but slow, giving it the following:
+
+• It gains +2D when rolling to blast through immobile targets (living or nonliving), walls, constructions, or inanimate objects.
+
+• Unless you are set up by another exorcist, using this power when a roll is risky is always hard.
+
+Instead of Inner Furnace you can choose Void Furnace. This also replaces some of your powers.
+
+Replace Fury with Blackmatter
+
+Replace Sabre with Nihil
+
+Instant, Long
+
+You instantly disperse heat in an area,
+
+creating a killing flash freeze at a location in
+
+range with a blast area up to ½ CAT. This
+
+inflicts harm on anything living in the area
+
+and instantly freezes liquids and
+
+environments, causing damage. Roll
+
+PSYCHE for its effects, and only spend a
+
+psyche burst on success.
+
+When you use this power, you may inflict 1
+
+nonlethal but irreducible stress on yourself
+
+to gain +1D on the roll as your body partly
+
+freezes over. If you do, increase the
+
+nonlethal stress suffered the next time you
+
+use this power by +1. This effect stacks but
+
+resets when you rest.

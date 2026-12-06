@@ -1,0 +1,59 @@
+SCHISM
+
+1 Scene, Transmute, Adjacent
+
+You can create a bubble of altered time equal to CAT area, opening a window into one day in the past or future from the moment the bubble was created. Gain or grant +1D when you or any ally next acts to take advantage of this power:
+
+• The state of the area inside the bubble is confined
+
+only to the bubble and includes objects or people inside. You and allies can enter or exit the bubble at will.
+
+• Supernatural beings, including exorcists, in the
+
+present timeline caught in the bubble when it is created are unaffected. Humans and the ‘present’ timeline world caught in the bubble are ‘paused’, cease existing for its duration, and have no memory of the incident.
+
+• Things removed from the bubble from the past or
+
+future timeline, including living beings, simply disappear until they move back into the bubble.
+
+The bubble represents an ‘alternate’ timeline, so anything altered inside of it will not show up in the present or future timeline (i.e. leaving an object in a past timeline will not have it show up in the present).
+
+STOP
+
+Instant, Transmute, Self
+
+You spend up to three psyche bursts to stop local time in an area around you equal to CAT. Roll 1d6 per psyche burst spent and add them together - that is how many seconds you have. Anything that enters this area is immediately affected (including anything put into or out of the area), but time flows normally outside the area. In this stopped time, you are unaffected and:
+
+• you cannot use psychic powers, but neither
+
+can you be affected by them. Any power currently active from you or affecting you other than this one dissipates.
+
+• you can perform one activity or course of
+
+action that fits in the duration. After you would make an action roll for anything, the effect ends no matter what.
+
+Then, gain temporal instability.
+
+QUICKENING
+
+Instant, Adjacent
+
+You can accelerate the natural healing of your body or those of others, giving you the following benefits:
+
+• Immediately heal 1d3 stress on yourself or
+
+another target. If your target is injured, increase this by +1.
+
+• You may heal a CAT sized group of dying
+
+or injured humans in short range. Dying humans are stabilized and are no longer in danger of expiring, but fall unconscious. Otherwise, badly injured humans are healed to the point of being able to (slowly) move by themselves. Minor injuries are fully healed.
+
+Then, gain temporal instability
+
+STUTTER
+
+Instant, CAT range
+
+You can briefly reverse time in order to alter causality for any event that happened as a result of an action roll made by you or a visible ally in CAT range, instantly after you see the result. Re-roll the action roll completely, taking the second result as final.
+
+When you use this power, gain temporal instability. If you use it again before you rest, gain 1d3 temporal instability instead.

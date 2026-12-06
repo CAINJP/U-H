@@ -1,0 +1,81 @@
+GUILT
+
+You are used to failure. It is your greatest shame. It is your sharpest blade.
+
+ADMINSYSTEM>_ XXXxxXX Password Accepted.
+
+RESTRICTED FACT: The Guilt blasphemy manifests in only 0.0||||% of Exorcists who fail their initial training, making this blasphemy rare and special. This statistic is not made KNOWN to Guilt users for risk of nullifying, DAMPENING, Or restricting their power.
+
+BURDEN
+
+Passive: Your failure and psyche are inextricably linked. Whenever you attempt to spend a psyche burst on a Guilt power, you may choose to clear all pathos and empower that ability based on the amount of pathos cleared:
+
+1: Gains its burden effect. 2: Gains +1D to roll for PSYCHE. 3: Gains +1 CAT.
+
+You no longer clear pathos between sessions, but also lose access to Divine Agony.
+
+HEAVY
+
+1 Scene, Transmute, Short
+
+You temporarily increase the weight of an object as if it were +1 CAT larger in size. You may only target objects equal to your CAT size or lower. Roll PSYCHE for creative uses of this power.
+
+Gain or grant +1D when you or an ally next acts to take advantage of this power.
+
+Burden: The weight of the target is treated as if it were an additional +1 CAT larger in size for each pathos spent this way. Gain or grant an additional +1D when you or an ally next acts to take advantage of this power.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+COLLAPSE
+
+1 Scene, Transmute, CAT Area, 1/scene
+
+Trigger this power in response to when you take an action with no successes, applying the indicated effect to everything in a CAT area around you that moves with you:
+
+Fix, use, break into, or handle an object: Every manufactured or man-made object of CAT size or smaller falls apart into their individual pieces, and cannot be put back together for the rest of the scene, through supernatural means or otherwise.
+
+Escape, inflict harm, move quickly, or fight: Every being including you doubles in density, becoming heavy, and must take great effort to physically move from place to place.
+
+Convince, connect, investigate, or intimidate: Every mundane being in range becomes despondent and depressed, unable to gather the effort to take difficult or strenuous actions.
+
+This power’s CAT cannot be increased above your base CAT. Gain or grant +1D whenever you or an ally act to take advantage of this power while it is active. This may also make certain actions hard by default for you or your allies.
+
+MARTYR
+
+You attempt to redirect a threat or harmful action about to occur that you can see in CAT range that targets another being, suffering all effects the intended target(s) would have suffered. Roll PSYCHE, gaining +1D on this roll for each of the following questions you can answer “yes” to:
+
+- Are you directly atoning for a previous mistake through this action?
+
+- Can you put yourself between the harm and who you're protecting in time?
+
+You suffer -1 stress from the redirected harm for every success on this roll (max -2). You cannot trigger this ability to redirect severe attacks.
+
+Burden: Any stress dealt to you in this way becomes non-lethal.
+
+FIZZLE
+
+1 Scene, Curse, CAT area, 1/rest
+
+You cause the actions of yourself and humans within a CAT area to be prone to failure for the rest of the scene. This area moves with you. Affected individuals find it impossible to win things based on chance, surpass others, or perform at a level above mediocre at any given task. This power may easily change the parameters of rolls, such as difficulty or risk.
+
+Burden: For every pathos spent on this power, you may target a specific human in the middle of an important action, such as taking aim with a firearm, or making a speech, and cause that action to fail spectacularly. If you would deplete all of your pathos upon activating Burden, all rolls you make for the remainder of the scene are hard by default.
+
+BLAME
+
+Instant, Self, 1/rest
+
+When something goes wrong due to someone’s actions within CAT range, you may supernaturally change the order of events so that you are somehow at fault. No one except you remembers the original course of events.
+
+Gain or grant +1D when you or an ally next acts to take advantage of this happening. This may easily change the parameters of rolls (such as difficulty or risk), or influence moves taken against the exorcists to disproportionately target you: Send police specifically after you, become a new grudge target, etc.
+
+Burden: Any complication talisman caused by this action gains +1 segment, but you and you alone gain +1D on all actions to deal with that complication.
+
+Instant, CAT Range, 1/scene
+
+Do you feel it?
+
+The weight in your heart?
+
+Soundtrack: Vinum Sabbathi - Electric Wizard 20 21
+
+At the admin’s discretion, if you would ever take repetitive or pointless actions with the intent to fail, you automatically fail that action without rolling. This prevents that action from generating pathos or triggering any of your abilities. There is no light at the end of the tunnel.

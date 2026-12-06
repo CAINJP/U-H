@@ -1,0 +1,97 @@
+83 84
+
+HEAT
+
+HEAT TALISMANS
+
+Although you may roll any number of times to get more benefactor objectives, this isn’t without cost. Each time you roll for an objective with a particular benefactor, you slash their heat talisman 1d3 times.
+
+Jobbers can take a maximum of 6 heat. Partisans can take 5. Spies can take 3.
+
+When a benefactor’s heat talisman is fully slashed, they have to lay low. They’re no longer available to take objectives from until their heat is reduced.
+
+Code ACTIVITY TYPE
+
+PCF 1
+
+MUSTER
+
+Subtly popularise your Partisan benefactor’s agenda with other Exorcists or staff: roll Psyche, Negotiation or Connection. Your benefactor’s heat talisman is slashed on failure. When you and another Exorcist with whom you have a Bond Talisman do this together, slash that talisman once.
+
+PCF 2
+
+WIRETAP
+
+Gather information that your Partisan benefactor cannot access themselves: roll Investigation, Interfacing or Surveillance. Your benefactor’s heat talisman is slashed on failure. When you and another Exorcist with whom you have a Bond Talisman do this together, slash that talisman once.
+
+PCF 3
+
+SMOKESCREEN
+
+Divert attention from a single chosen Benefactor: at least two Exorcists roll Authority, Covert or Negotiation. They don’t need to choose the same skill. 1d3 slashes are cleared from your benefactor’s heat talisman if both succeed, but it is slashed once if either fail.
+
+PSYCHOSYSTEMATIC CONDITION- ING FAILURES (PCF) as defined by castle Psysystem confirmation unit 2
+
+Sayaka's Film CLub
+
+Jobber “We wanna watch a movie! Movie
+
+time!”
+
+If you have a Moth or Doll Agenda Exorcist in your group, objectives for Sayaka’s Film Club
+
+costs 1 less scrip to fulfill .
+
+DOCTOR KATINKA
+
+VISSERLINCK
+
+PARTISAN “I could be just as much of a genius as
+
+Caligari… if they gave me as many
+
+fancy toys to break.”
+
+If Dr. Visserlinck’s heat talisman would be exceeded, you may jettison one Occult Item
+
+per slash to prevent the slashes it would be
+
+dealt in excess.
+
+SUN YUEBIN & “THE
+
+PERILS”
+
+PARTISAN “I’m sure we’ve all wondered — should Exorcists dream of another
+
+fate? What do you think?”
+
+Completing an objective for Sun grants all Exorcists who participated a rank in either Connection or Authority until the end of the
+
+next hunt. This can’t raise a skill above 2.
+
+Meal Plan Ghouls
+
+Jobber “Come on you sorry fucks! It’s pepper sauce and ketchup toast for
+
+us tonight!”
+
+If an Exorcist in your group has the Improved
+
+Meal Plan kit expansion, Meal Plan Ghoul objectives generate 2d3 Heat, but are worth
+
+an additional Favour token.
+
+BENEFACTORS UNMASKED
+
+When a number of slashes exceed a benefactor’s heat talisman, however, CAIN drags them out and brutally makes an example out of them. They are permanently removed from the list of benefactors, all currently standing objectives from all benefactors are removed, and all benefactors lay low (as though their heat gauge was filled).
+
+If a Spy or Partisan was outed this way, the player who caused their Heat to exceed the talisman loses 1d3 random tokens from their Loyalty and Favours.
+
+Depending on your game, you can decide how many benefactors of each type are available. Make sure the threat of losing benefactors stays real.
+
+Adding a new benefactor to the roster should typically be the result of story progression or one or more Exorcists putting in significant effort to find more connections that they can draw Favours from.
+
+BENEFACTOR EXAMPLES:
+
+After each hunt, one slash is cleared from each benefactor’s heat talisman. The Smokescreen activity may clear an additional slash from a chosen benefactor’s heat talisman.

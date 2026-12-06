@@ -1,0 +1,71 @@
+Ignition R:1 Attacks or violent actions with this weapon always release a spray of sparks and heat. This may easily ignite or combust flammable objects or substances.
+
+Explosive R:1 EVOLVED: You may take 1d3+1 stress when attacking with this weapon to trigger an explosive blast. Gain or grant +1D to the next action that takes advantage of this happening.
+
+ENHANCEMENT BOARD
+
+When selecting an enhancement for your Bound Weapon, you may select one of the options on these 2 pages or the next. For every enhancement a Bound Weapon has, its CAT increases by +1, to a maximum base CAT of 3. As the number of trauma questions does not exceed 3, traditionally the maximum number of enhancements you can have on any single bound weapon is up to 3.
+
+All enhancements have a name, rating(R), and description. A Bound Weapon with no enhancements has a rating of 1, and enhancements added to it increase its rating by the indicated amount. Some enhancements are evolved, and require your bound weapon to have the previous corresponding enhancement before being able to take it. The effects of an enhancement are only active while your bound weapon is retrieved from your kit and wielded by it’s owner (you), and remain inert while within your kit or not being wielded by you.
+
+Many of the abilities and attributes of these upgrades may either affect the parameter of rolls such as difficulty or risk (even if not explicitly saying so), or gain or grant +1D to a specific action. The admin has discretion on when these effects take place or if effects would relevantly change the parameters of the narrative. Any bonus die granted through an enhanced weapon cannot exceed the +3D bonus die cap unless stated otherwise.
+
+Nullification Ritual R:1 Killing a mundane being with this weapon prevents their body from being controlled or psychically tampered with post-mortem.
+
+Menacing R:1 Actions made to intimidate, invoke fear in, or order living beings gain +1D while this weapon is drawn. (Max +4D).
+
+Above Heaven R:2 EVOLVED: You gain +2D on all psyche clashes or other direct psychic contests against other beings with psychic capabilities.
+
+Heavy Soul R:2
+
+This weapon is hard to use by
+
+default while its CAT is higher than
+
+your ½ CAT. It gains +1D on all
+
+actions made with it to bludgeon,
+
+concuss, or create heavy impact.
+
+Beautiful Facade R:1 This weapon becomes conspicuous if it wasn’t already. When you draw this weapon you may spend up to 3 additional KP in the form of accessories or custom designs on the weapon. 1/mission when you take stress after taking out this weapon, reduce it by the number of additional KP spent.
+
+Kin By Another Name R:1
+
+This weapon is stored within your body and physically
+
+grafted to you. It costs 1 less KP to retrieve as it exits
+
+your body. Once retrieved it cannot be removed from
+
+your body without removing the limb it is attached to.
+
+It can be withdrawn during a rest or at the end of the
+
+mission, but refuses to be retrieved until the next hunt.
+
+Last Words R:0 If you roll exactly a 7 to resist sin overflow, you may choose to reject imagoing and die as yourself instead by plunging or firing this weapon into yourself.
+
+X/XX/20XX TRANSCRIPT 15:32:33 “I think this is it…” ”…” ”Could you say those words? One last time?” ”...of course.”
+
+”...thank you.”
+
+”And yet the children, who cling onto fantasies and fairy tales, had dreams that could not be killed. The smell of fresh flowers, the feeling of sun on one’s skin. A loved one’s smile… and a single thought...
+
+exorcists are humans, exorcists are humans,
+
+we are human.”
+
+Gentle Silence R:1 Rolls to avoid detection or conceal your presence are never impossible, even in plain sight.
+
+Moon in the Winter R:1 EVOLVED: 1/scene gain +1D on harmful or violent actions against targets you have caught unaware.
+
+Deadweight R:1 1/mission, gain 3 pathos when you draw this weapon.
+
+Nihility R:2 EVOLVED: Gain +1D on all violent or harmful actions while your Pathos cap is full. Lose 1 pathos after getting 2+ successes on a roll.
+
+Amorphous R:1 This weapon may freely switch between a melee and ranged form. The first time you transform this weapon in a mission, gain +1D to your next roll to deal harm with it.
+
+||||||| 22%
+
+CASTLE SANCTIONED AND APPROVED:

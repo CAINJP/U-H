@@ -1,0 +1,105 @@
+HYSTERIA
+
+Release the madness that lurks in everything. Take off the mask.
+
+Instant, Short
+
+DELIRIUM DELIRIUM DELIRIUM
+
+HARLEQUIN
+
+Castle Policy 782: Responsibility over exorcists with the hysteria blasphemy may be transferred to Temerity Subdivision-\|| in the event of ||||||mania manifesting and spreading to other Exorcists at any point . Re-transfer to Castle is not required.
+
+Passive: Your Hysteria powers do not end early when
+
+you use a different power with the curse tag. Up to
+
+1+½ CAT times per rest, when someone under the
+
+effects of one of your Hysteria powers is within short
+
+range of another valid target and you can see both of
+
+them, you may attempt to roll PSYCHE. On a success,
+
+the current effects of that power affect the new target
+
+without needing to spend an additional burst or reroll
+
+PSYCHE against unwilling targets. Whenever you
+
+trigger this successfully, gain 1 sin and the Apostasy
+
+hook.
+
+Apostasy: Some of your powers may interact with this hook. When this hook fills up, gain the agenda item “Do something risky, regardless of the consequences”. If you did not fulfill this agenda at the end of a session, take 1d3 sin. At the end of a mission roll 1d6. On a 4+, you may remove the agenda item and effect.
+
+If you fill this hook again after it has been filled once and its agenda item hasn’t been removed, you gain the following condition:
+
+Psychosis: Gain +1D on rolls when they are both risky and hard. When the Admin rolls a 2 or lower on the risk die against your actions, it is always much worse than expected, is treated as a 1, and may trigger severe attacks from the Sin. Participating in teamwork has a 1 in 6 chance of afflicting any of your allies who participated in that teamwork with the Apostasy Hook.
+
+Remove this condition after you rest or at the end of the current mission.
+
+APOSTASY
+
+1 Scene, Curse, Short
+
+You put on a convincing performance or rhetoric and distort your target’s sense of reality temporarily. Roll PSYCHE if the target is unwilling, only spending a psyche burst on a success. Select yourself, another living being, or an object within range to be your Red Herring. Select one of the following effects:
+
+-The target finds the Red Herring deliriously funny or hilarious.
+
+-The target becomes unreasonably upset or angry at the Red Herring.
+
+-The target becomes irrationally fearful or scared of the Red Herring.
+
+Gain or grant +1D to the next action that takes advantage of this power. This power may easily affect the parameters of rolls, such as difficulty or risk.
+
+OUTBURST
+
+INFECT
+
+FUGUE DELUDE
+
+1 Scene, Curse, Long, 1/scene
+
+Reach into a living being’s psyche and rip off their inhibition, rolling PSYCHE if a target is unwilling and only spending a psyche burst on a success. They lose control as you take off the mask. That target’s current primary emotion causes them to go into a fervent state, and for the rest of the scene they gain up to ½ CAT of the following effects:
+
+-They lose the ability to focus on specific or complicated tasks.
+
+-Any other supernatural effects impacting their free will or decision making are temporarily nullified.
+
+-They cannot be incapacitated and do not feel pain.
+
+-They begin to dance fervently and uncontrollably.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+Until Rest, Transmute, Adjacent
+
+Instill a lingering psychic virus into an object or living being that you can detonate at any moment. While the target you have touched is within CAT+2 range of you, you know where they are and can see what is in its immediate vicinity. If the target touches or is touched by another potential target, you may trigger the Delirium passive and roll PSYCHE with +1D to attempt to spread it.
+
+To detonate the virus, select one of your powers with the curse tag and trigger it on every valid infected target regardless of their current range to you. For every target affected beyond the first, spend a psyche burst or gain 1d3 sin. You cannot enhance powers used this way through additional bursts, passives, or other abilities.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+.
+
+Entire Hunt, Curse, Short, 1/rest
+
+You insert a single idea into the target’s beliefs that slowly becomes a source of delusion. This sentence must follow the sentence structure below, and you can only add a total of 3 words between both blank areas: Your ____ is/are ____. Ex: Your friends are deceiving you. Your arm is not real. Your house is on fire.
+
+When you first supplant this idea to the target, they may deem the thought as improbable or unlikely. When the pressure rises, this idea may cause the target to act irrationally, as if the idea they were given is a certain truth.
+
+If you fully slash the Apostasy hook while someone is under the effect of this power, the target(s) undergo full blown mania, and may harm themselves or others over this idea. Rolls within a short range of the target become risky by default.
+
+This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+1 Scene, Curse, Short
+
+Pick a target within range. Roll PSYCHE if the target is unwilling, only spending a psyche burst on a success. The target bursts into a cry of uncontrollable emotion. They cannot move faster than a slow crawl from their current location and find it difficult to take deliberate actions without struggle. They also become loud and obvious to anything else that can naturally detect them (graceless beings will not hear or see a Sin under this effect).
+
+This effect ends early on a hostile target if that target takes 3 or more slashes on its execution talisman.
+
+Gain or grant +1D when you or any ally next acts to take advantage of this power. This power may easily affect the parameters of rolls, such as difficulty and risk.
+
+Soundtrack: Monodrama tnbee mix - tnbee, HOYO-MiX 18 19

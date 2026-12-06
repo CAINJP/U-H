@@ -1,0 +1,43 @@
+Kit expansion
+
+The following section contains items all exorcists are licensed to purchase with CAIN scrip (S).
+
+Purchased items are permanently available for an exorcist’s kit during deployment on a mission, and can be pulled out by spending kit points. Scrip can only be spent between missions. Unless an item is consumable, it can only be purchased once at a time and pulled out once during a mission.
+
+You can use the following guide when estimating or improvising the kit cost of items or objects:
+
+Items also have tags:
+
+• Consumable: Once used, this item
+
+is gone forever. Multiple copies of it can be bought.
+
+• Conspicuous: This item or kit is
+
+obvious and stands out.
+
+• Focus: Using these items requires
+
+focus to use. It can’t be used while performing any other activity, in a conflict scene, or if under duress.
+
+• Items may also have range tags
+
+(adjacent, short, long, extreme). An item can only be used within the listed range.
+
+• 0: Very small items or personal
+
+effects that could fit in a coat pocket, like a pen or wallet
+
+• 1: Small item that could fit in a
+
+hand
+
+• 2: Item that requires storage or
+
+both hands, such as a firearm, melee weapon, etc
+
+• 3: Very large item that is heavy,
+
+has to be carried, etc, such as a full backpack, two handed weapon (rifle, sledgehammer, etc), portable generator, medical bag, etc
+
+• 5: Human body

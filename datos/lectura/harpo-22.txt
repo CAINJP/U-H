@@ -1,0 +1,77 @@
+||||||| 20%
+
+The Untempered Blasphemies designated as Expiration, Pugile, and Wave exhibit additional characteristics that set them apart from standard blasphemies. Psychic phenomena, such as drifters and sin variation from these blasphemies, are displayed below.
+
+“DEAD AIR”
+
+Anomaly
+
+A drifter microorganism cloud that is birthed from the concentration of grief and emotions surrounding death within the noosphere. Its existence was originally considered to be a side effect of Expiration users’ powers, mandating that Expiration users serving custodial roles work solo, so as to prevent loss of life. Further research showed that this drifter also manifests near funeral homes and gathers in the basements of hospice facilities. Rather than manifesting directly from Expiration users, they are instinctively compelled to them.
+
+EXECUTION: 5 (cloud)
+
+STRESS INFLICTED: (1-3) 2 stress, (4+) 1 stress.
+
+BEHAVIOR (informs complications and threats): Non- hostile and intangible. Prefers to occupy closed spaces, such as rooms or buildings, but entirely fills spaces of up to 2-3 blocks wherever it manifests. Inhaling it is deadly, and prolonged exposure will kill most mundane humans. Any organic matter or porous materials (wood, plaster, concrete) will slowly begin to decay in its presence.
+
+SPECIAL: Last Breath Takes -3 slashes on its talisman from all sources unless harmed through fire, heat, or a strong air flow. Occupies an entire area of the investigation zone when it manifests. Automatically makes every action in that area risky by default, unless wearing breathing protection of some kind, as you inhale harmful vapors. It can take this reaction alongside any other hostile entities in the scene.
+
+Abhorrent Mutations
+
+Sins born from Pugile users may gain any of the
+
+following features, based on the CAT of the exorcist
+
+that has imagoed. An admin may collaborate with
+
+the imagoed exorcist to select any number of
+
+upgrades, which must have a total value equal to
+
+the CAT+1 of that exorcist. The execution of this sin
+
+grants additional scrip per exorcists on successful
+
+execution or hazard pay equal to the total value of
+
+mutations on it.
+
+“Urchin”
+
+Anomaly
+
+A 4 ft tall spiny drifter that manifests in abandoned urban locations that used to be homeless camps or drug dens. Getting cut by one of these spines can result in severe infections or strange growths.
+
+EXECUTION: 5 (solo) STRESS INFLICTED: (1) 3 stress and osteophytosis affliction, (2-3) 2 stress and osteophytosis affliction, (4+) 2 stress. BEHAVIOR (informs complications and threats): Cannot see, but detects vibrations through the ground or air within a short range. Rolls violently towards creatures it can detect. SPECIAL: Osteophytosis Affliction. Inflict when dealing stress or with a threat. Afflicted exorcist begins to grow painful bony spikes from their skeleton, which deal 2 stress to any allied exorcist that gets within adjacent range of you. Painful, and must be surgically removed post mission.
+
+“Angler”
+
+Anomaly
+
+A massive drifter that manifests when no one is looking, appearing as small single-floor building at the end of streets, or occupying empty lots at night. It leaves a single light on, visible from its windows, to attract unwitting humans into entering.
+
+EXECUTION: 8 (solo) STRESS INFLICTED: (1) 5 stress, (2-3), 4 stress. (4+) 3 stress. BEHAVIOR (informs complications and threats): Does not move, and is indistinguishable from a building until someone physically enters it. Immediately locks all exits once triggered, and attempts to slowly digest prey with acid.
+
+SPECIAL: Shut Maw Any talisman made to escape the Angler gains +4 segments. Deals +1 stress on all reactions to exorcists caught inside of it.
+
+1 Gains +1 Domain option from own list.
+
+1 Gains +3 segments on its execution talisman.
+
+2 Gains +1 Domain from a different sin type.
+
+2 Begins each conflict scene with a 4 slash complication talisman.
+
+3 The hunt for this Sin begins between missions, as it ambushes a CAIN facility by surprise. Pressure begins at 3 for this hunt.
+
+(1) Titan, Walker (solo) ! (the scene is covered in a thick fog or storm if it wasn’t already).
+
+(2-3) Gatherer (horde), Angler, Dog ! , Spindley !
+
+(4-5) Pale Man, Urchin, Neighbor (solo) ! , Hairy Man (solo) ! , Cracked Man (solo)! , Twin (solo) !
+
+(6) Pest (solo), Poltergeist, Gatherer (solo), Skin Light (small group) !, Worm Body (solo) !
+
+When a Wave user puts their powers on full display or when they use the Lighthouse power, drifters are inevitability drawn to them. An admin may make a fate roll on the chart below and select one option from the result to manifest into the scene when needed. Drifters with a ! are from Games for Freaks 2, while others can be found in the core book or on this page. Waves attract two unique drifters to their presence, the Angler and Urchin.
+
+H 42

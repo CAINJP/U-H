@@ -1,0 +1,113 @@
+35 36
+
+When a Pillar sends a Death Squad after you, they’re taking their chance to have you killed in a situation where the deaths of unruly Exorcists can easily be ascribed to a malevolent Sin or the chaos of a hunt.
+
+The level of danger created by such a reckoning depends on your Exorcists’ CAT. Each Pillar sends different enemies after you depending on the height of your CAT, only stepping in themselves at CAT 5.
+
+Each level expands upon the previous levels in the following ways:
+
+• Who does the Pillar send? Do they send underling Exorcists to do their bidding, do they also employ a special enemy type, or do they even step in themselves along with these followers?
+
+• Which Tension Moves can the Death Squad employ? A number of times per hunt equal to your CAT, when the tension talisman fills, the Death Squad can make a Tension Move on top of the one that the Sin makes.
+
+Enemies sent by a Pillar can be executed when their talisman is fully slashed. If you do so, however, your group loses any remaining Loyalty tokens they had for the Pillar who sent them.
+
+Alternatively, they can be let off with an injury and a warning. This way, tokens are not impacted. Either way, they leave the hunt.
+
+When a Death Squad is deployed, answer the following:
+
+• Are the Exorcists aware the Death Squad is also deploying to their hunt?
+
+• If they are, under what guise are they doing so? Are they supposed to be handling a different part of the investigation area? A backup squad?
+
+• What excuse will they put forward to justify their actions after the hunt? How will their Pillar cover for them?
+
+• Do the Exorcists know any of them? Is there an NPC Exorcist keen to be a part of the Death Squad?
+
+DEATH SQUADS
+
+Exorcists (4 slashes)
+
+• Ambush Exorcists
+
+• Introduce an Obstacle
+
+• Escalate the Situation
+
+• Start/Progress a Clock
+
+Exorcists +2 slashes
+
+• Separate an Exorcist
+
+• Involve Authorities
+
+RO Experiment (4
+
+slashes)
+
+• Afflict an Exorcist
+
+ROX ADAM (12 slashes +
+
+pressure)
+
+• Force a Difficult Choice
+
+• Send Minions (see
+
+Exorcists)
+
+CAT 1-2 CAT 3 CAT 4 CAT 5
+
+DEATH SQUADS
+
+COMBINING DIFFERENT ENEMY TYPES
+
+DEATH SQUADS IN THE FINAL CONFLICT
+
+Exorcists
+
+It’s a given of CAIN dogma that Exorcists are not human, and that if they are disobedient and unruly, their death is as natural as the killing of a pest. So, as soon as there is some prerogative to do so, Exorcists full of hatred for their own kind will rapidly turn on their peers — if anything to punish them for grasping at a kind of freedom and personhood they themselves have long since given up on.
+
+Exorcists: Execution talisman 2 (weak duo), 4 (weak group), 6 (experienced group). They have the following features:
+
+• Full of stress and self-loathing. Actions that take advantage of this roll +1D against them.
+
+• When talisman is fully slashed, roll 1d3: (1) Extend talisman by one slash. This can only trigger once.
+
+• Provide 1 (execution talisman 1-5) or 1d3 (execution talisman 6+) scrip and XP if you return their bodies to CAIN post-humously.
+
+Reactions:
+
+Inflict Stress. Attacks with: service weapons, psychic blasts, destructive techniques. (1): 4 stress, (2-3): 3 stress, (4+): 2 stress.
+
+Or: create a complication or threat: Collapse part of a building, unleash a psychic torrent, employ a reality-warping technique, reveal a horrifying sin mark, lose their mind.
+
+In situations where the Sin’s assault coincides with the presence of enemy Exorcists, it’s possible that they also become targets of the Sin or its Traces.
+
+In such cases, the enemy Exorcists act like (additional) Traces, hoping to throw the players into the Sin’s claws or into a horde of smaller foes.
+
+However, when a 6 is rolled on a risk die, attacks from the Sin or its Traces slash the enemy Exorcists’ talisman once and force them to back out of the scene (or execute them if that fully slashes the talisman).
+
+Enemy Exorcists also act like Traces in a conflict with a Blackcoat Pillar.
+
+When enemy Exorcists are present during a hunt, and haven’t been defeated before the final conflict against the Sin arrives, they’ll use one of these tactics:
+
+• If they’re cocky, make them attack the players right before they enter the Sin’s palace. They assume they can finish the job themselves after dealing with the players.
+
+• If they love chaos and danger, add them to the Sin fight, making them function as above, but not having the option to retreat. They take a slash from Sin attacks when a 6 is rolled on a risk die, once per round.
+
+• If they’re cowardly or scheming, make them attack the players right after they’ve executed the Sin. They’ve bided their time to strike until the short window before extraction.
+
+In the case of a Blackcoat Pillar, whom the players will always have to face in a final conflict scene, you can:
+
+• Make the Pillar attack the players right before they enter the Sin’s palace, sure they can deal with the Sin themselves afterwards (This might cause Pressure to increase as the confrontation with the Sin is stalled).
+
+• Replace the Sin fight with a Pillar fight: the Pillar has freshly executed the Sin as the players arrive, and will now do what they came here to do. (This is best foreshadowed to manage player expectations).
+
+• Make the Pillar attack the players after they’ve executed the Sin, taking no chances. (This very mean).
+
+Combining enemies
+
+THE FINAL CONFLICT
