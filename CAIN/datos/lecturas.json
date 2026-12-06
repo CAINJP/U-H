@@ -1,0 +1,2161 @@
+{
+ "archivo/mecanicas/gff4/recreation/00_guia.md": {
+  "pages": [
+   "gff4-40",
+   "gff4-41",
+   "gff4-42",
+   "gff4-43",
+   "gff4-44",
+   "gff4-45"
+  ]
+ },
+ "archivo/mecanicas/gff4/quirks/00_guia.md": {
+  "pages": [
+   "gff4-24",
+   "gff4-25",
+   "gff4-26",
+   "gff4-27",
+   "gff4-28",
+   "gff4-29",
+   "gff4-30",
+   "gff4-31",
+   "gff4-32",
+   "gff4-33",
+   "gff4-34",
+   "gff4-35",
+   "gff4-36"
+  ]
+ },
+ "archivo/mecanicas/gff4/aesthetics/00_guia.md": {
+  "pages": [
+   "gff4-46",
+   "gff4-47"
+  ]
+ },
+ "archivo/mecanicas/core/creacion/00_guia.md": {
+  "pages": [
+   "core-44",
+   "core-45"
+  ]
+ },
+ "archivo/mecanicas/core/kit/00_guia.md": {
+  "pages": [
+   "core-33",
+   "core-78",
+   "core-79",
+   "core-80",
+   "core-81",
+   "core-82",
+   "core-83",
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/mecanicas/core/action_roll/00_guia.md": {
+  "pages": [
+   "core-11",
+   "core-12",
+   "core-13",
+   "core-14",
+   "core-15",
+   "core-16"
+  ]
+ },
+ "archivo/mecanicas/core/caceria/00_guia.md": {
+  "pages": [
+   "core-35",
+   "core-36",
+   "core-37",
+   "core-38",
+   "core-39",
+   "core-40",
+   "core-41",
+   "core-42"
+  ]
+ },
+ "archivo/mecanicas/gff1/virtue_bonds/00_guia.md": {
+  "pages": [
+   "gff1-6",
+   "gff1-7",
+   "gff1-8",
+   "gff1-9",
+   "gff1-10",
+   "gff1-11",
+   "gff1-12"
+  ]
+ },
+ "archivo/mecanicas/meo/blasphemies/00_guia.md": {
+  "pages": [
+   "meo-7",
+   "meo-8",
+   "meo-9",
+   "meo-10",
+   "meo-11",
+   "meo-12",
+   "meo-13"
+  ]
+ },
+ "archivo/mecanicas/meo/agendas/00_guia.md": {
+  "pages": [
+   "meo-4",
+   "meo-5",
+   "meo-6"
+  ]
+ },
+ "archivo/mecanicas/harpo/clearance_4/00_guia.md": {
+  "pages": [
+   "harpo-23",
+   "harpo-24",
+   "harpo-25",
+   "harpo-26",
+   "harpo-27",
+   "harpo-28",
+   "harpo-29",
+   "harpo-30"
+  ]
+ },
+ "archivo/mecanicas/harpo/expanded_traces/00_guia.md": {
+  "pages": [
+   "harpo-55",
+   "harpo-56"
+  ]
+ },
+ "archivo/mecanicas/harpo/special_achievements/00_guia.md": {
+  "pages": [
+   "harpo-73",
+   "harpo-74"
+  ]
+ },
+ "archivo/mecanicas/harpo/cardinal_virtuoso/00_guia.md": {
+  "pages": [
+   "harpo-67",
+   "harpo-68",
+   "harpo-69",
+   "harpo-70",
+   "harpo-71",
+   "harpo-72",
+   "harpo-73",
+   "harpo-74"
+  ]
+ },
+ "archivo/mecanicas/harpo/death_curses/00_guia.md": {
+  "pages": [
+   "harpo-40"
+  ]
+ },
+ "archivo/mecanicas/harpo/untempered_blasphemies/00_guia.md": {
+  "pages": [
+   "harpo-9",
+   "harpo-10",
+   "harpo-11",
+   "harpo-12",
+   "harpo-13",
+   "harpo-14",
+   "harpo-15",
+   "harpo-16",
+   "harpo-17",
+   "harpo-18",
+   "harpo-19",
+   "harpo-20",
+   "harpo-21",
+   "harpo-22"
+  ]
+ },
+ "archivo/mecanicas/harpo/advanced_behaviors/00_guia.md": {
+  "pages": [
+   "harpo-47"
+  ]
+ },
+ "archivo/mecanicas/harpo/xk_blasphemies/00_guia.md": {
+  "pages": [
+   "harpo-31",
+   "harpo-32",
+   "harpo-33",
+   "harpo-34",
+   "harpo-35"
+  ]
+ },
+ "archivo/mecanicas/harpo/unsevered_bond/00_guia.md": {
+  "pages": [
+   "harpo-45"
+  ]
+ },
+ "archivo/mecanicas/harpo/enhancement_board/00_guia.md": {
+  "pages": [
+   "harpo-42",
+   "harpo-43"
+  ]
+ },
+ "archivo/mecanicas/harpo/affinity_trackers/00_guia.md": {
+  "pages": [
+   "harpo-68",
+   "harpo-69",
+   "harpo-70",
+   "harpo-71",
+   "harpo-72"
+  ]
+ },
+ "archivo/mecanicas/harpo/agendas/00_guia.md": {
+  "pages": [
+   "harpo-36",
+   "harpo-37",
+   "harpo-38",
+   "harpo-39"
+  ]
+ },
+ "archivo/mecanicas/harpo/virtues/00_guia.md": {
+  "pages": [
+   "harpo-63",
+   "harpo-64",
+   "harpo-65",
+   "harpo-66"
+  ]
+ },
+ "archivo/mecanicas/harpo/gestation/00_guia.md": {
+  "pages": [
+   "harpo-43",
+   "harpo-44"
+  ]
+ },
+ "archivo/mecanicas/harpo/weapon_bonds/00_guia.md": {
+  "pages": [
+   "harpo-41"
+  ]
+ },
+ "archivo/mecanicas/harpo/expanded_aesthetics/00_guia.md": {
+  "pages": [
+   "harpo-38"
+  ]
+ },
+ "archivo/mecanicas/harpo/ruinous_sins/00_guia.md": {
+  "pages": [
+   "harpo-47"
+  ]
+ },
+ "archivo/mecanicas/harpo/tools_of_trade/00_guia.md": {
+  "pages": [
+   "harpo-44"
+  ]
+ },
+ "archivo/mecanicas/harpo/mnemosyne/00_guia.md": {
+  "pages": [
+   "harpo-57",
+   "harpo-58",
+   "harpo-59",
+   "harpo-60",
+   "harpo-61",
+   "harpo-62"
+  ]
+ },
+ "archivo/mecanicas/harpo/blind_eye/00_guia.md": {
+  "pages": [
+   "harpo-75",
+   "harpo-76",
+   "harpo-77",
+   "harpo-78",
+   "harpo-79",
+   "harpo-80"
+  ]
+ },
+ "archivo/mecanicas/harpo/auxiliary_items/00_guia.md": {
+  "pages": [
+   "harpo-59"
+  ]
+ },
+ "archivo/mecanicas/harpo/boogeyman_kingkiller/00_guia.md": {
+  "pages": [
+   "harpo-58",
+   "harpo-59"
+  ]
+ },
+ "archivo/mecanicas/harpo/gifts_guides/00_guia.md": {
+  "pages": [
+   "harpo-67",
+   "harpo-68",
+   "harpo-69",
+   "harpo-70",
+   "harpo-71",
+   "harpo-72",
+   "harpo-73"
+  ]
+ },
+ "archivo/mecanicas/glory/loyalty/00_guia.md": {
+  "pages": [
+   "glory-22",
+   "glory-23",
+   "glory-24"
+  ]
+ },
+ "archivo/mecanicas/glory/downtime_bonding/00_guia.md": {
+  "pages": [
+   "glory-14"
+  ]
+ },
+ "archivo/mecanicas/glory/duality_break/00_guia.md": {
+  "pages": [
+   "glory-13"
+  ]
+ },
+ "archivo/mecanicas/glory/death_squads/00_guia.md": {
+  "pages": [
+   "glory-25",
+   "glory-26"
+  ]
+ },
+ "archivo/mecanicas/glory/cultural_objects/00_guia.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/mecanicas/glory/wretched_hosts/00_guia.md": {
+  "pages": [
+   "glory-46"
+  ]
+ },
+ "archivo/mecanicas/glory/psychosystemic_objects/00_guia.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/mecanicas/glory/conjoined_sin_marks/00_guia.md": {
+  "pages": [
+   "glory-13"
+  ]
+ },
+ "archivo/mecanicas/glory/agendas/00_guia.md": {
+  "pages": [
+   "glory-15",
+   "glory-52"
+  ]
+ },
+ "archivo/mecanicas/glory/favours/00_guia.md": {
+  "pages": [
+   "glory-48",
+   "glory-49",
+   "glory-50",
+   "glory-51"
+  ]
+ },
+ "archivo/mecanicas/glory/fatal_decree/00_guia.md": {
+  "pages": [
+   "glory-54",
+   "glory-55",
+   "glory-56",
+   "glory-57",
+   "glory-58",
+   "glory-59",
+   "glory-60",
+   "glory-61",
+   "glory-62",
+   "glory-63",
+   "glory-64",
+   "glory-65",
+   "glory-66",
+   "glory-67",
+   "glory-68",
+   "glory-69",
+   "glory-70"
+  ]
+ },
+ "archivo/mecanicas/glory/exorcist_bonds/00_guia.md": {
+  "pages": [
+   "glory-12",
+   "glory-13",
+   "glory-14"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/00_guia.md": {
+  "pages": [
+   "glory-19",
+   "glory-20",
+   "glory-21",
+   "glory-22",
+   "glory-23",
+   "glory-24",
+   "glory-25",
+   "glory-26",
+   "glory-27",
+   "glory-28",
+   "glory-29",
+   "glory-30",
+   "glory-31",
+   "glory-32",
+   "glory-33",
+   "glory-34",
+   "glory-35",
+   "glory-36",
+   "glory-37",
+   "glory-38",
+   "glory-39",
+   "glory-40",
+   "glory-41",
+   "glory-42",
+   "glory-43"
+  ]
+ },
+ "archivo/mecanicas/glory/heat/00_guia.md": {
+  "pages": [
+   "glory-48",
+   "glory-49",
+   "glory-50",
+   "glory-51"
+  ]
+ },
+ "archivo/mecanicas/glory/rebound/00_guia.md": {
+  "pages": [
+   "glory-45"
+  ]
+ },
+ "archivo/mecanicas/gff3/blasphemies/00_guia.md": {
+  "pages": [
+   "gff3-32",
+   "gff3-33",
+   "gff3-34",
+   "gff3-35",
+   "gff3-36",
+   "gff3-37",
+   "gff3-38",
+   "gff3-39"
+  ]
+ },
+ "archivo/mecanicas/gff3/agendas/00_guia.md": {
+  "pages": [
+   "gff3-31"
+  ]
+ },
+ "archivo/virtues/justice.md": {
+  "virtue": {
+   "name": "Justice",
+   "thresholds": [
+    7,
+    17,
+    27
+   ],
+   "tracker": [
+    68,
+    0
+   ]
+  },
+  "pages": [
+   "gff1-7"
+  ]
+ },
+ "archivo/virtues/faith.md": {
+  "virtue": {
+   "name": "Faith",
+   "thresholds": [
+    5,
+    18,
+    30
+   ],
+   "tracker": [
+    68,
+    1
+   ]
+  },
+  "pages": [
+   "gff1-8"
+  ]
+ },
+ "archivo/virtues/charity.md": {
+  "virtue": {
+   "name": "Charity",
+   "thresholds": [
+    4,
+    14,
+    24
+   ],
+   "tracker": [
+    69,
+    0
+   ]
+  },
+  "pages": [
+   "gff1-9"
+  ]
+ },
+ "archivo/virtues/fortitude.md": {
+  "virtue": {
+   "name": "Fortitude",
+   "thresholds": [
+    10,
+    20,
+    40
+   ],
+   "tracker": [
+    69,
+    1
+   ]
+  },
+  "pages": [
+   "gff1-10"
+  ]
+ },
+ "archivo/virtues/hope.md": {
+  "virtue": {
+   "name": "Hope",
+   "thresholds": [
+    7,
+    16,
+    26
+   ],
+   "tracker": [
+    70,
+    0
+   ]
+  },
+  "pages": [
+   "gff1-11"
+  ]
+ },
+ "archivo/virtues/prudence.md": {
+  "virtue": {
+   "name": "Prudence",
+   "thresholds": [
+    5,
+    17,
+    29
+   ],
+   "tracker": [
+    70,
+    1
+   ]
+  },
+  "pages": [
+   "gff1-12"
+  ]
+ },
+ "archivo/virtues/harpocrates/chastity.md": {
+  "virtue": {
+   "name": "Chastity",
+   "thresholds": [
+    9,
+    19,
+    33
+   ],
+   "tracker": [
+    71,
+    0
+   ]
+  },
+  "pages": [
+   "harpo-64"
+  ]
+ },
+ "archivo/virtues/harpocrates/sobriety.md": {
+  "virtue": {
+   "name": "Sobriety",
+   "thresholds": [
+    8,
+    16,
+    28
+   ],
+   "tracker": [
+    71,
+    1
+   ]
+  },
+  "pages": [
+   "harpo-65"
+  ]
+ },
+ "archivo/virtues/harpocrates/absolution.md": {
+  "virtue": {
+   "name": "Absolution",
+   "thresholds": [
+    9,
+    18,
+    35
+   ],
+   "tracker": [
+    72,
+    0
+   ]
+  },
+  "pages": [
+   "harpo-66"
+  ]
+ },
+ "archivo/agendas/core/beast.md": {
+  "pages": [
+   "core-46"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Insects!!!",
+   "I’ll take you down with me",
+   "Rule of Nature",
+   "Red Muscle",
+   "Bare Teeth"
+  ]
+ },
+ "archivo/agendas/core/doomed.md": {
+  "pages": [
+   "core-46"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Xenoflesh",
+   "Humanity’s Last Breath",
+   "Quickening",
+   "Sympathetic Mutation",
+   "Metamorphosis"
+  ]
+ },
+ "archivo/agendas/core/firebug.md": {
+  "pages": [
+   "core-47"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Jack!",
+   "Always a Way",
+   "Oilfinger",
+   "Extra Parts",
+   "Weak Spot"
+  ]
+ },
+ "archivo/agendas/core/guardian.md": {
+  "pages": [
+   "core-47"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Iron Wall",
+   "The Excessive Agony of Moving Forward",
+   "Castle",
+   "Centerweight",
+   "Painkiller"
+  ]
+ },
+ "archivo/agendas/core/loner.md": {
+  "pages": [
+   "core-47"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Dust to Dust",
+   "Silent Strike",
+   "I’ll Do It Myself",
+   "Rook",
+   "It’s Nothing"
+  ]
+ },
+ "archivo/agendas/core/hardline.md": {
+  "pages": [
+   "core-48"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Black Suit",
+   "Mea Culpa",
+   "Eliminate the Stain",
+   "Single Minded",
+   "By the Book"
+  ]
+ },
+ "archivo/agendas/core/machine.md": {
+  "pages": [
+   "core-48"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "The Work",
+   "Brain Burst",
+   "Second Wind",
+   "Overtime",
+   "Neat Little Universe"
+  ]
+ },
+ "archivo/agendas/core/departed.md": {
+  "pages": [
+   "core-48"
+  ],
+  "terms": []
+ },
+ "archivo/agendas/core/moth.md": {
+  "pages": [
+   "core-49"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Psyche Jewel",
+   "Alienation",
+   "Rapture",
+   "Larval",
+   "Unveil"
+  ]
+ },
+ "archivo/agendas/core/temperance.md": {
+  "pages": [
+   "core-49"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Healer",
+   "Focused",
+   "Savior Complex",
+   "Care",
+   "Gentleness"
+  ]
+ },
+ "archivo/agendas/core/torch.md": {
+  "pages": [
+   "core-49"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Joy Luck",
+   "Hot Blooded",
+   "Font of Power",
+   "Recollect",
+   "Strive"
+  ]
+ },
+ "archivo/agendas/core/shadow.md": {
+  "pages": [
+   "core-50"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Catch Up",
+   "Synchronize",
+   "You Can’t Die Now",
+   "Shadow Seed",
+   "Pincer Technique"
+  ]
+ },
+ "archivo/agendas/core/sorcerer.md": {
+  "pages": [
+   "core-50"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Perfect Technique",
+   "Cantrip",
+   "Finishing Move",
+   "Mimic Technique",
+   "Weave"
+  ]
+ },
+ "archivo/agendas/core/survivor.md": {
+  "pages": [
+   "core-50"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Will to Live"
+  ]
+ },
+ "archivo/agendas/core/songbird.md": {
+  "pages": [
+   "core-51"
+  ],
+  "terms": [
+   "Normal (+1 XP)",
+   "Destacado (+1 XP)",
+   "Codependency",
+   "Spiral",
+   "Strings",
+   "White Fiber",
+   "Fascination"
+  ]
+ },
+ "archivo/agendas/core/demon.md": {
+  "pages": [
+   "core-51"
+  ],
+  "terms": [
+   "Black Market Stims",
+   "Supplier Connections",
+   "Shady Lender",
+   "Heartless",
+   "Spotless"
+  ]
+ },
+ "archivo/agendas/harpo/pararomantic.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "6th Sense",
+   "Paramour",
+   "Twisted Psyche",
+   "Oddity",
+   "Inverted Clarity"
+  ]
+ },
+ "archivo/agendas/harpo/needle.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Surgical Precision",
+   "Ockham’s Broadsword",
+   "Clean Exit",
+   "Crow’s Eye",
+   "The Thread"
+  ]
+ },
+ "archivo/agendas/harpo/mentor.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Over the Shoulder",
+   "Experienced",
+   "Measured Hand",
+   "The Long Game",
+   "Second Opinion"
+  ]
+ },
+ "archivo/agendas/harpo/maw.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Insatiable",
+   "Long Pig",
+   "Gullet",
+   "The Late Worm",
+   "That Fleeting Taste"
+  ]
+ },
+ "archivo/agendas/harpo/persecutor.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "I, Witchfinder",
+   "Jury, Executioner",
+   "Exhibit A",
+   "Broken Clocks Twice a Day",
+   "Weighted Judgment"
+  ]
+ },
+ "archivo/agendas/harpo/wronged.md": {
+  "pages": [
+   "harpo-36"
+  ],
+  "terms": []
+ },
+ "archivo/agendas/harpo/scum.md": {
+  "pages": [
+   "harpo-37"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Schadenfreude",
+   "Heart of Copper",
+   "Swindle",
+   "Leech",
+   "Despised"
+  ]
+ },
+ "archivo/agendas/harpo/mortician.md": {
+  "pages": [
+   "harpo-37"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Cold Comfort",
+   "Quiet Work",
+   "Memento Mori",
+   "Tag & Bag",
+   "Pallor"
+  ]
+ },
+ "archivo/agendas/harpo/ordained.md": {
+  "pages": [
+   "harpo-37"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Angel Numbers",
+   "Deliverance",
+   "Confessional",
+   "Destiny’s Plaything",
+   "Flaming Sword of Judgment"
+  ]
+ },
+ "archivo/agendas/harpo/phantom.md": {
+  "pages": [
+   "harpo-37"
+  ],
+  "terms": []
+ },
+ "archivo/agendas/harpo/zealot.md": {
+  "pages": [
+   "harpo-37"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Anthropoid",
+   "Darwinism",
+   "Iron Veins",
+   "When Heaven Burns",
+   "Not Your Savior"
+  ]
+ },
+ "archivo/agendas/harpo/drudge.md": {
+  "pages": [
+   "harpo-38"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Clogging the Drain",
+   "Background Character",
+   "Thankless Job",
+   "Clock Out",
+   "Indifference"
+  ]
+ },
+ "archivo/agendas/harpo/pixie.md": {
+  "pages": [
+   "harpo-38"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "KiraKira!",
+   "Sugarcoat",
+   "Whirling Candy",
+   "Pastel Smile",
+   "Paper Doll"
+  ]
+ },
+ "archivo/agendas/harpo/idealist.md": {
+  "pages": [
+   "harpo-38"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "The Stars Between You and I",
+   "Glittering Hearts",
+   "Equal Under Heaven",
+   "Pacifist",
+   "I Remember, And She’s Smiling"
+  ]
+ },
+ "archivo/agendas/harpo/victim.md": {
+  "pages": [
+   "harpo-38"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Defeatist",
+   "Inevitable",
+   "Numb",
+   "Damsel",
+   "Please, Just This Once..."
+  ]
+ },
+ "archivo/agendas/harpo/queenbee.md": {
+  "pages": [
+   "harpo-38"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Wardrobe",
+   "Backhand",
+   "Lackey",
+   "Mean Girl",
+   "Flawless"
+  ]
+ },
+ "archivo/agendas/harpo/harbinger.md": {
+  "pages": [
+   "harpo-39"
+  ],
+  "terms": [
+   "Change the Future"
+  ]
+ },
+ "archivo/agendas/harpo/shrew.md": {
+  "pages": [
+   "harpo-39"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Venomous",
+   "Critical",
+   "Blunt",
+   "Cornered Animal",
+   "Unsatisfied"
+  ]
+ },
+ "archivo/agendas/harpo/ophelia.md": {
+  "pages": [
+   "harpo-39"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Drifting",
+   "Drowning",
+   "Magpie’s Nest",
+   "Pale Garden",
+   "Deep End"
+  ]
+ },
+ "archivo/agendas/harpo/gumshoe.md": {
+  "pages": [
+   "harpo-39"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "The Big Heat",
+   "Just One More Thing...",
+   "The Long Goodbye",
+   "Asphalt Jungle",
+   "Maltese Falcon"
+  ]
+ },
+ "archivo/agendas/harpo/puritan.md": {
+  "pages": [
+   "harpo-39"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Unsightly",
+   "Punishment Engine",
+   "Filth Destroyer",
+   "Proselytize",
+   "Valley of the Shadow of Death"
+  ]
+ },
+ "archivo/agendas/glory/maniac_genius.md": {
+  "pages": [
+   "glory-15"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Go, My Creation!",
+   "Overcharge",
+   "You Dare Turn Against Me?!",
+   "A Canvas for My Genius",
+   "Evil Pills"
+  ]
+ },
+ "archivo/agendas/glory/moongazer.md": {
+  "pages": [
+   "glory-15"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Près De Toi",
+   "Capulet",
+   "A Dream at Night",
+   "The Terror of Being Known",
+   "Finalissima Luna"
+  ]
+ },
+ "archivo/agendas/glory/doppelganger.md": {
+  "pages": [
+   "glory-15"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado"
+  ]
+ },
+ "archivo/agendas/glory/rebound.md": {
+  "pages": [
+   "glory-45"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Chop Shop",
+   "Thriller",
+   "All the Small Things",
+   "Zombie",
+   "Earth Locker"
+  ]
+ },
+ "archivo/agendas/glory/minion.md": {
+  "pages": [
+   "glory-52"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "A Little Gift from Upper Management",
+   "Play Both Sides",
+   "Crawl Another Day",
+   "Nepotism",
+   "Snitch"
+  ]
+ },
+ "archivo/agendas/glory/lieutenant.md": {
+  "pages": [
+   "glory-52"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Killing in the Name of",
+   "Black Falcon",
+   "Mouthpiece",
+   "Emissary",
+   "Ultima Uniform"
+  ]
+ },
+ "archivo/agendas/glory/grudge.md": {
+  "pages": [
+   "glory-52"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Bleeding Wolf",
+   "Let It Rain",
+   "Never Forget a Face",
+   "Saboteur",
+   "Mirror Match"
+  ]
+ },
+ "archivo/agendas/glory/phantom.md": {
+  "pages": [
+   "glory-52"
+  ],
+  "terms": [
+   "Destacado",
+   "Rogue Actor.",
+   "A Regrettable Affair.",
+   "The Hand Over Your Head.",
+   "Underworld Logistics.",
+   "Picaro."
+  ]
+ },
+ "archivo/agendas/gff3/doll.md": {
+  "pages": [
+   "gff3-31"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Flop",
+   "Soft",
+   "Pincushion",
+   "Tagalong",
+   "Daydream"
+  ]
+ },
+ "archivo/agendas/gff3/cradle.md": {
+  "pages": [
+   "gff3-31"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Matriphagy",
+   "Coddle",
+   "Fragile",
+   "Sin Eater",
+   "Offering"
+  ]
+ },
+ "archivo/agendas/gff3/broken.md": {
+  "pages": [
+   "gff3-31"
+  ],
+  "terms": []
+ },
+ "archivo/agendas/meo/pathfinder.md": {
+  "pages": [
+   "meo-4"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Wanderlust",
+   "Cartographer",
+   "Local Customs",
+   "Well-Traveled",
+   "Internal Compass"
+  ]
+ },
+ "archivo/agendas/meo/scholar.md": {
+  "pages": [
+   "meo-5"
+  ],
+  "terms": [
+   "No resaltado",
+   "Resaltado",
+   "Lecture",
+   "Scribe",
+   "Knowledge is Power",
+   "Scathe",
+   "Study Hall"
+  ]
+ },
+ "archivo/agendas/meo/gambler.md": {
+  "pages": [
+   "meo-6"
+  ],
+  "terms": [
+   "Rigged Game",
+   "Counting Cards",
+   "All In",
+   "Hedged Bet",
+   "Cash Out"
+  ]
+ },
+ "archivo/blasphemies/tension.md": {
+  "pages": [
+   "core-54",
+   "core-55",
+   "gff4-24"
+  ],
+  "terms": [
+   "Iron Soul",
+   "Aegis",
+   "Stasis",
+   "Severance",
+   "Malleate",
+   "Fortress"
+  ]
+ },
+ "archivo/blasphemies/ardence.md": {
+  "pages": [
+   "core-56",
+   "core-57",
+   "gff4-26"
+  ],
+  "terms": [
+   "Poderes",
+   "Fury",
+   "Void",
+   "Hell",
+   "Sabre",
+   "Storm"
+  ]
+ },
+ "archivo/blasphemies/flux.md": {
+  "pages": [
+   "core-58",
+   "core-59",
+   "gff4-25"
+  ],
+  "terms": [
+   "Temporal Instability",
+   "Poderes",
+   "Reversal",
+   "Stop",
+   "Quickening",
+   "Schism",
+   "Stutter"
+  ]
+ },
+ "archivo/blasphemies/vector.md": {
+  "pages": [
+   "core-60",
+   "core-61",
+   "gff4-27"
+  ],
+  "terms": [
+   "Poderes",
+   "Fling",
+   "Lift",
+   "Current",
+   "Bullet",
+   "Finesse"
+  ]
+ },
+ "archivo/blasphemies/gate.md": {
+  "pages": [
+   "core-62",
+   "core-63",
+   "gff4-28"
+  ],
+  "terms": [
+   "Poderes",
+   "Tear",
+   "Pinch",
+   "Bloom",
+   "Maze",
+   "Transmission"
+  ]
+ },
+ "archivo/blasphemies/smother.md": {
+  "pages": [
+   "core-64",
+   "core-65",
+   "gff4-28"
+  ],
+  "terms": [
+   "Poderes",
+   "Hollow",
+   "Abstract",
+   "Smooth",
+   "Dark Age",
+   "Blind"
+  ]
+ },
+ "archivo/blasphemies/whisper.md": {
+  "pages": [
+   "core-66",
+   "core-67",
+   "gff4-29"
+  ],
+  "terms": [
+   "Poderes",
+   "Omen",
+   "Shiver",
+   "Dissect",
+   "Precognition",
+   "Omnipresence"
+  ]
+ },
+ "archivo/blasphemies/edit.md": {
+  "pages": [
+   "core-68",
+   "core-69",
+   "gff4-29"
+  ],
+  "terms": [
+   "Poderes",
+   "Uniform",
+   "Absurd",
+   "Utility",
+   "Copy",
+   "Filter"
+  ]
+ },
+ "archivo/blasphemies/bind.md": {
+  "pages": [
+   "core-70",
+   "core-71",
+   "gff4-30",
+   "gff4-31",
+   "gff4-32",
+   "gff4-33"
+  ],
+  "terms": [
+   "Poderes",
+   "Horde Spirit",
+   "Forbidden Spirit",
+   "Hunter Spirit",
+   "Surrender",
+   "Penumbra"
+  ]
+ },
+ "archivo/blasphemies/palace.md": {
+  "pages": [
+   "core-72",
+   "core-73",
+   "gff4-34"
+  ],
+  "terms": [
+   "Poderes",
+   "Cellar",
+   "Library",
+   "Foyer",
+   "Parlor",
+   "Bar"
+  ]
+ },
+ "archivo/blasphemies/jaunt.md": {
+  "pages": [
+   "core-74",
+   "core-75",
+   "gff4-35"
+  ],
+  "terms": [
+   "Pasiva",
+   "Poderes",
+   "Possession",
+   "Geist",
+   "Threads",
+   "Desecrate",
+   "Passenger"
+  ]
+ },
+ "archivo/blasphemies/sympathy.md": {
+  "pages": [
+   "core-76",
+   "core-77",
+   "gff4-36"
+  ],
+  "terms": [
+   "Tabla de resonancia (1d3 / 1d6)",
+   "Poderes",
+   "Amplify",
+   "Bond",
+   "Psychometry",
+   "Diplomacy",
+   "Alliance"
+  ]
+ },
+ "archivo/blasphemies/tongue.md": {
+  "pages": [
+   "gff3-32",
+   "gff3-33",
+   "gff4-27"
+  ],
+  "terms": [
+   "Escalada por repetición",
+   "Poderes",
+   "Bang",
+   "Silence",
+   "Narrate",
+   "Die",
+   "Snap, Click, Pop"
+  ]
+ },
+ "archivo/blasphemies/track.md": {
+  "pages": [
+   "gff3-34",
+   "gff3-35",
+   "gff4-29"
+  ],
+  "terms": [
+   "Poderes",
+   "Vibe",
+   "Shuffle",
+   "Boost",
+   "Title"
+  ]
+ },
+ "archivo/blasphemies/wire.md": {
+  "pages": [
+   "gff3-36",
+   "gff3-37",
+   "gff4-34"
+  ],
+  "terms": [
+   "Poderes",
+   "Terminal",
+   "Deck",
+   "Disk",
+   "Surge",
+   "Call"
+  ]
+ },
+ "archivo/blasphemies/mother.md": {
+  "pages": [
+   "gff3-38",
+   "gff3-39",
+   "gff4-36"
+  ],
+  "terms": [
+   "Mother’s Embrace",
+   "Marcas",
+   "Unravel",
+   "Polyp",
+   "Knot",
+   "Colony",
+   "Coil"
+  ]
+ },
+ "archivo/blasphemies/marching_ever_onward/gravity.md": {
+  "pages": [
+   "meo-8",
+   "meo-9"
+  ],
+  "terms": [
+   "Orbit",
+   "Star",
+   "Comet",
+   "Moon",
+   "Meteor",
+   "Atmosphere"
+  ]
+ },
+ "archivo/blasphemies/marching_ever_onward/author.md": {
+  "pages": [
+   "meo-10",
+   "meo-11"
+  ],
+  "terms": [
+   "Pasiva",
+   "Storyteller",
+   "Bleed",
+   "Lie",
+   "Deus Ex Machina",
+   "Truth — Touch",
+   "Truth — Read",
+   "Immersion",
+   "Sight — Touch",
+   "Sound — Touch",
+   "Conflict",
+   "Fire — Touch",
+   "Blizzard — Touch",
+   "Thunder — Touch",
+   "Chapter",
+   "Lose — Touch",
+   "Find — Touch",
+   "Palabra inicial: Push",
+   "Touch",
+   "Read"
+  ]
+ },
+ "archivo/blasphemies/marching_ever_onward/weaver.md": {
+  "pages": [
+   "meo-12",
+   "meo-13"
+  ],
+  "terms": [
+   "Tangle",
+   "Warp",
+   "Trim",
+   "Weft",
+   "Needle",
+   "Dye"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/hysteria.md": {
+  "pages": [
+   "harpo-10"
+  ],
+  "terms": [
+   "Delirium",
+   "Harlequin",
+   "Fugue",
+   "Infect",
+   "Delude",
+   "Outburst",
+   "Apostasy"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/guilt.md": {
+  "pages": [
+   "harpo-11"
+  ],
+  "terms": [
+   "Burden",
+   "Fizzle",
+   "Martyr",
+   "Heavy",
+   "Blame",
+   "Collapse"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/revulsion.md": {
+  "pages": [
+   "harpo-12"
+  ],
+  "terms": [
+   "Putrid",
+   "Isolate",
+   "Spew",
+   "Contaminate",
+   "Repel",
+   "Overwhelm"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/valence.md": {
+  "pages": [
+   "harpo-13"
+  ],
+  "terms": [
+   "Adept",
+   "Catalyze",
+   "Dissolve",
+   "Temper",
+   "Alchemy",
+   "Fuse",
+   "Hubris"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/roar.md": {
+  "pages": [
+   "harpo-14"
+  ],
+  "terms": [
+   "Sensitive",
+   "Chorus",
+   "Resonate",
+   "Concuss",
+   "Tune",
+   "Ring",
+   "Tinnitus"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/witness.md": {
+  "pages": [
+   "harpo-15"
+  ],
+  "terms": [
+   "Xanthous",
+   "Confessional",
+   "Sanctify",
+   "Chant",
+   "Glare",
+   "Redact"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/physic.md": {
+  "pages": [
+   "harpo-16"
+  ],
+  "terms": [
+   "Bloodhound",
+   "Cure",
+   "Mend",
+   "Wound",
+   "Remove",
+   "Synchronize",
+   "Necrosis"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/severed.md": {
+  "pages": [
+   "harpo-17"
+  ],
+  "terms": [
+   "Split",
+   "Multiply",
+   "Parade",
+   "Cleave",
+   "Pass",
+   "Abel"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/somnia.md": {
+  "pages": [
+   "harpo-18"
+  ],
+  "terms": [
+   "Hypnos",
+   "Surreal",
+   "Haze",
+   "Manifest",
+   "Lull",
+   "Daydream"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/expiration.md": {
+  "pages": [
+   "harpo-19"
+  ],
+  "terms": [
+   "Exhale",
+   "Incense",
+   "Repose",
+   "Oxide",
+   "Bloat",
+   "Decompose",
+   "Dead Air"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/pugile.md": {
+  "pages": [
+   "harpo-20"
+  ],
+  "terms": [
+   "Disgraced",
+   "Implode",
+   "Apotheosis",
+   "Fusillade",
+   "Accelerate",
+   "Stain",
+   "Metamorphosis"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/untempered/wave.md": {
+  "pages": [
+   "harpo-21",
+   "harpo-22"
+  ],
+  "terms": [
+   "Wellspring",
+   "Lighthouse",
+   "Drain",
+   "Pressure",
+   "Pattern",
+   "Breach"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/erudition.md": {
+  "pages": [
+   "harpo-24",
+   "harpo-26"
+  ],
+  "terms": [
+   "As Above",
+   "Deduce",
+   "Rumor",
+   "Confluence",
+   "Mindwalk",
+   "Codex"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/enigmata.md": {
+  "pages": [
+   "harpo-25",
+   "harpo-26"
+  ],
+  "terms": [
+   "So Below",
+   "Descent",
+   "Cipher",
+   "Sink",
+   "Leak",
+   "Riddle",
+   "Mnemos"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/bloom.md": {
+  "pages": [
+   "harpo-27"
+  ],
+  "terms": [
+   "As Within",
+   "Bouquet",
+   "Metastasize",
+   "Scion",
+   "Blossom",
+   "Pollen"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/husk.md": {
+  "pages": [
+   "harpo-28"
+  ],
+  "terms": [
+   "So Without",
+   "Chaff",
+   "Shell",
+   "Thin",
+   "Molt",
+   "Disembowel",
+   "Dread"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/bonbon.md": {
+  "pages": [
+   "harpo-29"
+  ],
+  "terms": [
+   "As The Universe",
+   "Addiction",
+   "Crunch",
+   "Influence",
+   "Captivate",
+   "Spike",
+   "Overdose"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/clearance_4/melt.md": {
+  "pages": [
+   "harpo-30"
+  ],
+  "terms": [
+   "So The Soul",
+   "Caustic",
+   "Slip",
+   "Soften",
+   "Toxin",
+   "Cloud"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/xk/conquest.md": {
+  "pages": [
+   "harpo-32"
+  ],
+  "terms": [
+   "White Horse",
+   "Command",
+   "Anchor",
+   "Tame",
+   "Territory",
+   "Pestilence"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/xk/war.md": {
+  "pages": [
+   "harpo-33"
+  ],
+  "terms": [
+   "Red Horse",
+   "Spear",
+   "Weapon",
+   "Detonate",
+   "Bellum",
+   "Tacticus"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/xk/famine.md": {
+  "pages": [
+   "harpo-34"
+  ],
+  "terms": [
+   "Black Horse",
+   "Scarcity",
+   "Desiccate",
+   "Empty",
+   "Flock",
+   "Amicide"
+  ]
+ },
+ "archivo/blasphemies/harpocrates/xk/death.md": {
+  "pages": [
+   "harpo-35"
+  ],
+  "terms": [
+   "Pale Horse",
+   "Fate",
+   "Entropy",
+   "Sap",
+   "Empathy",
+   "Obliteration"
+  ]
+ },
+ "archivo/documentacion/cain.md": {
+  "pages": [
+   "core-6",
+   "core-7",
+   "core-8",
+   "core-9",
+   "core-98",
+   "core-99",
+   "core-100"
+  ]
+ },
+ "archivo/documentacion/psychic_sea.md": {
+  "pages": [
+   "core-6",
+   "core-7",
+   "core-8",
+   "core-27",
+   "core-29",
+   "core-101",
+   "core-102"
+  ]
+ },
+ "archivo/documentacion/exorcists.md": {
+  "pages": [
+   "core-20",
+   "core-21",
+   "core-22",
+   "core-23",
+   "core-24",
+   "core-25",
+   "core-26",
+   "core-27",
+   "core-28",
+   "core-29",
+   "core-30",
+   "core-31",
+   "core-32"
+  ]
+ },
+ "archivo/mecanicas/core/talismans/00_guia.md": {
+  "pages": [
+   "core-17"
+  ]
+ },
+ "archivo/mecanicas/core/category/00_guia.md": {
+  "pages": [
+   "core-18",
+   "core-19"
+  ]
+ },
+ "archivo/mecanicas/core/skills/00_guia.md": {
+  "pages": [
+   "core-22",
+   "core-23",
+   "core-24",
+   "core-25"
+  ]
+ },
+ "archivo/mecanicas/core/psyche/00_guia.md": {
+  "pages": [
+   "core-26",
+   "core-27",
+   "core-28"
+  ]
+ },
+ "archivo/mecanicas/core/sin_overflow/00_guia.md": {
+  "pages": [
+   "core-29",
+   "core-30"
+  ]
+ },
+ "archivo/mecanicas/core/injuries/00_guia.md": {
+  "pages": [
+   "core-31",
+   "core-32"
+  ]
+ },
+ "archivo/mecanicas/core/sin_marks/00_guia.md": {
+  "pages": [
+   "core-86",
+   "core-87"
+  ]
+ },
+ "archivo/mecanicas/core/blasphemies/00_guia.md": {
+  "pages": [
+   "core-52",
+   "core-53"
+  ]
+ },
+ "archivo/equipment/aesthetics.md": {
+  "pages": [
+   "core-78",
+   "core-79"
+  ]
+ },
+ "archivo/equipment/posesiones.md": {
+  "pages": [
+   "core-78",
+   "core-79",
+   "core-80",
+   "core-81",
+   "core-82",
+   "core-83",
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/equipment/kit.md": {
+  "pages": [
+   "core-33",
+   "core-78"
+  ]
+ },
+ "archivo/equipment/comfort_career.md": {
+  "pages": [
+   "core-79",
+   "core-80"
+  ]
+ },
+ "archivo/equipment/scrip.md": {
+  "pages": [
+   "core-33",
+   "core-78"
+  ]
+ },
+ "archivo/equipment/consumibles.md": {
+  "pages": [
+   "core-78",
+   "core-79",
+   "core-80",
+   "core-81",
+   "core-82",
+   "core-83",
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/equipment/cardinal_virtuoso.md": {
+  "pages": [
+   "harpo-72"
+  ]
+ },
+ "archivo/equipment/00_catalog.md": {
+  "pages": [
+   "core-78",
+   "core-79",
+   "core-80",
+   "core-81",
+   "core-82",
+   "core-83",
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/equipment/possessions.md": {
+  "pages": [
+   "core-78",
+   "core-79",
+   "core-80",
+   "core-81",
+   "core-82",
+   "core-83",
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/equipment/service_weapons.md": {
+  "pages": [
+   "core-84",
+   "core-85"
+  ]
+ },
+ "archivo/equipment/glory/00_registro.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/arcade_machine_access.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/griefworm_cassette_tape.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/exo_graphic_number_magazine.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/xo_magazine.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/my_pretty_exorcist_gachapon.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/cultural/seer_issue_cassette_player.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/red_square.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/protocol_cassette_tape.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/beautiful_images.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/repetitive_cassette_tape.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/defiant_message.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/equipment/glory/psychosystemic/surrogate_doll.md": {
+  "pages": [
+   "glory-16"
+  ]
+ },
+ "archivo/mecanicas/gff4/recreation/gym_access.md": {
+  "pages": [
+   "gff4-42"
+  ]
+ },
+ "archivo/mecanicas/gff4/recreation/kitchen_access.md": {
+  "pages": [
+   "gff4-41"
+  ]
+ },
+ "archivo/mecanicas/gff4/recreation/lounge_access.md": {
+  "pages": [
+   "gff4-45"
+  ]
+ },
+ "archivo/mecanicas/gff4/recreation/lab_access.md": {
+  "pages": [
+   "gff4-43"
+  ]
+ },
+ "archivo/mecanicas/gff4/recreation/surface_access.md": {
+  "pages": [
+   "gff4-44"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/y_l_wang.md": {
+  "pages": [
+   "glory-34",
+   "glory-35",
+   "glory-36"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/giulia_fumagalli.md": {
+  "pages": [
+   "glory-31",
+   "glory-32",
+   "glory-33"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/rox_adam.md": {
+  "pages": [
+   "glory-28",
+   "glory-29",
+   "glory-30"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/saturday_cheung.md": {
+  "pages": [
+   "glory-37",
+   "glory-38",
+   "glory-39"
+  ]
+ },
+ "archivo/mecanicas/glory/blackcoat_pillars/griefworm.md": {
+  "pages": [
+   "glory-40",
+   "glory-41",
+   "glory-42"
+  ]
+ },
+ "archivo/supplements/quirks.md": {
+  "pages": [
+   "gff4-24",
+   "gff4-25",
+   "gff4-26",
+   "gff4-27",
+   "gff4-28",
+   "gff4-29",
+   "gff4-30",
+   "gff4-31",
+   "gff4-32",
+   "gff4-33",
+   "gff4-34",
+   "gff4-35",
+   "gff4-36",
+   "gff4-40",
+   "gff4-41",
+   "gff4-42",
+   "gff4-43",
+   "gff4-44",
+   "gff4-45"
+  ]
+ }
+}

@@ -1,0 +1,3094 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "path": "archivo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/00_indice.md",
+      "type": "file",
+      "size": 3087
+    },
+    {
+      "path": "archivo/agendas/core",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/core/00_registro.md",
+      "type": "file",
+      "size": 517
+    },
+    {
+      "path": "archivo/agendas/core/beast.md",
+      "type": "file",
+      "size": 934
+    },
+    {
+      "path": "archivo/agendas/core/demon.md",
+      "type": "file",
+      "size": 857
+    },
+    {
+      "path": "archivo/agendas/core/departed.md",
+      "type": "file",
+      "size": 425
+    },
+    {
+      "path": "archivo/agendas/core/doomed.md",
+      "type": "file",
+      "size": 1183
+    },
+    {
+      "path": "archivo/agendas/core/firebug.md",
+      "type": "file",
+      "size": 1011
+    },
+    {
+      "path": "archivo/agendas/core/guardian.md",
+      "type": "file",
+      "size": 907
+    },
+    {
+      "path": "archivo/agendas/core/hardline.md",
+      "type": "file",
+      "size": 883
+    },
+    {
+      "path": "archivo/agendas/core/loner.md",
+      "type": "file",
+      "size": 1249
+    },
+    {
+      "path": "archivo/agendas/core/machine.md",
+      "type": "file",
+      "size": 1071
+    },
+    {
+      "path": "archivo/agendas/core/moth.md",
+      "type": "file",
+      "size": 927
+    },
+    {
+      "path": "archivo/agendas/core/shadow.md",
+      "type": "file",
+      "size": 971
+    },
+    {
+      "path": "archivo/agendas/core/songbird.md",
+      "type": "file",
+      "size": 1039
+    },
+    {
+      "path": "archivo/agendas/core/sorcerer.md",
+      "type": "file",
+      "size": 1150
+    },
+    {
+      "path": "archivo/agendas/core/survivor.md",
+      "type": "file",
+      "size": 324
+    },
+    {
+      "path": "archivo/agendas/core/temperance.md",
+      "type": "file",
+      "size": 977
+    },
+    {
+      "path": "archivo/agendas/core/torch.md",
+      "type": "file",
+      "size": 1011
+    },
+    {
+      "path": "archivo/agendas/gff3",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/gff3/00_registro.md",
+      "type": "file",
+      "size": 193
+    },
+    {
+      "path": "archivo/agendas/gff3/broken.md",
+      "type": "file",
+      "size": 514
+    },
+    {
+      "path": "archivo/agendas/gff3/cradle.md",
+      "type": "file",
+      "size": 1213
+    },
+    {
+      "path": "archivo/agendas/gff3/doll.md",
+      "type": "file",
+      "size": 1137
+    },
+    {
+      "path": "archivo/agendas/glory",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/glory/00_registro.md",
+      "type": "file",
+      "size": 352
+    },
+    {
+      "path": "archivo/agendas/glory/doppelganger.md",
+      "type": "file",
+      "size": 757
+    },
+    {
+      "path": "archivo/agendas/glory/grudge.md",
+      "type": "file",
+      "size": 1126
+    },
+    {
+      "path": "archivo/agendas/glory/lieutenant.md",
+      "type": "file",
+      "size": 1058
+    },
+    {
+      "path": "archivo/agendas/glory/maniac_genius.md",
+      "type": "file",
+      "size": 1149
+    },
+    {
+      "path": "archivo/agendas/glory/minion.md",
+      "type": "file",
+      "size": 1158
+    },
+    {
+      "path": "archivo/agendas/glory/moongazer.md",
+      "type": "file",
+      "size": 1304
+    },
+    {
+      "path": "archivo/agendas/glory/phantom.md",
+      "type": "file",
+      "size": 1065
+    },
+    {
+      "path": "archivo/agendas/glory/rebound.md",
+      "type": "file",
+      "size": 1367
+    },
+    {
+      "path": "archivo/agendas/harpo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/harpo/00_registro.md",
+      "type": "file",
+      "size": 641
+    },
+    {
+      "path": "archivo/agendas/harpo/drudge.md",
+      "type": "file",
+      "size": 851
+    },
+    {
+      "path": "archivo/agendas/harpo/gumshoe.md",
+      "type": "file",
+      "size": 1030
+    },
+    {
+      "path": "archivo/agendas/harpo/harbinger.md",
+      "type": "file",
+      "size": 824
+    },
+    {
+      "path": "archivo/agendas/harpo/idealist.md",
+      "type": "file",
+      "size": 999
+    },
+    {
+      "path": "archivo/agendas/harpo/maw.md",
+      "type": "file",
+      "size": 1118
+    },
+    {
+      "path": "archivo/agendas/harpo/mentor.md",
+      "type": "file",
+      "size": 1001
+    },
+    {
+      "path": "archivo/agendas/harpo/mortician.md",
+      "type": "file",
+      "size": 1008
+    },
+    {
+      "path": "archivo/agendas/harpo/needle.md",
+      "type": "file",
+      "size": 1075
+    },
+    {
+      "path": "archivo/agendas/harpo/ophelia.md",
+      "type": "file",
+      "size": 973
+    },
+    {
+      "path": "archivo/agendas/harpo/ordained.md",
+      "type": "file",
+      "size": 1281
+    },
+    {
+      "path": "archivo/agendas/harpo/pararomantic.md",
+      "type": "file",
+      "size": 1070
+    },
+    {
+      "path": "archivo/agendas/harpo/persecutor.md",
+      "type": "file",
+      "size": 962
+    },
+    {
+      "path": "archivo/agendas/harpo/phantom.md",
+      "type": "file",
+      "size": 779
+    },
+    {
+      "path": "archivo/agendas/harpo/pixie.md",
+      "type": "file",
+      "size": 940
+    },
+    {
+      "path": "archivo/agendas/harpo/puritan.md",
+      "type": "file",
+      "size": 867
+    },
+    {
+      "path": "archivo/agendas/harpo/queenbee.md",
+      "type": "file",
+      "size": 797
+    },
+    {
+      "path": "archivo/agendas/harpo/scum.md",
+      "type": "file",
+      "size": 1024
+    },
+    {
+      "path": "archivo/agendas/harpo/shrew.md",
+      "type": "file",
+      "size": 872
+    },
+    {
+      "path": "archivo/agendas/harpo/victim.md",
+      "type": "file",
+      "size": 887
+    },
+    {
+      "path": "archivo/agendas/harpo/wronged.md",
+      "type": "file",
+      "size": 437
+    },
+    {
+      "path": "archivo/agendas/harpo/zealot.md",
+      "type": "file",
+      "size": 873
+    },
+    {
+      "path": "archivo/agendas/meo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/agendas/meo/00_registro.md",
+      "type": "file",
+      "size": 213
+    },
+    {
+      "path": "archivo/agendas/meo/gambler.md",
+      "type": "file",
+      "size": 877
+    },
+    {
+      "path": "archivo/agendas/meo/pathfinder.md",
+      "type": "file",
+      "size": 927
+    },
+    {
+      "path": "archivo/agendas/meo/scholar.md",
+      "type": "file",
+      "size": 935
+    },
+    {
+      "path": "archivo/arte",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/arte/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_beast.webp",
+      "type": "file",
+      "size": 32202
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_demon.webp",
+      "type": "file",
+      "size": 28778
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_departed.webp",
+      "type": "file",
+      "size": 51928
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_doomed.webp",
+      "type": "file",
+      "size": 17944
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_firebug.webp",
+      "type": "file",
+      "size": 24362
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_guardian.webp",
+      "type": "file",
+      "size": 21158
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_hardline.webp",
+      "type": "file",
+      "size": 25150
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_loner.webp",
+      "type": "file",
+      "size": 27974
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_machine.webp",
+      "type": "file",
+      "size": 24732
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_moth.webp",
+      "type": "file",
+      "size": 22076
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_shadow.webp",
+      "type": "file",
+      "size": 25318
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_songbird.webp",
+      "type": "file",
+      "size": 14702
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_sorcerer.webp",
+      "type": "file",
+      "size": 31630
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_survivor.webp",
+      "type": "file",
+      "size": 73390
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_temperance.webp",
+      "type": "file",
+      "size": 25948
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_core_torch.webp",
+      "type": "file",
+      "size": 27192
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_gff3_broken.webp",
+      "type": "file",
+      "size": 23978
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_gff3_cradle.webp",
+      "type": "file",
+      "size": 16618
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_gff3_doll.webp",
+      "type": "file",
+      "size": 21804
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_doppelganger.webp",
+      "type": "file",
+      "size": 11832
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_grudge.webp",
+      "type": "file",
+      "size": 21984
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_lieutenant.webp",
+      "type": "file",
+      "size": 21082
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_maniac_genius.webp",
+      "type": "file",
+      "size": 32758
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_minion.webp",
+      "type": "file",
+      "size": 125656
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_moongazer.webp",
+      "type": "file",
+      "size": 21204
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_phantom.webp",
+      "type": "file",
+      "size": 132908
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_glory_rebound.webp",
+      "type": "file",
+      "size": 267174
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_drudge.webp",
+      "type": "file",
+      "size": 148172
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_gumshoe.webp",
+      "type": "file",
+      "size": 43828
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_harbinger.webp",
+      "type": "file",
+      "size": 23730
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_idealist.webp",
+      "type": "file",
+      "size": 28358
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_maw.webp",
+      "type": "file",
+      "size": 26784
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_mentor.webp",
+      "type": "file",
+      "size": 31318
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_mortician.webp",
+      "type": "file",
+      "size": 25812
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_needle.webp",
+      "type": "file",
+      "size": 20248
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_ophelia.webp",
+      "type": "file",
+      "size": 46724
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_ordained.webp",
+      "type": "file",
+      "size": 32636
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_pararomantic.webp",
+      "type": "file",
+      "size": 27244
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_persecutor.webp",
+      "type": "file",
+      "size": 24448
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_phantom.webp",
+      "type": "file",
+      "size": 101538
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_pixie.webp",
+      "type": "file",
+      "size": 181798
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_puritan.webp",
+      "type": "file",
+      "size": 29042
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_queenbee.webp",
+      "type": "file",
+      "size": 37042
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_scum.webp",
+      "type": "file",
+      "size": 29874
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_shrew.webp",
+      "type": "file",
+      "size": 27946
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_victim.webp",
+      "type": "file",
+      "size": 33216
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_wronged.webp",
+      "type": "file",
+      "size": 60116
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_harpo_zealot.webp",
+      "type": "file",
+      "size": 34448
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_meo_gambler.webp",
+      "type": "file",
+      "size": 17098
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_meo_pathfinder.webp",
+      "type": "file",
+      "size": 23636
+    },
+    {
+      "path": "archivo/arte/agendas/agenda_meo_scholar.webp",
+      "type": "file",
+      "size": 26022
+    },
+    {
+      "path": "archivo/arte/blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_ardence.webp",
+      "type": "file",
+      "size": 67292
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_bind.webp",
+      "type": "file",
+      "size": 40286
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_edit.webp",
+      "type": "file",
+      "size": 44116
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_flux.webp",
+      "type": "file",
+      "size": 44550
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_gate.webp",
+      "type": "file",
+      "size": 42636
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_jaunt.webp",
+      "type": "file",
+      "size": 101900
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_palace.webp",
+      "type": "file",
+      "size": 72496
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_smother.webp",
+      "type": "file",
+      "size": 42432
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_sympathy.webp",
+      "type": "file",
+      "size": 29668
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_vector.webp",
+      "type": "file",
+      "size": 37992
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_core_whisper.webp",
+      "type": "file",
+      "size": 55718
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_gff3_tongue.webp",
+      "type": "file",
+      "size": 67008
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_gff3_track.webp",
+      "type": "file",
+      "size": 61936
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_gff3_wire.webp",
+      "type": "file",
+      "size": 70364
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_bloom.webp",
+      "type": "file",
+      "size": 71404
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_bonbon.webp",
+      "type": "file",
+      "size": 55344
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_conquest.webp",
+      "type": "file",
+      "size": 46170
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_death.webp",
+      "type": "file",
+      "size": 60814
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_enigmata.webp",
+      "type": "file",
+      "size": 67690
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_expiration.webp",
+      "type": "file",
+      "size": 48752
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_famine.webp",
+      "type": "file",
+      "size": 75254
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_guilt.webp",
+      "type": "file",
+      "size": 63862
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_husk.webp",
+      "type": "file",
+      "size": 34152
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_hysteria.webp",
+      "type": "file",
+      "size": 55178
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_melt.webp",
+      "type": "file",
+      "size": 57248
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_physic.webp",
+      "type": "file",
+      "size": 35084
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_pugile.webp",
+      "type": "file",
+      "size": 62828
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_revulsion.webp",
+      "type": "file",
+      "size": 65922
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_roar.webp",
+      "type": "file",
+      "size": 87738
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_severed.webp",
+      "type": "file",
+      "size": 53724
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_somnia.webp",
+      "type": "file",
+      "size": 31356
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_valence.webp",
+      "type": "file",
+      "size": 38418
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_war.webp",
+      "type": "file",
+      "size": 42088
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_wave.webp",
+      "type": "file",
+      "size": 82216
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_harpo_witness.webp",
+      "type": "file",
+      "size": 56502
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_meo_author.webp",
+      "type": "file",
+      "size": 35816
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_meo_gravity.webp",
+      "type": "file",
+      "size": 34550
+    },
+    {
+      "path": "archivo/arte/blasphemies/blasphemy_meo_weaver.webp",
+      "type": "file",
+      "size": 40060
+    },
+    {
+      "path": "archivo/arte/blasphemies_harpocrates_clearance_4_erudition.webp",
+      "type": "file",
+      "size": 86102
+    },
+    {
+      "path": "archivo/arte/blasphemies_harpocrates_untempered_hysteria.webp",
+      "type": "file",
+      "size": 51572
+    },
+    {
+      "path": "archivo/arte/blasphemies_tension.webp",
+      "type": "file",
+      "size": 33818
+    },
+    {
+      "path": "archivo/arte/equipment_service_weapons.webp",
+      "type": "file",
+      "size": 54468
+    },
+    {
+      "path": "archivo/arte/manuales_01_core.webp",
+      "type": "file",
+      "size": 148544
+    },
+    {
+      "path": "archivo/arte/manuales_02_gff1.webp",
+      "type": "file",
+      "size": 78998
+    },
+    {
+      "path": "archivo/arte/manuales_03_gff2.webp",
+      "type": "file",
+      "size": 84476
+    },
+    {
+      "path": "archivo/arte/manuales_04_gff3.webp",
+      "type": "file",
+      "size": 133202
+    },
+    {
+      "path": "archivo/arte/manuales_05_gff4.webp",
+      "type": "file",
+      "size": 116440
+    },
+    {
+      "path": "archivo/arte/manuales_06_meo.webp",
+      "type": "file",
+      "size": 278416
+    },
+    {
+      "path": "archivo/arte/manuales_07_harpo.webp",
+      "type": "file",
+      "size": 112308
+    },
+    {
+      "path": "archivo/arte/manuales_08_glory.webp",
+      "type": "file",
+      "size": 144362
+    },
+    {
+      "path": "archivo/arte/mecanicas_glory_blackcoat_pillars_giulia_fumagalli.webp",
+      "type": "file",
+      "size": 29786
+    },
+    {
+      "path": "archivo/arte/mecanicas_glory_blackcoat_pillars_griefworm.webp",
+      "type": "file",
+      "size": 51156
+    },
+    {
+      "path": "archivo/arte/mecanicas_glory_blackcoat_pillars_rox_adam.webp",
+      "type": "file",
+      "size": 76486
+    },
+    {
+      "path": "archivo/arte/mecanicas_glory_blackcoat_pillars_saturday_cheung.webp",
+      "type": "file",
+      "size": 59244
+    },
+    {
+      "path": "archivo/arte/mecanicas_glory_blackcoat_pillars_y_l_wang.webp",
+      "type": "file",
+      "size": 114440
+    },
+    {
+      "path": "archivo/arte/mother.webp",
+      "type": "file",
+      "size": 91626
+    },
+    {
+      "path": "archivo/arte/sins",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_cracked_man.webp",
+      "type": "file",
+      "size": 17064
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_dog.webp",
+      "type": "file",
+      "size": 25230
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_hairy_man.webp",
+      "type": "file",
+      "size": 46232
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_neighbor.webp",
+      "type": "file",
+      "size": 32270
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_skin_light.webp",
+      "type": "file",
+      "size": 25284
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_spindley.webp",
+      "type": "file",
+      "size": 16982
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_twin.webp",
+      "type": "file",
+      "size": 19504
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_walker.webp",
+      "type": "file",
+      "size": 29192
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff2_worm_body.webp",
+      "type": "file",
+      "size": 22212
+    },
+    {
+      "path": "archivo/arte/sins/sin_gff3_mother.webp",
+      "type": "file",
+      "size": 184170
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_angel_numbers.webp",
+      "type": "file",
+      "size": 36502
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_chainsmoker.webp",
+      "type": "file",
+      "size": 22410
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_grey_men.webp",
+      "type": "file",
+      "size": 30736
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_mr_friday.webp",
+      "type": "file",
+      "size": 31540
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_site_72.webp",
+      "type": "file",
+      "size": 28766
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_the_stranger.webp",
+      "type": "file",
+      "size": 54570
+    },
+    {
+      "path": "archivo/arte/sins/sin_harpo_whale_fall.webp",
+      "type": "file",
+      "size": 123772
+    },
+    {
+      "path": "archivo/arte/sins_auditor_clasificacion.webp",
+      "type": "file",
+      "size": 93826
+    },
+    {
+      "path": "archivo/arte/sins_auditor_deadlock.webp",
+      "type": "file",
+      "size": 41040
+    },
+    {
+      "path": "archivo/arte/sins_auditor_the_spindle.webp",
+      "type": "file",
+      "size": 9856
+    },
+    {
+      "path": "archivo/arte/sins_auditor_unit_4828.webp",
+      "type": "file",
+      "size": 22650
+    },
+    {
+      "path": "archivo/arte/sins_butcher_clasificacion.webp",
+      "type": "file",
+      "size": 42842
+    },
+    {
+      "path": "archivo/arte/sins_butcher_martyr.webp",
+      "type": "file",
+      "size": 34566
+    },
+    {
+      "path": "archivo/arte/sins_butcher_needles.webp",
+      "type": "file",
+      "size": 28184
+    },
+    {
+      "path": "archivo/arte/sins_butcher_party_trick.webp",
+      "type": "file",
+      "size": 18346
+    },
+    {
+      "path": "archivo/arte/sins_centipede_c155.webp",
+      "type": "file",
+      "size": 41988
+    },
+    {
+      "path": "archivo/arte/sins_centipede_c284.webp",
+      "type": "file",
+      "size": 43712
+    },
+    {
+      "path": "archivo/arte/sins_centipede_calamity_iv.webp",
+      "type": "file",
+      "size": 48918
+    },
+    {
+      "path": "archivo/arte/sins_centipede_clasificacion.webp",
+      "type": "file",
+      "size": 73542
+    },
+    {
+      "path": "archivo/arte/sins_hound_clasificacion.webp",
+      "type": "file",
+      "size": 64188
+    },
+    {
+      "path": "archivo/arte/sins_hound_dullahan.webp",
+      "type": "file",
+      "size": 36090
+    },
+    {
+      "path": "archivo/arte/sins_hound_manhunter.webp",
+      "type": "file",
+      "size": 30362
+    },
+    {
+      "path": "archivo/arte/sins_hound_scather.webp",
+      "type": "file",
+      "size": 32672
+    },
+    {
+      "path": "archivo/arte/sins_idol_bloody_prince.webp",
+      "type": "file",
+      "size": 47948
+    },
+    {
+      "path": "archivo/arte/sins_idol_clasificacion.webp",
+      "type": "file",
+      "size": 62252
+    },
+    {
+      "path": "archivo/arte/sins_idol_laughing_man.webp",
+      "type": "file",
+      "size": 53264
+    },
+    {
+      "path": "archivo/arte/sins_idol_our_friend.webp",
+      "type": "file",
+      "size": 52002
+    },
+    {
+      "path": "archivo/arte/sins_lord_baldur.webp",
+      "type": "file",
+      "size": 39208
+    },
+    {
+      "path": "archivo/arte/sins_lord_clasificacion.webp",
+      "type": "file",
+      "size": 79230
+    },
+    {
+      "path": "archivo/arte/sins_lord_decurion.webp",
+      "type": "file",
+      "size": 33260
+    },
+    {
+      "path": "archivo/arte/sins_lord_pale_queen.webp",
+      "type": "file",
+      "size": 41608
+    },
+    {
+      "path": "archivo/arte/sins_ogre_blue_ogre.webp",
+      "type": "file",
+      "size": 47164
+    },
+    {
+      "path": "archivo/arte/sins_ogre_bucephalus.webp",
+      "type": "file",
+      "size": 42610
+    },
+    {
+      "path": "archivo/arte/sins_ogre_clasificacion.webp",
+      "type": "file",
+      "size": 36346
+    },
+    {
+      "path": "archivo/arte/sins_ogre_minotaur.webp",
+      "type": "file",
+      "size": 51820
+    },
+    {
+      "path": "archivo/arte/sins_perfect_centipede.webp",
+      "type": "file",
+      "size": 113466
+    },
+    {
+      "path": "archivo/arte/sins_perfect_hound.webp",
+      "type": "file",
+      "size": 96576
+    },
+    {
+      "path": "archivo/arte/sins_perfect_idol.webp",
+      "type": "file",
+      "size": 96356
+    },
+    {
+      "path": "archivo/arte/sins_perfect_lord.webp",
+      "type": "file",
+      "size": 174698
+    },
+    {
+      "path": "archivo/arte/sins_perfect_ogre.webp",
+      "type": "file",
+      "size": 112800
+    },
+    {
+      "path": "archivo/arte/sins_perfect_toad.webp",
+      "type": "file",
+      "size": 126046
+    },
+    {
+      "path": "archivo/arte/sins_spider_clasificacion.webp",
+      "type": "file",
+      "size": 109784
+    },
+    {
+      "path": "archivo/arte/sins_spider_golden_orb.webp",
+      "type": "file",
+      "size": 17250
+    },
+    {
+      "path": "archivo/arte/sins_spider_silkworm.webp",
+      "type": "file",
+      "size": 17260
+    },
+    {
+      "path": "archivo/arte/sins_spider_widow.webp",
+      "type": "file",
+      "size": 24110
+    },
+    {
+      "path": "archivo/arte/sins_toad_clasificacion.webp",
+      "type": "file",
+      "size": 98350
+    },
+    {
+      "path": "archivo/arte/sins_toad_dracul.webp",
+      "type": "file",
+      "size": 30818
+    },
+    {
+      "path": "archivo/arte/sins_toad_mr_worldwide.webp",
+      "type": "file",
+      "size": 28656
+    },
+    {
+      "path": "archivo/arte/sins_toad_pockets.webp",
+      "type": "file",
+      "size": 31256
+    },
+    {
+      "path": "archivo/arte/virtues_charity.webp",
+      "type": "file",
+      "size": 172808
+    },
+    {
+      "path": "archivo/arte/virtues_faith.webp",
+      "type": "file",
+      "size": 214946
+    },
+    {
+      "path": "archivo/arte/virtues_fortitude.webp",
+      "type": "file",
+      "size": 195874
+    },
+    {
+      "path": "archivo/arte/virtues_harpocrates_absolution.webp",
+      "type": "file",
+      "size": 150190
+    },
+    {
+      "path": "archivo/arte/virtues_harpocrates_chastity.webp",
+      "type": "file",
+      "size": 182858
+    },
+    {
+      "path": "archivo/arte/virtues_harpocrates_sobriety.webp",
+      "type": "file",
+      "size": 145614
+    },
+    {
+      "path": "archivo/arte/virtues_hope.webp",
+      "type": "file",
+      "size": 167246
+    },
+    {
+      "path": "archivo/arte/virtues_justice.webp",
+      "type": "file",
+      "size": 186934
+    },
+    {
+      "path": "archivo/arte/virtues_prudence.webp",
+      "type": "file",
+      "size": 211264
+    },
+    {
+      "path": "archivo/blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/00_registro.md",
+      "type": "file",
+      "size": 2552
+    },
+    {
+      "path": "archivo/blasphemies/ardence.md",
+      "type": "file",
+      "size": 2248
+    },
+    {
+      "path": "archivo/blasphemies/bind.md",
+      "type": "file",
+      "size": 2245
+    },
+    {
+      "path": "archivo/blasphemies/edit.md",
+      "type": "file",
+      "size": 2158
+    },
+    {
+      "path": "archivo/blasphemies/flux.md",
+      "type": "file",
+      "size": 2635
+    },
+    {
+      "path": "archivo/blasphemies/gate.md",
+      "type": "file",
+      "size": 1928
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/00_registro.md",
+      "type": "file",
+      "size": 467
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/bloom.md",
+      "type": "file",
+      "size": 2052
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/bonbon.md",
+      "type": "file",
+      "size": 2157
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/enigmata.md",
+      "type": "file",
+      "size": 2710
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/erudition.md",
+      "type": "file",
+      "size": 1899
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/husk.md",
+      "type": "file",
+      "size": 2403
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/clearance_4/melt.md",
+      "type": "file",
+      "size": 1822
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/00_registro.md",
+      "type": "file",
+      "size": 871
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/expiration.md",
+      "type": "file",
+      "size": 2634
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/guilt.md",
+      "type": "file",
+      "size": 2376
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/hysteria.md",
+      "type": "file",
+      "size": 3063
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/physic.md",
+      "type": "file",
+      "size": 3007
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/pugile.md",
+      "type": "file",
+      "size": 1804
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/revulsion.md",
+      "type": "file",
+      "size": 2358
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/roar.md",
+      "type": "file",
+      "size": 1808
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/severed.md",
+      "type": "file",
+      "size": 1893
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/somnia.md",
+      "type": "file",
+      "size": 2898
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/valence.md",
+      "type": "file",
+      "size": 2011
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/wave.md",
+      "type": "file",
+      "size": 2360
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/untempered/witness.md",
+      "type": "file",
+      "size": 2234
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk/00_registro.md",
+      "type": "file",
+      "size": 293
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk/conquest.md",
+      "type": "file",
+      "size": 1756
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk/death.md",
+      "type": "file",
+      "size": 2081
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk/famine.md",
+      "type": "file",
+      "size": 1725
+    },
+    {
+      "path": "archivo/blasphemies/harpocrates/xk/war.md",
+      "type": "file",
+      "size": 1368
+    },
+    {
+      "path": "archivo/blasphemies/jaunt.md",
+      "type": "file",
+      "size": 3454
+    },
+    {
+      "path": "archivo/blasphemies/marching_ever_onward",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/blasphemies/marching_ever_onward/00_registro.md",
+      "type": "file",
+      "size": 259
+    },
+    {
+      "path": "archivo/blasphemies/marching_ever_onward/author.md",
+      "type": "file",
+      "size": 3558
+    },
+    {
+      "path": "archivo/blasphemies/marching_ever_onward/gravity.md",
+      "type": "file",
+      "size": 2257
+    },
+    {
+      "path": "archivo/blasphemies/marching_ever_onward/weaver.md",
+      "type": "file",
+      "size": 2566
+    },
+    {
+      "path": "archivo/blasphemies/mother.md",
+      "type": "file",
+      "size": 2805
+    },
+    {
+      "path": "archivo/blasphemies/palace.md",
+      "type": "file",
+      "size": 2154
+    },
+    {
+      "path": "archivo/blasphemies/smother.md",
+      "type": "file",
+      "size": 1859
+    },
+    {
+      "path": "archivo/blasphemies/sympathy.md",
+      "type": "file",
+      "size": 2510
+    },
+    {
+      "path": "archivo/blasphemies/tension.md",
+      "type": "file",
+      "size": 2560
+    },
+    {
+      "path": "archivo/blasphemies/tongue.md",
+      "type": "file",
+      "size": 2411
+    },
+    {
+      "path": "archivo/blasphemies/track.md",
+      "type": "file",
+      "size": 2239
+    },
+    {
+      "path": "archivo/blasphemies/vector.md",
+      "type": "file",
+      "size": 1683
+    },
+    {
+      "path": "archivo/blasphemies/whisper.md",
+      "type": "file",
+      "size": 2083
+    },
+    {
+      "path": "archivo/blasphemies/wire.md",
+      "type": "file",
+      "size": 2251
+    },
+    {
+      "path": "archivo/confidencial",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/confidencial/01_memorando_0007.md",
+      "type": "file",
+      "size": 758
+    },
+    {
+      "path": "archivo/confidencial/02_transcripcion_014.md",
+      "type": "file",
+      "size": 664
+    },
+    {
+      "path": "archivo/confidencial/03_informe_de_auditoria.md",
+      "type": "file",
+      "size": 646
+    },
+    {
+      "path": "archivo/confidencial/04_circular_retirada.md",
+      "type": "file",
+      "size": 456
+    },
+    {
+      "path": "archivo/confidencial/05_proyecto_umbra.restricted-4.md",
+      "type": "file",
+      "size": 126,
+      "access": {
+        "simulated": true,
+        "level": 4,
+        "code": "E-403"
+      }
+    },
+    {
+      "path": "archivo/confidencial/06_anexo_cero.restricted-5.md",
+      "type": "file",
+      "size": 122,
+      "access": {
+        "simulated": true,
+        "level": 5,
+        "code": "E-403"
+      }
+    },
+    {
+      "path": "archivo/confidencial/07_registro_de_bajas.restricted-4.md",
+      "type": "file",
+      "size": 138,
+      "access": {
+        "simulated": true,
+        "level": 4,
+        "code": "E-403"
+      }
+    },
+    {
+      "path": "archivo/confidencial/08_origen_del_archivo.restricted-5.md",
+      "type": "file",
+      "size": 130,
+      "access": {
+        "simulated": true,
+        "level": 5,
+        "code": "E-403"
+      }
+    },
+    {
+      "path": "archivo/documentacion",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/documentacion/cain.md",
+      "type": "file",
+      "size": 240
+    },
+    {
+      "path": "archivo/documentacion/exorcists.md",
+      "type": "file",
+      "size": 175
+    },
+    {
+      "path": "archivo/documentacion/official_sources.md",
+      "type": "file",
+      "size": 1363
+    },
+    {
+      "path": "archivo/documentacion/psychic_sea.md",
+      "type": "file",
+      "size": 212
+    },
+    {
+      "path": "archivo/equipment",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/equipment/00_catalog.md",
+      "type": "file",
+      "size": 9475
+    },
+    {
+      "path": "archivo/equipment/00_indice.md",
+      "type": "file",
+      "size": 1429
+    },
+    {
+      "path": "archivo/equipment/aesthetics.md",
+      "type": "file",
+      "size": 1373
+    },
+    {
+      "path": "archivo/equipment/cardinal_virtuoso.md",
+      "type": "file",
+      "size": 897
+    },
+    {
+      "path": "archivo/equipment/comfort_career.md",
+      "type": "file",
+      "size": 1198
+    },
+    {
+      "path": "archivo/equipment/consumibles.md",
+      "type": "file",
+      "size": 1486
+    },
+    {
+      "path": "archivo/equipment/glory",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/equipment/glory/00_registro.md",
+      "type": "file",
+      "size": 701
+    },
+    {
+      "path": "archivo/equipment/glory/cultural",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/arcade_machine_access.md",
+      "type": "file",
+      "size": 239
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/exo_graphic_number_magazine.md",
+      "type": "file",
+      "size": 217
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/griefworm_cassette_tape.md",
+      "type": "file",
+      "size": 171
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/my_pretty_exorcist_gachapon.md",
+      "type": "file",
+      "size": 201
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/seer_issue_cassette_player.md",
+      "type": "file",
+      "size": 147
+    },
+    {
+      "path": "archivo/equipment/glory/cultural/xo_magazine.md",
+      "type": "file",
+      "size": 245
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/beautiful_images.md",
+      "type": "file",
+      "size": 192
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/defiant_message.md",
+      "type": "file",
+      "size": 302
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/protocol_cassette_tape.md",
+      "type": "file",
+      "size": 262
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/red_square.md",
+      "type": "file",
+      "size": 141
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/repetitive_cassette_tape.md",
+      "type": "file",
+      "size": 151
+    },
+    {
+      "path": "archivo/equipment/glory/psychosystemic/surrogate_doll.md",
+      "type": "file",
+      "size": 290
+    },
+    {
+      "path": "archivo/equipment/kit.md",
+      "type": "file",
+      "size": 1242
+    },
+    {
+      "path": "archivo/equipment/posesiones.md",
+      "type": "file",
+      "size": 2308
+    },
+    {
+      "path": "archivo/equipment/possessions.md",
+      "type": "file",
+      "size": 2049
+    },
+    {
+      "path": "archivo/equipment/scrip.md",
+      "type": "file",
+      "size": 443
+    },
+    {
+      "path": "archivo/equipment/service_weapons.md",
+      "type": "file",
+      "size": 639
+    },
+    {
+      "path": "archivo/evidencias",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/X481",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/X481/afinidad.md",
+      "type": "file",
+      "size": 541
+    },
+    {
+      "path": "archivo/exorcistas/X481/expediente.md",
+      "type": "file",
+      "size": 189
+    },
+    {
+      "path": "archivo/exorcistas/X481/vinculos.md",
+      "type": "file",
+      "size": 252
+    },
+    {
+      "path": "archivo/exorcistas/X971",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/exorcistas/X971/afinidad.md",
+      "type": "file",
+      "size": 541
+    },
+    {
+      "path": "archivo/exorcistas/X971/expediente.md",
+      "type": "file",
+      "size": 189
+    },
+    {
+      "path": "archivo/exorcistas/X971/vinculos.md",
+      "type": "file",
+      "size": 252
+    },
+    {
+      "path": "archivo/investigaciones",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/manuales",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/manuales/00_catalogo.md",
+      "type": "file",
+      "size": 1363
+    },
+    {
+      "path": "archivo/manuales/01_core.md",
+      "type": "file",
+      "size": 228
+    },
+    {
+      "path": "archivo/manuales/02_gff1.md",
+      "type": "file",
+      "size": 210
+    },
+    {
+      "path": "archivo/manuales/03_gff2.md",
+      "type": "file",
+      "size": 212
+    },
+    {
+      "path": "archivo/manuales/04_gff3.md",
+      "type": "file",
+      "size": 214
+    },
+    {
+      "path": "archivo/manuales/05_gff4.md",
+      "type": "file",
+      "size": 212
+    },
+    {
+      "path": "archivo/manuales/06_meo.md",
+      "type": "file",
+      "size": 219
+    },
+    {
+      "path": "archivo/manuales/07_harpo.md",
+      "type": "file",
+      "size": 231
+    },
+    {
+      "path": "archivo/manuales/08_glory.md",
+      "type": "file",
+      "size": 215
+    },
+    {
+      "path": "archivo/manuales/originales",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/manuales/originales/core.pdf",
+      "type": "file",
+      "size": 27794763
+    },
+    {
+      "path": "archivo/manuales/originales/gff1.pdf",
+      "type": "file",
+      "size": 7145131
+    },
+    {
+      "path": "archivo/manuales/originales/gff2.pdf",
+      "type": "file",
+      "size": 4703352
+    },
+    {
+      "path": "archivo/manuales/originales/gff3.pdf",
+      "type": "file",
+      "size": 11668021
+    },
+    {
+      "path": "archivo/manuales/originales/gff4.pdf",
+      "type": "file",
+      "size": 12025064
+    },
+    {
+      "path": "archivo/manuales/originales/glory.pdf",
+      "type": "file",
+      "size": 68900803
+    },
+    {
+      "path": "archivo/manuales/originales/harpo.pdf",
+      "type": "file",
+      "size": 78091483
+    },
+    {
+      "path": "archivo/manuales/originales/meo.pdf",
+      "type": "file",
+      "size": 2990877
+    },
+    {
+      "path": "archivo/mecanicas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/00_indice.md",
+      "type": "file",
+      "size": 558
+    },
+    {
+      "path": "archivo/mecanicas/core",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/00_indice.md",
+      "type": "file",
+      "size": 729
+    },
+    {
+      "path": "archivo/mecanicas/core/action_roll",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/action_roll/00_guia.md",
+      "type": "file",
+      "size": 624
+    },
+    {
+      "path": "archivo/mecanicas/core/blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/blasphemies/00_guia.md",
+      "type": "file",
+      "size": 337
+    },
+    {
+      "path": "archivo/mecanicas/core/caceria",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/caceria/00_guia.md",
+      "type": "file",
+      "size": 626
+    },
+    {
+      "path": "archivo/mecanicas/core/category",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/category/00_guia.md",
+      "type": "file",
+      "size": 358
+    },
+    {
+      "path": "archivo/mecanicas/core/creacion",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/creacion/00_guia.md",
+      "type": "file",
+      "size": 728
+    },
+    {
+      "path": "archivo/mecanicas/core/injuries",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/injuries/00_guia.md",
+      "type": "file",
+      "size": 378
+    },
+    {
+      "path": "archivo/mecanicas/core/kit",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/kit/00_guia.md",
+      "type": "file",
+      "size": 503
+    },
+    {
+      "path": "archivo/mecanicas/core/psyche",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/psyche/00_guia.md",
+      "type": "file",
+      "size": 362
+    },
+    {
+      "path": "archivo/mecanicas/core/sin_marks",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/sin_marks/00_guia.md",
+      "type": "file",
+      "size": 389
+    },
+    {
+      "path": "archivo/mecanicas/core/sin_overflow",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/sin_overflow/00_guia.md",
+      "type": "file",
+      "size": 465
+    },
+    {
+      "path": "archivo/mecanicas/core/skills",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/skills/00_guia.md",
+      "type": "file",
+      "size": 336
+    },
+    {
+      "path": "archivo/mecanicas/core/talismans",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/core/talismans/00_guia.md",
+      "type": "file",
+      "size": 393
+    },
+    {
+      "path": "archivo/mecanicas/gff1",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff1/00_indice.md",
+      "type": "file",
+      "size": 135
+    },
+    {
+      "path": "archivo/mecanicas/gff1/virtue_bonds",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff1/virtue_bonds/00_guia.md",
+      "type": "file",
+      "size": 3464
+    },
+    {
+      "path": "archivo/mecanicas/gff2",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff2/00_indice.md",
+      "type": "file",
+      "size": 123
+    },
+    {
+      "path": "archivo/mecanicas/gff2/drifters",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff2/drifters/00_guia.md",
+      "type": "file",
+      "size": 508
+    },
+    {
+      "path": "archivo/mecanicas/gff3",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff3/00_indice.md",
+      "type": "file",
+      "size": 240
+    },
+    {
+      "path": "archivo/mecanicas/gff3/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff3/agendas/00_guia.md",
+      "type": "file",
+      "size": 242
+    },
+    {
+      "path": "archivo/mecanicas/gff3/blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff3/blasphemies/00_guia.md",
+      "type": "file",
+      "size": 293
+    },
+    {
+      "path": "archivo/mecanicas/gff3/mother",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff3/mother/00_guia.md",
+      "type": "file",
+      "size": 1224
+    },
+    {
+      "path": "archivo/mecanicas/gff3/perfect_sins",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff3/perfect_sins/00_guia.md",
+      "type": "file",
+      "size": 658
+    },
+    {
+      "path": "archivo/mecanicas/gff4",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff4/00_indice.md",
+      "type": "file",
+      "size": 197
+    },
+    {
+      "path": "archivo/mecanicas/gff4/aesthetics",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff4/aesthetics/00_guia.md",
+      "type": "file",
+      "size": 125
+    },
+    {
+      "path": "archivo/mecanicas/gff4/quirks",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff4/quirks/00_guia.md",
+      "type": "file",
+      "size": 529
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/00_guia.md",
+      "type": "file",
+      "size": 568
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/esquema.png",
+      "type": "file",
+      "size": 15820
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/gym_access.md",
+      "type": "file",
+      "size": 226
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/kitchen_access.md",
+      "type": "file",
+      "size": 213
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/lab_access.md",
+      "type": "file",
+      "size": 210
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/lounge_access.md",
+      "type": "file",
+      "size": 217
+    },
+    {
+      "path": "archivo/mecanicas/gff4/recreation/surface_access.md",
+      "type": "file",
+      "size": 209
+    },
+    {
+      "path": "archivo/mecanicas/glory",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/00_indice.md",
+      "type": "file",
+      "size": 738
+    },
+    {
+      "path": "archivo/mecanicas/glory/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/agendas/00_guia.md",
+      "type": "file",
+      "size": 575
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/00_guia.md",
+      "type": "file",
+      "size": 460
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/esquema.png",
+      "type": "file",
+      "size": 16220
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/giulia_fumagalli.md",
+      "type": "file",
+      "size": 339
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/griefworm.md",
+      "type": "file",
+      "size": 338
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/rox_adam.md",
+      "type": "file",
+      "size": 339
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/saturday_cheung.md",
+      "type": "file",
+      "size": 336
+    },
+    {
+      "path": "archivo/mecanicas/glory/blackcoat_pillars/y_l_wang.md",
+      "type": "file",
+      "size": 324
+    },
+    {
+      "path": "archivo/mecanicas/glory/conjoined_sin_marks",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/conjoined_sin_marks/00_guia.md",
+      "type": "file",
+      "size": 430
+    },
+    {
+      "path": "archivo/mecanicas/glory/cultural_objects",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/cultural_objects/00_guia.md",
+      "type": "file",
+      "size": 129
+    },
+    {
+      "path": "archivo/mecanicas/glory/death_squads",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/death_squads/00_guia.md",
+      "type": "file",
+      "size": 374
+    },
+    {
+      "path": "archivo/mecanicas/glory/downtime_bonding",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/downtime_bonding/00_guia.md",
+      "type": "file",
+      "size": 188
+    },
+    {
+      "path": "archivo/mecanicas/glory/duality_break",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/duality_break/00_guia.md",
+      "type": "file",
+      "size": 533
+    },
+    {
+      "path": "archivo/mecanicas/glory/exorcist_bonds",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/exorcist_bonds/00_guia.md",
+      "type": "file",
+      "size": 665
+    },
+    {
+      "path": "archivo/mecanicas/glory/exorcist_bonds/esquema.png",
+      "type": "file",
+      "size": 17699
+    },
+    {
+      "path": "archivo/mecanicas/glory/fatal_decree",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/fatal_decree/00_guia.md",
+      "type": "file",
+      "size": 365
+    },
+    {
+      "path": "archivo/mecanicas/glory/favours",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/favours/00_guia.md",
+      "type": "file",
+      "size": 472
+    },
+    {
+      "path": "archivo/mecanicas/glory/heat",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/heat/00_guia.md",
+      "type": "file",
+      "size": 450
+    },
+    {
+      "path": "archivo/mecanicas/glory/loyalty",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/loyalty/00_guia.md",
+      "type": "file",
+      "size": 196
+    },
+    {
+      "path": "archivo/mecanicas/glory/psychosystemic_objects",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/psychosystemic_objects/00_guia.md",
+      "type": "file",
+      "size": 142
+    },
+    {
+      "path": "archivo/mecanicas/glory/rebound",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/rebound/00_guia.md",
+      "type": "file",
+      "size": 441
+    },
+    {
+      "path": "archivo/mecanicas/glory/wretched_hosts",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/glory/wretched_hosts/00_guia.md",
+      "type": "file",
+      "size": 470
+    },
+    {
+      "path": "archivo/mecanicas/harpo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/00_indice.md",
+      "type": "file",
+      "size": 1315
+    },
+    {
+      "path": "archivo/mecanicas/harpo/advanced_behaviors",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/advanced_behaviors/00_guia.md",
+      "type": "file",
+      "size": 343
+    },
+    {
+      "path": "archivo/mecanicas/harpo/affinity_trackers",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/affinity_trackers/00_guia.md",
+      "type": "file",
+      "size": 3234
+    },
+    {
+      "path": "archivo/mecanicas/harpo/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/agendas/00_guia.md",
+      "type": "file",
+      "size": 1124
+    },
+    {
+      "path": "archivo/mecanicas/harpo/auxiliary_items",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/auxiliary_items/00_guia.md",
+      "type": "file",
+      "size": 865
+    },
+    {
+      "path": "archivo/mecanicas/harpo/blind_eye",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/blind_eye/00_guia.md",
+      "type": "file",
+      "size": 494
+    },
+    {
+      "path": "archivo/mecanicas/harpo/boogeyman_kingkiller",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/boogeyman_kingkiller/00_guia.md",
+      "type": "file",
+      "size": 368
+    },
+    {
+      "path": "archivo/mecanicas/harpo/butcher",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/butcher/00_guia.md",
+      "type": "file",
+      "size": 2972
+    },
+    {
+      "path": "archivo/mecanicas/harpo/cardinal_virtuoso",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/cardinal_virtuoso/00_guia.md",
+      "type": "file",
+      "size": 3257
+    },
+    {
+      "path": "archivo/mecanicas/harpo/cardinal_virtuoso/esquema.png",
+      "type": "file",
+      "size": 18746
+    },
+    {
+      "path": "archivo/mecanicas/harpo/cardinal_virtuoso/registro_personal.md",
+      "type": "file",
+      "size": 3234
+    },
+    {
+      "path": "archivo/mecanicas/harpo/clearance_4",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/clearance_4/00_guia.md",
+      "type": "file",
+      "size": 574
+    },
+    {
+      "path": "archivo/mecanicas/harpo/death_curses",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/death_curses/00_guia.md",
+      "type": "file",
+      "size": 438
+    },
+    {
+      "path": "archivo/mecanicas/harpo/enhancement_board",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/enhancement_board/00_guia.md",
+      "type": "file",
+      "size": 147
+    },
+    {
+      "path": "archivo/mecanicas/harpo/expanded_aesthetics",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/expanded_aesthetics/00_guia.md",
+      "type": "file",
+      "size": 491
+    },
+    {
+      "path": "archivo/mecanicas/harpo/expanded_traces",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/expanded_traces/00_guia.md",
+      "type": "file",
+      "size": 364
+    },
+    {
+      "path": "archivo/mecanicas/harpo/flagged_drifters",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/flagged_drifters/00_guia.md",
+      "type": "file",
+      "size": 443
+    },
+    {
+      "path": "archivo/mecanicas/harpo/gestation",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/gestation/00_guia.md",
+      "type": "file",
+      "size": 522
+    },
+    {
+      "path": "archivo/mecanicas/harpo/gifts_guides",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/gifts_guides/00_guia.md",
+      "type": "file",
+      "size": 897
+    },
+    {
+      "path": "archivo/mecanicas/harpo/mnemosyne",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/mnemosyne/00_guia.md",
+      "type": "file",
+      "size": 443
+    },
+    {
+      "path": "archivo/mecanicas/harpo/ruinous_sins",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/ruinous_sins/00_guia.md",
+      "type": "file",
+      "size": 367
+    },
+    {
+      "path": "archivo/mecanicas/harpo/special_achievements",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/special_achievements/00_guia.md",
+      "type": "file",
+      "size": 626
+    },
+    {
+      "path": "archivo/mecanicas/harpo/spider",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/spider/00_guia.md",
+      "type": "file",
+      "size": 2927
+    },
+    {
+      "path": "archivo/mecanicas/harpo/tools_of_trade",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/tools_of_trade/00_guia.md",
+      "type": "file",
+      "size": 110
+    },
+    {
+      "path": "archivo/mecanicas/harpo/unsevered_bond",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/unsevered_bond/00_guia.md",
+      "type": "file",
+      "size": 459
+    },
+    {
+      "path": "archivo/mecanicas/harpo/untempered_blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/untempered_blasphemies/00_guia.md",
+      "type": "file",
+      "size": 921
+    },
+    {
+      "path": "archivo/mecanicas/harpo/virtues",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/virtues/00_guia.md",
+      "type": "file",
+      "size": 3343
+    },
+    {
+      "path": "archivo/mecanicas/harpo/weapon_bonds",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/weapon_bonds/00_guia.md",
+      "type": "file",
+      "size": 164
+    },
+    {
+      "path": "archivo/mecanicas/harpo/weapon_bonds/esquema.png",
+      "type": "file",
+      "size": 15625
+    },
+    {
+      "path": "archivo/mecanicas/harpo/xk_blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/harpo/xk_blasphemies/00_guia.md",
+      "type": "file",
+      "size": 358
+    },
+    {
+      "path": "archivo/mecanicas/meo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/meo/00_indice.md",
+      "type": "file",
+      "size": 190
+    },
+    {
+      "path": "archivo/mecanicas/meo/agendas",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/meo/agendas/00_guia.md",
+      "type": "file",
+      "size": 218
+    },
+    {
+      "path": "archivo/mecanicas/meo/auditor",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/meo/auditor/00_guia.md",
+      "type": "file",
+      "size": 2970
+    },
+    {
+      "path": "archivo/mecanicas/meo/blasphemies",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/mecanicas/meo/blasphemies/00_guia.md",
+      "type": "file",
+      "size": 270
+    },
+    {
+      "path": "archivo/operaciones",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/protocolos",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/00_clasificacion_general.md",
+      "type": "file",
+      "size": 670
+    },
+    {
+      "path": "archivo/sins/auditor",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/auditor/clasificacion.md",
+      "type": "file",
+      "size": 2901
+    },
+    {
+      "path": "archivo/sins/auditor/deadlock.md",
+      "type": "file",
+      "size": 3148
+    },
+    {
+      "path": "archivo/sins/auditor/the_spindle.md",
+      "type": "file",
+      "size": 3021
+    },
+    {
+      "path": "archivo/sins/auditor/unit_4828.md",
+      "type": "file",
+      "size": 3100
+    },
+    {
+      "path": "archivo/sins/butcher",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/butcher/clasificacion.md",
+      "type": "file",
+      "size": 2903
+    },
+    {
+      "path": "archivo/sins/butcher/martyr.md",
+      "type": "file",
+      "size": 3205
+    },
+    {
+      "path": "archivo/sins/butcher/needles.md",
+      "type": "file",
+      "size": 3214
+    },
+    {
+      "path": "archivo/sins/butcher/party_trick.md",
+      "type": "file",
+      "size": 3116
+    },
+    {
+      "path": "archivo/sins/centipede",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/centipede/c155.md",
+      "type": "file",
+      "size": 2551
+    },
+    {
+      "path": "archivo/sins/centipede/c284.md",
+      "type": "file",
+      "size": 2545
+    },
+    {
+      "path": "archivo/sins/centipede/calamity_iv.md",
+      "type": "file",
+      "size": 2660
+    },
+    {
+      "path": "archivo/sins/centipede/clasificacion.md",
+      "type": "file",
+      "size": 2336
+    },
+    {
+      "path": "archivo/sins/drifters",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/drifters/00_indice.md",
+      "type": "file",
+      "size": 117
+    },
+    {
+      "path": "archivo/sins/drifters/gff2",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/00_registro.md",
+      "type": "file",
+      "size": 269
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/cracked_man.md",
+      "type": "file",
+      "size": 388
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/dog.md",
+      "type": "file",
+      "size": 497
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/hairy_man.md",
+      "type": "file",
+      "size": 483
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/neighbor.md",
+      "type": "file",
+      "size": 638
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/skin_light.md",
+      "type": "file",
+      "size": 436
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/spindley.md",
+      "type": "file",
+      "size": 544
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/twin.md",
+      "type": "file",
+      "size": 690
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/walker.md",
+      "type": "file",
+      "size": 613
+    },
+    {
+      "path": "archivo/sins/drifters/gff2/worm_body.md",
+      "type": "file",
+      "size": 437
+    },
+    {
+      "path": "archivo/sins/drifters/harpo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/00_registro.md",
+      "type": "file",
+      "size": 262
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/angel_numbers.md",
+      "type": "file",
+      "size": 703
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/chainsmoker.md",
+      "type": "file",
+      "size": 667
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/grey_men.md",
+      "type": "file",
+      "size": 648
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/mr_friday.md",
+      "type": "file",
+      "size": 475
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/site_72.md",
+      "type": "file",
+      "size": 890
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/the_stranger.md",
+      "type": "file",
+      "size": 690
+    },
+    {
+      "path": "archivo/sins/drifters/harpo/whale_fall.md",
+      "type": "file",
+      "size": 868
+    },
+    {
+      "path": "archivo/sins/hound",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/hound/clasificacion.md",
+      "type": "file",
+      "size": 2295
+    },
+    {
+      "path": "archivo/sins/hound/dullahan.md",
+      "type": "file",
+      "size": 2546
+    },
+    {
+      "path": "archivo/sins/hound/manhunter.md",
+      "type": "file",
+      "size": 2489
+    },
+    {
+      "path": "archivo/sins/hound/scather.md",
+      "type": "file",
+      "size": 2452
+    },
+    {
+      "path": "archivo/sins/idol",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/idol/bloody_prince.md",
+      "type": "file",
+      "size": 2487
+    },
+    {
+      "path": "archivo/sins/idol/clasificacion.md",
+      "type": "file",
+      "size": 2297
+    },
+    {
+      "path": "archivo/sins/idol/laughing_man.md",
+      "type": "file",
+      "size": 2612
+    },
+    {
+      "path": "archivo/sins/idol/our_friend.md",
+      "type": "file",
+      "size": 2549
+    },
+    {
+      "path": "archivo/sins/lord",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/lord/baldur.md",
+      "type": "file",
+      "size": 2762
+    },
+    {
+      "path": "archivo/sins/lord/clasificacion.md",
+      "type": "file",
+      "size": 2525
+    },
+    {
+      "path": "archivo/sins/lord/decurion.md",
+      "type": "file",
+      "size": 2682
+    },
+    {
+      "path": "archivo/sins/lord/pale_queen.md",
+      "type": "file",
+      "size": 2678
+    },
+    {
+      "path": "archivo/sins/mother.md",
+      "type": "file",
+      "size": 1218
+    },
+    {
+      "path": "archivo/sins/ogre",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/ogre/blue_ogre.md",
+      "type": "file",
+      "size": 2447
+    },
+    {
+      "path": "archivo/sins/ogre/bucephalus.md",
+      "type": "file",
+      "size": 2544
+    },
+    {
+      "path": "archivo/sins/ogre/clasificacion.md",
+      "type": "file",
+      "size": 2228
+    },
+    {
+      "path": "archivo/sins/ogre/minotaur.md",
+      "type": "file",
+      "size": 2363
+    },
+    {
+      "path": "archivo/sins/perfect",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/perfect/00_registro.md",
+      "type": "file",
+      "size": 823
+    },
+    {
+      "path": "archivo/sins/perfect/centipede.md",
+      "type": "file",
+      "size": 2912
+    },
+    {
+      "path": "archivo/sins/perfect/hound.md",
+      "type": "file",
+      "size": 2848
+    },
+    {
+      "path": "archivo/sins/perfect/idol.md",
+      "type": "file",
+      "size": 2835
+    },
+    {
+      "path": "archivo/sins/perfect/lord.md",
+      "type": "file",
+      "size": 3064
+    },
+    {
+      "path": "archivo/sins/perfect/ogre.md",
+      "type": "file",
+      "size": 2725
+    },
+    {
+      "path": "archivo/sins/perfect/toad.md",
+      "type": "file",
+      "size": 2681
+    },
+    {
+      "path": "archivo/sins/spider",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/spider/clasificacion.md",
+      "type": "file",
+      "size": 2861
+    },
+    {
+      "path": "archivo/sins/spider/golden_orb.md",
+      "type": "file",
+      "size": 3221
+    },
+    {
+      "path": "archivo/sins/spider/silkworm.md",
+      "type": "file",
+      "size": 3128
+    },
+    {
+      "path": "archivo/sins/spider/widow.md",
+      "type": "file",
+      "size": 3106
+    },
+    {
+      "path": "archivo/sins/toad",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/sins/toad/clasificacion.md",
+      "type": "file",
+      "size": 2114
+    },
+    {
+      "path": "archivo/sins/toad/dracul.md",
+      "type": "file",
+      "size": 2364
+    },
+    {
+      "path": "archivo/sins/toad/mr_worldwide.md",
+      "type": "file",
+      "size": 2334
+    },
+    {
+      "path": "archivo/sins/toad/pockets.md",
+      "type": "file",
+      "size": 2355
+    },
+    {
+      "path": "archivo/supplements",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/supplements/drifters.md",
+      "type": "file",
+      "size": 903
+    },
+    {
+      "path": "archivo/supplements/gff_01.md",
+      "type": "file",
+      "size": 248
+    },
+    {
+      "path": "archivo/supplements/gff_02.md",
+      "type": "file",
+      "size": 238
+    },
+    {
+      "path": "archivo/supplements/gff_03.md",
+      "type": "file",
+      "size": 241
+    },
+    {
+      "path": "archivo/supplements/gff_04.md",
+      "type": "file",
+      "size": 238
+    },
+    {
+      "path": "archivo/supplements/glory",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/supplements/glory/00_indice.md",
+      "type": "file",
+      "size": 303
+    },
+    {
+      "path": "archivo/supplements/harpo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/supplements/harpo/00_indice.md",
+      "type": "file",
+      "size": 327
+    },
+    {
+      "path": "archivo/supplements/meo",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/supplements/meo/00_indice.md",
+      "type": "file",
+      "size": 310
+    },
+    {
+      "path": "archivo/supplements/perfect_sins.md",
+      "type": "file",
+      "size": 861
+    },
+    {
+      "path": "archivo/supplements/quirks.md",
+      "type": "file",
+      "size": 189
+    },
+    {
+      "path": "archivo/virtues",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/virtues/00_registro.md",
+      "type": "file",
+      "size": 1705
+    },
+    {
+      "path": "archivo/virtues/01_afinidad.md",
+      "type": "file",
+      "size": 3234
+    },
+    {
+      "path": "archivo/virtues/charity.md",
+      "type": "file",
+      "size": 2732
+    },
+    {
+      "path": "archivo/virtues/faith.md",
+      "type": "file",
+      "size": 2652
+    },
+    {
+      "path": "archivo/virtues/fortitude.md",
+      "type": "file",
+      "size": 2426
+    },
+    {
+      "path": "archivo/virtues/harpocrates",
+      "type": "dir"
+    },
+    {
+      "path": "archivo/virtues/harpocrates/00_registro.md",
+      "type": "file",
+      "size": 309
+    },
+    {
+      "path": "archivo/virtues/harpocrates/absolution.md",
+      "type": "file",
+      "size": 3730
+    },
+    {
+      "path": "archivo/virtues/harpocrates/chastity.md",
+      "type": "file",
+      "size": 3586
+    },
+    {
+      "path": "archivo/virtues/harpocrates/sobriety.md",
+      "type": "file",
+      "size": 2972
+    },
+    {
+      "path": "archivo/virtues/hope.md",
+      "type": "file",
+      "size": 2704
+    },
+    {
+      "path": "archivo/virtues/justice.md",
+      "type": "file",
+      "size": 2705
+    },
+    {
+      "path": "archivo/virtues/prudence.md",
+      "type": "file",
+      "size": 2774
+    }
+  ]
+}

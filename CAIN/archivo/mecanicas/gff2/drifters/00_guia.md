@@ -1,0 +1,10 @@
+# Drifters · identificación
+- [Cracked Man](/archivo/sins/drifters/gff2/cracked_man.md)
+- [Dog](/archivo/sins/drifters/gff2/dog.md)
+- [Hairy Man](/archivo/sins/drifters/gff2/hairy_man.md)
+- [Neighbor](/archivo/sins/drifters/gff2/neighbor.md)
+- [Skin Light](/archivo/sins/drifters/gff2/skin_light.md)
+- [Spindley](/archivo/sins/drifters/gff2/spindley.md)
+- [Twin](/archivo/sins/drifters/gff2/twin.md)
+- [Walker](/archivo/sins/drifters/gff2/walker.md)
+- [Worm Body](/archivo/sins/drifters/gff2/worm_body.md)
