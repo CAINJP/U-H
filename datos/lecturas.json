@@ -587,7 +587,9 @@
       "I’ll take you down with me",
       "Rule of Nature",
       "Red Muscle",
-      "Bare Teeth"
+      "Bare Teeth",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/doomed.md": {
@@ -601,7 +603,9 @@
       "Humanity’s Last Breath",
       "Quickening",
       "Sympathetic Mutation",
-      "Metamorphosis"
+      "Metamorphosis",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/firebug.md": {
@@ -615,7 +619,9 @@
       "Always a Way",
       "Oilfinger",
       "Extra Parts",
-      "Weak Spot"
+      "Weak Spot",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/guardian.md": {
@@ -629,7 +635,9 @@
       "The Excessive Agony of Moving Forward",
       "Castle",
       "Centerweight",
-      "Painkiller"
+      "Painkiller",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/loner.md": {
@@ -643,7 +651,9 @@
       "Silent Strike",
       "I’ll Do It Myself",
       "Rook",
-      "It’s Nothing"
+      "It’s Nothing",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/hardline.md": {
@@ -657,7 +667,9 @@
       "Mea Culpa",
       "Eliminate the Stain",
       "Single Minded",
-      "By the Book"
+      "By the Book",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/machine.md": {
@@ -671,14 +683,18 @@
       "Brain Burst",
       "Second Wind",
       "Overtime",
-      "Neat Little Universe"
+      "Neat Little Universe",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/departed.md": {
     "pages": [
       "core-48"
     ],
-    "terms": []
+    "terms": [
+      "That Terrible Weight"
+    ]
   },
   "archivo/agendas/core/moth.md": {
     "pages": [
@@ -691,7 +707,9 @@
       "Alienation",
       "Rapture",
       "Larval",
-      "Unveil"
+      "Unveil",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/temperance.md": {
@@ -705,7 +723,9 @@
       "Focused",
       "Savior Complex",
       "Care",
-      "Gentleness"
+      "Gentleness",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/torch.md": {
@@ -719,7 +739,9 @@
       "Hot Blooded",
       "Font of Power",
       "Recollect",
-      "Strive"
+      "Strive",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/shadow.md": {
@@ -733,7 +755,9 @@
       "Synchronize",
       "You Can’t Die Now",
       "Shadow Seed",
-      "Pincer Technique"
+      "Pincer Technique",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/sorcerer.md": {
@@ -747,7 +771,9 @@
       "Cantrip",
       "Finishing Move",
       "Mimic Technique",
-      "Weave"
+      "Weave",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/survivor.md": {
@@ -756,7 +782,9 @@
     ],
     "terms": [
       "Normal (+1 XP)",
-      "Will to Live"
+      "Will to Live",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/songbird.md": {
@@ -770,7 +798,9 @@
       "Spiral",
       "Strings",
       "White Fiber",
-      "Fascination"
+      "Fascination",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/core/demon.md": {
@@ -782,7 +812,9 @@
       "Supplier Connections",
       "Shady Lender",
       "Heartless",
-      "Spotless"
+      "Spotless",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/pararomantic.md": {
@@ -796,7 +828,9 @@
       "Paramour",
       "Twisted Psyche",
       "Oddity",
-      "Inverted Clarity"
+      "Inverted Clarity",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/needle.md": {
@@ -810,7 +844,9 @@
       "Ockham’s Broadsword",
       "Clean Exit",
       "Crow’s Eye",
-      "The Thread"
+      "The Thread",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/mentor.md": {
@@ -824,7 +860,9 @@
       "Experienced",
       "Measured Hand",
       "The Long Game",
-      "Second Opinion"
+      "Second Opinion",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/maw.md": {
@@ -838,7 +876,9 @@
       "Long Pig",
       "Gullet",
       "The Late Worm",
-      "That Fleeting Taste"
+      "That Fleeting Taste",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/persecutor.md": {
@@ -852,14 +892,19 @@
       "Jury, Executioner",
       "Exhibit A",
       "Broken Clocks Twice a Day",
-      "Weighted Judgment"
+      "Weighted Judgment",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/wronged.md": {
     "pages": [
       "harpo-36"
     ],
-    "terms": []
+    "terms": [
+      "Get Revenge",
+      "The Fire That Remains"
+    ]
   },
   "archivo/agendas/harpo/scum.md": {
     "pages": [
@@ -872,7 +917,9 @@
       "Heart of Copper",
       "Swindle",
       "Leech",
-      "Despised"
+      "Despised",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/mortician.md": {
@@ -886,7 +933,9 @@
       "Quiet Work",
       "Memento Mori",
       "Tag & Bag",
-      "Pallor"
+      "Pallor",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/ordained.md": {
@@ -900,14 +949,19 @@
       "Deliverance",
       "Confessional",
       "Destiny’s Plaything",
-      "Flaming Sword of Judgment"
+      "Flaming Sword of Judgment",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/phantom.md": {
     "pages": [
       "harpo-37"
     ],
-    "terms": []
+    "terms": [
+      "Agenda Item",
+      "Habilidad: Lingering Scent of Death"
+    ]
   },
   "archivo/agendas/harpo/zealot.md": {
     "pages": [
@@ -920,7 +974,9 @@
       "Darwinism",
       "Iron Veins",
       "When Heaven Burns",
-      "Not Your Savior"
+      "Not Your Savior",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/drudge.md": {
@@ -934,7 +990,9 @@
       "Background Character",
       "Thankless Job",
       "Clock Out",
-      "Indifference"
+      "Indifference",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/pixie.md": {
@@ -948,7 +1006,9 @@
       "Sugarcoat",
       "Whirling Candy",
       "Pastel Smile",
-      "Paper Doll"
+      "Paper Doll",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/idealist.md": {
@@ -962,7 +1022,9 @@
       "Glittering Hearts",
       "Equal Under Heaven",
       "Pacifist",
-      "I Remember, And She’s Smiling"
+      "I Remember, And She’s Smiling",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/victim.md": {
@@ -976,7 +1038,9 @@
       "Inevitable",
       "Numb",
       "Damsel",
-      "Please, Just This Once..."
+      "Please, Just This Once...",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/queenbee.md": {
@@ -990,7 +1054,9 @@
       "Backhand",
       "Lackey",
       "Mean Girl",
-      "Flawless"
+      "Flawless",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/harbinger.md": {
@@ -998,7 +1064,9 @@
       "harpo-39"
     ],
     "terms": [
-      "Change the Future"
+      "Change the Future",
+      "Agenda Item",
+      "Habilidad: Albatross"
     ]
   },
   "archivo/agendas/harpo/shrew.md": {
@@ -1012,7 +1080,9 @@
       "Critical",
       "Blunt",
       "Cornered Animal",
-      "Unsatisfied"
+      "Unsatisfied",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/ophelia.md": {
@@ -1026,7 +1096,9 @@
       "Drowning",
       "Magpie’s Nest",
       "Pale Garden",
-      "Deep End"
+      "Deep End",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/gumshoe.md": {
@@ -1040,7 +1112,9 @@
       "Just One More Thing...",
       "The Long Goodbye",
       "Asphalt Jungle",
-      "Maltese Falcon"
+      "Maltese Falcon",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/harpo/puritan.md": {
@@ -1054,7 +1128,9 @@
       "Punishment Engine",
       "Filth Destroyer",
       "Proselytize",
-      "Valley of the Shadow of Death"
+      "Valley of the Shadow of Death",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/maniac_genius.md": {
@@ -1068,7 +1144,9 @@
       "Overcharge",
       "You Dare Turn Against Me?!",
       "A Canvas for My Genius",
-      "Evil Pills"
+      "Evil Pills",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/moongazer.md": {
@@ -1082,7 +1160,9 @@
       "Capulet",
       "A Dream at Night",
       "The Terror of Being Known",
-      "Finalissima Luna"
+      "Finalissima Luna",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/doppelganger.md": {
@@ -1091,7 +1171,9 @@
     ],
     "terms": [
       "No resaltado",
-      "Resaltado"
+      "Resaltado",
+      "Agenda Items",
+      "Habilidad especial: intercambio de agenda"
     ]
   },
   "archivo/agendas/glory/rebound.md": {
@@ -1105,7 +1187,9 @@
       "Thriller",
       "All the Small Things",
       "Zombie",
-      "Earth Locker"
+      "Earth Locker",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/minion.md": {
@@ -1119,7 +1203,9 @@
       "Play Both Sides",
       "Crawl Another Day",
       "Nepotism",
-      "Snitch"
+      "Snitch",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/lieutenant.md": {
@@ -1133,7 +1219,9 @@
       "Black Falcon",
       "Mouthpiece",
       "Emissary",
-      "Ultima Uniform"
+      "Ultima Uniform",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/grudge.md": {
@@ -1147,7 +1235,9 @@
       "Let It Rain",
       "Never Forget a Face",
       "Saboteur",
-      "Mirror Match"
+      "Mirror Match",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/glory/phantom.md": {
@@ -1160,7 +1250,9 @@
       "A Regrettable Affair.",
       "The Hand Over Your Head.",
       "Underworld Logistics.",
-      "Picaro."
+      "Picaro.",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/gff3/doll.md": {
@@ -1174,7 +1266,9 @@
       "Soft",
       "Pincushion",
       "Tagalong",
-      "Daydream"
+      "Daydream",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/gff3/cradle.md": {
@@ -1188,14 +1282,18 @@
       "Coddle",
       "Fragile",
       "Sin Eater",
-      "Offering"
+      "Offering",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/gff3/broken.md": {
     "pages": [
       "gff3-31"
     ],
-    "terms": []
+    "terms": [
+      "Habilidad: Ripped at the Seams"
+    ]
   },
   "archivo/agendas/meo/pathfinder.md": {
     "pages": [
@@ -1208,7 +1306,9 @@
       "Cartographer",
       "Local Customs",
       "Well-Traveled",
-      "Internal Compass"
+      "Internal Compass",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/meo/scholar.md": {
@@ -1222,7 +1322,9 @@
       "Scribe",
       "Knowledge is Power",
       "Scathe",
-      "Study Hall"
+      "Study Hall",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/agendas/meo/gambler.md": {
@@ -1234,7 +1336,9 @@
       "Counting Cards",
       "All In",
       "Hedged Bet",
-      "Cash Out"
+      "Cash Out",
+      "Agenda Items",
+      "Habilidades"
     ]
   },
   "archivo/blasphemies/tension.md": {

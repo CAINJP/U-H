@@ -8,9 +8,10 @@ function tracker(v,id) {
  let state={rank:-1,score:0,best:-1,scar:false,broken:false},history=[]
  try{const record=JSON.parse(localStorage.getItem(key));if(record)state=record}catch{}
  function change(fn){
-   history.push({...state});fn()
+   const prev={...state};const changeRecord={prev};history.push(changeRecord);fn()
    if(state.score<=-5){state.broken=true;state.scar=true}
    state.best=Math.max(state.best,state.rank)
+   const detail={v,prev,s:state};window.dispatchEvent(new CustomEvent('cain-affinity',{detail}));changeRecord.revert=detail.revert
    save()
  }
  function save(){
@@ -23,15 +24,15 @@ function tracker(v,id) {
    panel.append(el('strong',v.name.toUpperCase()+'  //  '+id+'  ·  '+(broken?'VÍNCULO ROTO':rank<0?'SIN VÍNCULO':'RANGO '+roman[rank])))
    const row=el('div','','bond-row'),g=el('progress');g.max=limits[2]+5;g.value=Math.max(0,score+5);g.setAttribute('aria-label','Afinidad '+score)
    const info=el('p','Afinidad '+score+'   ·   '+limits.map((n,i)=>roman[i+1]+' ≥ '+n).join('   /   '));info.setAttribute('aria-live','polite');panel.append(info,g,row)
-   if(broken||rank<0) row.append(button(broken?'Reiniciar tras misión':'Iniciar vínculo',()=>change(()=>{state.broken=false;state.rank=0;state.score=0})))
+   if(broken||rank<0) row.append(button(broken?'Reiniciar tras misión':'Iniciar vínculo',()=>change(()=>{if(state.broken)state.score=0;state.broken=false;state.rank=0})))
    else{
      for(const delta of [-3,-2,-1,1,2,3])row.append(button((delta>0?'+':'')+delta,()=>change(()=>state.score+=delta)))
      const num=el('input');num.type='number';num.step='1';num.placeholder='Valor';num.setAttribute('aria-label','Valor de afinidad')
      row.append(num,button('Fijar',()=>{if(Number.isSafeInteger(num.valueAsNumber))change(()=>state.score=num.valueAsNumber)}))
-     if(rank<3){const b=button('Confirmar ascenso a '+roman[rank+1],()=>change(()=>state.rank++));b.disabled=score<limits[rank];row.append(b)
+     if(rank<3){const b=button('Confirmar ascenso a '+roman[rank+1],()=>{const round=JSON.parse(localStorage.getItem('cain-desk:'+id)||'{}').round||1;if(state.lastRound===round&&!confirm('Ya has ascendido en este periodo. ¿Aplicar una excepción de la mesa?'))return;change(()=>{state.rank++;state.lastRound=round})});b.disabled=score<limits[rank];row.append(b)
        panel.append(el('p',b.disabled?'Faltan '+(limits[rank]-score)+' puntos para el siguiente umbral.':'Mínimo alcanzado. Confirma solo al cerrar la misión o aplicar una excepción.'))}
    }
-   if(history.length)row.append(button('Deshacer',()=>{state=history.pop();save()}))
+   if(history.length)row.append(button('Deshacer',()=>{const prev=state,record=history.pop();state=record.prev;window.dispatchEvent(new CustomEvent('cain-affinity',{detail:{v,prev,s:state,undo:true,revert:record.revert}}));save()}))
    if(scar)panel.append(el('p','Ruptura previa · mínimos +3. Conservas los beneficios hasta rango '+roman[best]+'.'))
    panel.append(el('small','Guardado en este navegador por ID. Registra los cambios de la mesa, incluidos los Quirks.'))
  }

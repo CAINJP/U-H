@@ -16,6 +16,8 @@ for p in sorted(archive.rglob('*')):
         e={'path':p.relative_to(ROOT).as_posix(),'type':'file','size':p.stat().st_size}
         # Naming convention for fictional clearance screens, never real access control.
         restricted=re.search(r'\.restricted-([1-9])\.md$',p.name,re.I)
+        if not restricted and p.suffix.lower() in ('.md','.txt'):
+            e['body']=p.read_text(encoding='utf8')
         if restricted:
             e['access']={'simulated':True,'level':int(restricted.group(1)),'code':'E-403'}
         if p.suffix.lower()=='.pdf' and p.stat().st_size <= 12*1024*1024 and 'originales' not in p.relative_to(archive).parts and shutil.which('pdftoppm'):

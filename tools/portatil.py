@@ -13,7 +13,7 @@ if(!(key in store))return {ok:false,status:404};
 return {ok:true,text:async()=>store[key],json:async()=>JSON.parse(store[key])};
 };
 const modules={};''']
-for key in ['archivo','estetica','media','markdown','lectura','visor','terminal','gestion','app']:
+for key in ['archivo','estetica','media','markdown','lectura','visor','terminal','gestion','centro','app']:
  p=(root if key=='app' else root/'sistema')/(key+'.js')
  s=p.read_text()
  names=re.findall(r'^export (?:async )?(?:const|function) (\w+)',s,re.M)

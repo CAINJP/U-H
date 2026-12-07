@@ -10,7 +10,7 @@ export function createPresentation(){
   const boot=$('#startup'), bar=$('#boot-progress'), percent=$('#boot-percent'), stage=$('#boot-stage'), form=$('#login-form'), welcome=$('#welcome');
   const sync=()=>{document.body.classList.toggle('crt-off',!crt);$('#crt-toggle').textContent=`[ CRT: ${crt?'ON':'OFF'} ]`;$('#sfx-toggle').textContent=`[ SFX: ${sound?'ON':'OFF'} ]`;$('#crt-toggle').setAttribute('aria-pressed',String(crt));$('#sfx-toggle').setAttribute('aria-pressed',String(sound))};
   const samples=window.CAIN_SAMPLES||{}, buffers=new Map(), active=new Set();
-  const levels={boot:.44,access:.41,click:.79,typing:.22,delete:.24,key:.34,error:.48};
+  const levels={open:.24,return:.16,hover:.24,boot:.44,access:.41,click:.79,typing:.22,delete:.24,key:.34,error:.48};
   let bootPending=sound, lastKey=-Infinity, epoch=0;
   function decode(name){
     if(!buffers.has(name)){
@@ -20,13 +20,15 @@ export function createPresentation(){
     return buffers.get(name);
   }
   async function play(name){
-    if(!sound||!context||!samples[name])return;
+    if(!sound||!context)return;
     const version=epoch;
     try{
-      const audio=await decode(name);
+      const audio=await decode(({open:'key',return:'error',hover:'click'})[name]||name);
       if(version!==epoch||!sound||context.state!=='running'||document.hidden)return;
       const src=context.createBufferSource(), amp=context.createGain();
-      src.buffer=audio; amp.gain.value=levels[name];
+      src.buffer=audio;
+      if(name==='hover')src.playbackRate.value=1.38;
+      if(name==='return')src.playbackRate.value=.82; amp.gain.value=levels[name]*Number(read("volume","70"))/70;
       if(name==='typing')src.playbackRate.value=.98+Math.random()*.04;
       src.connect(amp);amp.connect(context.destination);
       src.onended=()=>{active.delete(src);src.disconnect();amp.disconnect()};
@@ -76,6 +78,7 @@ export function createPresentation(){
       tone(e.inputType?.startsWith('delete')?'delete':'typing');
   });
   document.addEventListener('click',e=>{
+    if(e.target.closest('#prev,#next,#back,#home,.file-row,#directories button,#dock button'))return;
     if(e.target.closest('button:not(:disabled),a[href],summary,.portrait,.sheet-window img,[role=button]')&&!e.target.closest('#sfx-toggle'))tone();
   },true);
   $('#sfx-toggle').addEventListener('click',()=>{
@@ -84,6 +87,16 @@ export function createPresentation(){
     else{epoch++;bootPending=false;for(const src of active)try{src.stop()}catch{}}
   });
   $('#crt-toggle').addEventListener('click',()=>{crt=!crt;save('crt',crt?'on':'off');sync()});
+  let hover=0;
+  document.addEventListener('mouseover',e=>{
+    if(!sound||context?.state!=='running'||performance.now()-hover<115||read('hover','on')==='off')return;
+    const target=e.target.closest('#dock button,#directories button,.file-row');
+    if(target&&!target.contains(e.relatedTarget)){hover=performance.now();tone('hover')}
+  });
+  document.addEventListener('click',e=>{
+    if(e.target.closest('#prev,#back,#home'))tone('return');
+    else if(e.target.closest('#next,.file-row,#directories button,#dock button'))tone('open');
+  },true);
   sync();
   const ghost=$('#ghost-toggle'),motion=matchMedia('(prefers-reduced-motion: reduce)');
   let enabled=read('ghost','on')==='on',prev=null,cursor=0;
@@ -109,7 +122,7 @@ export function createPresentation(){
       if(distance<180){
         const dot=trail[cursor++%trail.length];
         dot.style.transform='translate3d('+prev.x+'px,'+prev.y+'px,0)';
-        dot.style.transition='none';dot.style.opacity='.46';
+        dot.style.transition='none';dot.style.opacity=String(Number(read('afterglow','46'))/100);
         requestAnimationFrame(()=>{dot.style.transition='opacity 155ms ease-out';dot.style.opacity='0'});
       }
     }
